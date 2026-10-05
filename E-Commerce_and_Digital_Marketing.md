@@ -385,4 +385,93 @@ Selling or enabling shopping through social platforms.
 **E-Commerce types:** B2C | B2B | C2C | D2C | Social Commerce
 - **Core idea:** Use the right mix of channels, measure performance, and optimise based on data.
 
+## Lecture 4
+**Date:** 1 October 2026
+
+## 1. Six Numbers Every Marketer Must Know
+
+### 1. Customer Acquisition Cost (CAC)
+
+**CAC = Cost to Acquire Customer**
+
+CAC represents the cost involved in acquiring a customer.
+
+### 2. Customer Lifetime Value (CLV)
+
+**CLV = Customer Lifetime Value**
+
+Class note:
+
+- CLV should be considered in relation to CAC.
+- The example discussed was **3× your CAC**.
+
+### 3. Conversion Rate
+
+- Conversion rate = percentage of visitors who buy.
+- The class discussed conversion rate as an important measure of how effectively visitors are converted into customers.
+
+### 4. Bounce Rate
+
+- Bounce rate = percentage of people who leave after one stage.
+- A lower bounce rate was discussed as healthier.
+
+### 5. Repeat Purchase Rate
+
+- Repeat purchase rate = percentage of people who buy a second time.
+- The class example noted approximately **27%** as a benchmark/example.
+
+> **Note:** The handwritten notes listed five numbers/metrics here. There was no sixth metric recorded.
+
+## 2. ROAS & Attribution
+
+### Conversion Rate Optimisation (CRO)
+
+CRO focuses on improving conversion performance.
+
+Areas mentioned:
+
+- Landing page
+- Product page
+- Checkout
+
+### A/B Testing
+
+- Change one thing.
+- Split traffic.
+- Compare the results.
+
+---
+
+## 3. Scaling E-Commerce Strategy
+
+The class discussed the following areas:
+
+1. Automate processes
+2. Improve customer retention
+3. Enhance customer service
+4. Leverage customer reviews
+5. Ensure strong product marketing
+6. Expand marketing efforts
+7. Improve website performance
+8. Focus on your best customer
+
+## 4. How to Drive More Sales
+
+The notes listed these actions:
+
+1. Know exactly who you are selling to.
+2. Get found by the right people.
+3. Earn trust before they even add to cart.
+4. Remove every checkout friction point.
+5. Recover the sales you almost lost.
+6. Sell more to each customer.
+7. Turn buyers into repeat buyers.
+
+## 5. Customer Focus
+
+A key focus was:
+
+- Focus on your **best customer**.
+- Improve **website performance**.
+
 <script src="assets/top-button.js"></script>

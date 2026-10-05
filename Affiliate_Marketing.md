@@ -234,21 +234,44 @@ This data helps the merchant understand which affiliates and activities are gene
 ## Quick Revision — Lecture 1
 
 **Affiliate Marketing:** Performance-based marketing partnership
-
 **Core parties:** Merchant + Affiliate + Consumer (+ Affiliate Network/Platform)
-
 **How it works:** Programme → Unique Link/Code → Promotion → Customer Action → Tracking → Commission
-
 **Commission models:** PPS → Pay Per Sale | PPL → Pay Per Lead | PPC → Pay Per Click
-
 **Affiliate benchmark:** Engagement matters, not just follower count
-
 **Channels:** Reviews | Blogs | Influencers | Social | Coupons | Email | Videos | Live streams
-
 **Key advantage:** Trackable + performance-based + measurable
-
 **Key challenge:** Competition + unstable income + credibility + compliance
-
 **Core idea:** **Right affiliate + right audience + right tracking = measurable growth**
+
+## Lecture 2
+**Date:** 1 October 2026
+
+## 1. Checking Affiliate Fit
+
+Before using affiliate marketing, check whether:
+
+- The sale is digital.
+- The transaction is trackable.
+- The customer has meaningful value.
+- The business can afford to share part of that value.
+
+## 2. Affiliate Marketing
+
+Affiliate marketing is a **performance-based arrangement** in which a business rewards a partner for generating a defined action, such as:
+
+- Sale
+- Lead
+- Install
+- Other measurable outcomes
+
+## 3. Advantages of Affiliate Marketing
+
+1. Performance-based for merchants
+2. Scalable
+3. Access to new audiences
+4. Measurable
+5. Low entry barrier
+6. Multiple monetisation opportunities
+7. Flexible
 
 <script src="assets/top-button.js"></script>

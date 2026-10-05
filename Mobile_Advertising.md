@@ -673,4 +673,130 @@ The next class was indicated to focus on:
 **MMP:** Mobile Measurement Platform.
 **Core idea:** Evaluate campaigns according to their objective and connect media metrics to actual business value.
 
+## Lecture 5
+**Date:** 30 September 2026
+
+## 1. Mobile Marketing / Mobile Marketing Funnel
+
+Mobile marketing can be looked at across different stages of the customer and app journey.
+
+The areas discussed were:
+
+1. User Acquisition
+2. Attribution
+3. User Analytics
+4. Retargeting
+5. CRM
+6. Content Marketing
+7. Customer Communication
+
+## 2. User Acquisition
+
+- User acquisition focuses on getting users to the app/business.
+- The objective is to bring the right users through relevant acquisition activities.
+- Acquisition can be connected to paid advertising and app campaigns.
+
+## 3. Attribution
+
+Tools mentioned:
+
+- **AppsFlyer**
+- **Branch**
+
+Attribution helps understand where a user came from and connects user activity with the relevant acquisition source.
+
+## 4. User Analytics
+
+User analytics focuses on understanding:
+
+- What users do after acquisition
+- User behaviour inside the app
+- User actions and engagement
+- The journey after the user enters the app
+
+## 5. Retargeting
+
+- Retargeting focuses on bringing users back after their initial interaction.
+- It can be used to re-engage users who have already interacted with the business or app.
+
+## 6. CRM & Personalisation
+
+CRM focuses on tracking users after acquisition and understanding customer engagement.
+
+### CleverTap
+
+CleverTap was mentioned for:
+
+- Customer engagement
+- User segmentation
+- Email/SMS engagement
+- Behavioural analytics
+- Journey / campaign automation
+- Push notifications
+- Retention / engagement-related activities
+
+### Personalisation
+
+Personalisation can include:
+
+- Cross-channel engagement
+- Customer journey
+- Segmentation
+- Recommendations
+- Conversion optimisation
+
+## 7. Content Marketing
+
+Content marketing involves creating and using content to support communication and marketing goals.
+
+The lecture connected content with:
+
+- User engagement
+- Customer communication
+- Marketing activities
+- Retention
+
+## 8. Customer Communication
+
+Customer communication focuses on how businesses communicate with users after acquisition.
+
+It can include:
+
+- Direct communication
+- Marketing communication
+- Offers and updates
+- Customer engagement
+- Retention communication
+
+## 9. Social + Mobile Marketing
+
+### Instagram
+
+Areas discussed:
+
+- Instagram platform
+- Mobile optimisation
+- Reels
+- Stories
+- Feed
+- Carousel
+- Creator collaborations
+- Insights
+- Engagement metrics
+- Traffic / conversion objectives
+
+### Facebook / Meta
+
+Areas discussed:
+
+- Business presence
+- Mobile optimisation
+- WhatsApp Business
+- Customer communication
+- Product catalogue
+
+### YouTube
+
+- YouTube Studio was mentioned.
+
 <script src="assets/top-button.js"></script>

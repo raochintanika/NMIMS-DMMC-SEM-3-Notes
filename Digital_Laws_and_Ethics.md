@@ -366,4 +366,147 @@ Bring the screenshots to the next class and discuss the examples.
 **AI connection:** Unauthorised voice cloning/use can raise personality-rights issues.
 **Homework:** Find disclaimer-oriented reels and bring screenshots with credits/disclaimer examples.
 
+## Lecture 4
+**Date:** 5 October 2026
+
+## 1. OTT Censorship & Regulation
+
+OTT platforms are regulated through the **IT Rules, 2021**.
+
+The class discussed:
+
+- Censorship
+- Exemption
+- Rules governing OTT platforms
+
+## 2. Code of Ethics for OTT Platforms
+
+The **Code of Ethics** for OTT platforms was discussed under the IT Rules, 2021.
+
+### Clause II(A)(c)
+
+The class discussed:
+
+- Consideration of multiple religious groups
+- Taking due care when featuring content
+
+The broader point was that OTT content needs to consider public sentiments and sensitive content.
+
+## 3. CBFC — Film Certification
+
+The **Central Board of Film Certification (CBFC)** was discussed in relation to film certification.
+
+### Categories
+
+- **U**
+- **UA**
+- **A**
+- **S**
+
+The class referred to **Sections 5A and 5B** in relation to film certification.
+
+## 4. Movie Platforms & Immediate Action
+
+A class point was made about a **lack of movie platform** and **immediate takedown**.
+
+The lecture also discussed the possibility of an **injunction / stopping something from going forward**.
+
+> **Class note:** The exact legal section/reference for this point is unclear in the handwritten notes, so no additional interpretation has been added.
+
+## 5. IT Act, 2000
+
+The class connected:
+
+**IT Act, 2000 → Sections 67 & 79**
+
+## 6. Section 67 — Punishment for Obscene Electronic Content
+
+Section 67 was discussed in relation to:
+
+- Publishing or transmitting obscene content electronically
+- Punishment for such electronic content
+
+## 7. Section 79 — Exemption for Intermediaries
+
+Section 79 was discussed as providing an **exemption/protection for intermediaries**.
+
+Examples mentioned:
+
+- Facebook
+- YouTube
+- Google
+
+The protection relates to third-party content uploaded or transmitted through the platform.
+
+### Loss of Protection
+
+The class noted that intermediaries can lose this protection if they:
+
+- Do not remove the relevant content within the required time
+- Fail to act on the relevant content/takedown requirement
+
+## 8. IT Rules, 2021
+
+The class connected:
+
+**IT Act, 2000 → Sections 67 & 79**
+
+and
+
+**IT Rules, 2021 → Rules**
+
+### Rule 3(1)(d) — Takedown
+
+The class discussed Rule 3(1)(d) in relation to takedown of content.
+
+- Objectionable content is to be taken down within **36 hours**.
+- Extreme cases, such as **MMS**, were discussed as requiring immediate action.
+
+## 9. Rule 9 — Code of Ethics for OTT Platforms
+
+**Rule 9** was discussed as the **Code of Ethics for OTT platforms**.
+
+It includes a **three-tier grievance redressal mechanism**.
+
+### Three-Tier System
+
+**Level 1 — Self-regulation by the publisher**
+
+- The publisher/platform handles the grievance at the first level.
+
+**Level 2 — Self-regulation by different publishers / self-regulating body**
+
+- A self-regulating body involving different publishers was discussed.
+
+**Level 3 — Central Government**
+
+- The third level involves the **Central Government**.
+
+The class described this as the regulatory structure through which OTT grievances can move across the three levels.
+
+## 10. Censorship & Regulatory System
+
+The lecture discussed the regulatory system as a form of censorship/regulation involving:
+
+**Level 1 → Level 2 → Level 3**
+
+The discussion also referred to:
+
+- Public sentiments
+- Content regulation
+- Child rights
+- Content that may be controversial or problematic for public viewing
+
+## 11. OTT Regulation & Digital Content
+
+The class discussed how the growth of digital platforms and content available directly to audiences increased the importance of regulation.
+
+The lecture connected this with:
+
+- OTT platforms
+- Social media
+- Digital content
+- Public viewing
+- Regulatory mechanisms
+
 <script src="assets/top-button.js"></script>
