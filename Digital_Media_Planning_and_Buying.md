@@ -949,4 +949,34 @@ Combining multiple targeting groups can narrow the audience.
 **Lifetime Budget:** Budget managed across the campaign duration.
 **Targeting:** Demographics + Interest + Behaviour.
 
+### Lecture 6
+**Date:** 8 October 2026
+
+### 1. Programmatic advertising and real-time bidding (RTB)
+Programmatic advertising uses technology to automate the buying and selling of digital advertising inventory. In real-time bidding, an eligible impression can be auctioned and purchased in milliseconds when a page or app loads.
+
+### 2. Demand-side and supply-side platforms
+- **DSP (Demand-Side Platform):** used by advertisers/agencies to plan, manage and buy ad inventory across publishers and exchanges.
+- **SSP (Supply-Side Platform):** used by publishers to make inventory available and manage its sale.
+- **Ad exchange:** marketplace/technology connecting demand and supply and facilitating auctions.
+- **Ad network:** aggregates inventory and offers it to advertisers; it is not the same thing as an exchange, although the roles can overlap in the ecosystem.
+
+Flow to remember: advertiser/agency → DSP → ad exchange/auction → SSP → publisher inventory.
+
+### 3. Why RTB/programmatic is used
+- Automates buying and selling at scale.
+- Connects advertisers with publisher inventory.
+- Enables audience and placement decisions using available signals.
+- Can support experimentation with placements and formats.
+- Requires attention to fraud, brand safety, transparency, privacy and measurement.
+
+### 4. Class notes on buying practices
+The notes emphasised avoiding robotic, unexamined buying; investing in creative; and testing a mix of formats and placements. A platform that combines DSP and SSP functionality may simplify access to inventory and reduce fragmentation, but the exact benefits depend on the platform and its commercial terms. The class notes also mention that some enterprise solutions may be more suitable for large companies and can require significant budgets or licences.
+
+### 5. Display and video inventory
+DV360 was noted as a platform associated with display and video campaign buying. Choose placements and formats according to the campaign objective, audience context and available measurement—not simply because a format is available.
+
+### 6. Planning takeaway
+A media plan should connect the objective, audience, format, placement, budget and success metric. Programmatic automation does not replace the need for clear strategy or strong creative.
+
 <script src="assets/top-button.js"></script>

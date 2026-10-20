@@ -274,4 +274,22 @@ Affiliate marketing is a **performance-based arrangement** in which a business r
 6. Multiple monetisation opportunities
 7. Flexible
 
+## Lecture 3
+**Date:** 10 October 2026
+
+### Lecture material available
+The uploaded item labelled `Affiliate.pdf` contains a very short, heavily garbled transcription. It does not reliably establish the complete topics covered in this class. The fragment appears to discuss selecting affiliate links/products and creating content around chosen links, but it is not sufficient to reconstruct a full lecture.
+
+### Supported pointers from the fragment
+- An affiliate can choose a link/product and create content around it.
+- Product fit matters: the fragment appears to refer to product features and product size, but the surrounding explanation is unclear.
+
+### Important limitation
+These are only the points supported by the available transcript fragment. No additional framework, commission structure, platform policy or assignment requirement has been added because the source does not establish it. Add the missing class notes or a clearer transcript to complete this lecture accurately.
+
+## Lecture 4
+**Date:** 16 October 2026
+
+Made us do activity
+
 <script src="assets/top-button.js"></script>

@@ -509,4 +509,9 @@ The lecture connected this with:
 - Public viewing
 - Regulatory mechanisms
 
+## Lecture 5
+**Date:** 12 October 2026
+
+Worked on ICA 2 PPT
+
 <script src="assets/top-button.js"></script>

@@ -799,4 +799,62 @@ Areas discussed:
 
 - YouTube Studio was mentioned.
 
+## Lecture 6
+**Date:** 7 October 2026
+
+### 1. Evaluating SMS campaigns
+The lecture discussed how to assess bulk SMS campaigns, including delivery issues and whether messages generate meaningful action.
+
+- **Delivery rate:** whether messages reach valid, active numbers. Bulk lists may include old numbers or customers who have changed providers/numbers.
+- **Click-through rate (CTR):** unique clicks relative to messages delivered or the campaign denominator defined in the report. Always state the denominator used.
+- **Conversion rate:** the share of recipients/clickers who complete the intended action, such as a purchase, site visit or app download.
+- **Opt-out rate:** the share of users who unsubscribe or request that messages stop; a rising rate may indicate irrelevant or excessive messaging.
+- **Cost per conversion:** campaign cost divided by attributed conversions.
+- **Incrementality/uplift:** compare an exposed test group with a suitable holdout group to estimate whether SMS caused additional visits, downloads or purchases beyond what would otherwise have happened.
+
+### 2. Why SMS can still work
+SMS has broad reach, can reach people without smartphones or reliable internet, and is visible in a user's messaging inbox. Offers and referral codes can encourage action. However, poor targeting and excessive frequency can make SMS feel intrusive.
+
+### 3. Reactivation scenarios
+The class moved into designing SMS campaigns for different user situations. Segment by behaviour and send a message that matches the reason the user has become inactive. Examples discussed include users who have not ordered for a period and users who searched or showed interest without completing an order.
+
+A useful reactivation message should have a clear audience, relevant incentive or reminder, a single next step, and a measurable outcome. Use opt-out mechanisms and respect consent and applicable messaging rules.
+
+### 4. Measurement principle
+Do not judge a campaign on clicks alone. Review delivery, CTR, conversion rate, opt-outs, cost per conversion and incremental lift together. A high CTR with low conversion may indicate a mismatch between the message and landing experience.
+
+## Lecture 7
+**Date:** 14 October 2026
+
+### 1. Fashion-app case exercise
+The class worked through a new fashion-shopping app targeting Indian consumers aged approximately 18–30. The case budget was ₹20 lakh for Month 1, with the objective of building awareness and moving users towards app installation, signup, activation and eventual purchase.
+
+### 2. Distinguish the funnel events
+- **Install:** the app is downloaded. An install alone does not prove that the user has registered or experienced value.
+- **Signup/registration:** the user creates an account or supplies basic details.
+- **Activation:** the user completes a meaningful first action that demonstrates the app's core value. Define this specifically for the app (for example, completing onboarding and browsing a relevant catalogue; the class transcript did not establish a single mandatory activation event).
+- **Purchase:** the user completes a transaction.
+
+### 3. Campaign phases discussed
+- **First 15 days:** prioritise awareness and app installs. Suggested platforms included Meta and YouTube; Pinterest was raised as a relevant discovery platform for fashion.
+- **Next 15 days:** continue the campaign while shifting attention towards signup, activation, engagement and conversion, using early results to improve targeting and creative.
+
+Suggested calls to action included “Check out the collection,” “Install now” and “Learn more.” Match the CTA to the campaign objective and the destination.
+
+### 4. Engagement and retargeting strategy
+- Start with social image/video creatives and relevant fashion interests.
+- Review which audiences and creatives are producing meaningful results, not just installs.
+- Use consented first-party signals to segment users by behaviour and interest.
+- Build lookalike audiences from valuable converters where the platform and privacy settings allow it.
+- Retarget users with relevant product/category content rather than repeating the same generic ad.
+- Consider coupons or offers through email/push notifications where users have consented and the message is relevant.
+
+Possible behaviour buckets discussed include users who installed but stayed inactive, users who added to cart but did not purchase, and users who showed interest in a category such as shoes.
+
+### 5. App fit and acquisition quality
+The discussion raised an important strategic question: an app is not necessary for every business. A single-product brand may not have enough recurring utility to justify an app, while a broad catalogue or shopping experience may benefit from saved preferences, personalisation, convenience and repeat engagement.
+
+### 6. Evaluation
+Track the funnel beyond installs: install-to-signup rate, activation rate, cost per activated user, purchase conversion, retention and repeat purchase. Use these measures to decide whether to scale spend and which audiences to prioritise.
+
 <script src="assets/top-button.js"></script>

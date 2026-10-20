@@ -827,4 +827,96 @@ Tools mentioned for tracking, analytics and customer/audience analysis:
 - Instagram
 - WhatsApp / Mailchimp
 
+## Lecture 8
+**Date:** 6 October 2026
+
+### 1. GA4 Audiences
+Audiences group users who meet conditions based on dimensions and/or events. They can be used for remarketing, including when exported or used with Google Ads.
+
+- **Dimension example:** age group 18–24.
+- **Event example:** viewed a particular product or tattoo page.
+- **Combined audience example:** users aged 18–24 who viewed a selected page or completed a relevant event.
+- Audiences are useful when a marketer wants to reach a defined user group again.
+
+**Timing note from class:** the lecture discussed GA4 audience membership and the possibility of including recent prior activity (the transcript refers to a 30-day lookback). Exact eligibility and lookback behaviour depend on the audience configuration and product settings; verify in the account rather than assuming every audience automatically backfills.
+
+### 2. Audiences vs. Segments
+- **Audiences:** user groups intended for activation/remarketing; they are configured for an ongoing use case.
+- **Segments:** ad-hoc groups used to analyse historical GA data, especially in Explore. They behave like filters for analysis and can be changed without creating a remarketing audience.
+- Use segments when investigating what has already happened; use audiences when you intend to define users for future activation.
+
+### 3. GA4 Explore
+Explore is used to build custom reports and compare patterns that may not be visible in standard reports.
+
+**Dimensions and metrics**
+- Dimensions describe categories and usually appear as rows: country, age, device category, landing page.
+- Metrics are measured values and usually appear as columns: purchases, add-to-cart events, sessions, engagement, revenue.
+
+**Class exercise: build a report**
+1. Open Explore and start a simple exploration.
+2. Add a dimension such as Country.
+3. Add metrics such as Purchases and Add to carts.
+4. Place Country in Rows and the metrics in Values.
+5. Review which countries generate purchases and add-to-cart activity.
+6. Add a second dimension or segment only after the basic report is working.
+7. Try different visualisations and compare how the same data is presented.
+
+### 4. Comparison and interpretation exercises
+- Compare All Users with Direct Traffic.
+- Compare Mobile Traffic with All Users.
+- Use Country and Device Category together to investigate which country/device combination has the highest purchase count.
+- A landing-page report can combine Landing Page, Sessions and Bounce Rate. Sort by sessions and inspect high-traffic pages with unusually high bounce rates.
+- The lecture used examples such as 600 sessions and a 60% bounce rate as investigation thresholds, not universal performance benchmarks.
+
+### 5. Why this matters
+- Reports should answer a clear question rather than contain as many dimensions as possible.
+- Start with one dimension and one metric; then add complexity.
+- Path exploration can help identify navigation patterns and points where users leave a website, informing page structure and journey optimisation.
+
+### Practice checklist
+- [ ] Create a report with two dimensions and two metrics.
+- [ ] Add a segment and compare results.
+- [ ] Identify the country/device combination with the most purchases.
+- [ ] Find high-session landing pages and inspect their bounce rates.
+- [ ] Change the visualisation and explain which view makes the pattern easiest to interpret.
+
+## Lecture 9
+**Date:** 13 October 2026
+
+### 1. Google Ads campaign types
+The lecture covered five campaign families: Search, Display, Video, Shopping and App.
+
+- **Search:** text ads shown in response to search queries; commonly associated with PPC (pay-per-click) and search engine marketing (SEM).
+- **Display:** image/banner and other formats on third-party sites and apps in the Google Display Network (GDN). Major properties such as Meta and Amazon operate their own advertising ecosystems and are not part of the GDN.
+- **Video:** video ads, often on YouTube; video inventory can also appear in supported display environments.
+- **Shopping:** product-listing ads showing product details such as image, name and price. These typically require product data through Google Merchant Center. Shopify/WooCommerce integrations may simplify feed setup; custom stores may require a product feed.
+- **App:** campaigns designed to promote app installs or app engagement, depending on the setup.
+
+### 2. Performance Max versus traditional campaigns
+Performance Max uses Google automation to distribute ads across eligible Google inventory based on campaign goals, assets, signals and conversion measurement. Traditional Search/Display campaigns provide more explicit control over particular campaign types and settings.
+
+The professor's planning point was that a new client with limited conversion history may benefit from starting with a more controlled campaign to learn and gather reliable data before relying heavily on automation. Automation is not automatically the right choice for every new account. The decision should consider objective, tracking quality, budget, creative assets and the amount of useful conversion data.
+
+### 3. Google Keyword Planner
+Path discussed in class: Tools → Planning → Keyword Planner → Discover new keywords. The tool can provide keyword ideas, average monthly search estimates, top-of-page bid ranges and forecasts for potential clicks/costs. Estimates are planning inputs, not guaranteed outcomes.
+
+### 4. Ad groups and keyword intent
+Group keywords by closely related intent so that the ad and landing page match the search. Class examples included programme name, fees, placements, trainers, syllabus and start date. Separate ad groups can make copy and landing-page relevance easier to manage.
+
+### 5. Keyword match types
+- **Broad match:** can match searches related to the keyword's meaning and intent; it offers reach but may bring less relevant queries if not monitored.
+- **Phrase match:** targets searches that include the meaning of the keyword phrase, with additional words possible depending on current Google Ads matching rules.
+- **Exact match:** targets searches with the same meaning or intent, including close variants; it is not necessarily a literal character-for-character match.
+
+Review the actual search terms report and refine match types based on relevance and results.
+
+### 6. Negative keywords
+Negative keywords prevent ads from showing for unwanted searches. The class example used “cat test” as a desired keyword for a coaching-related context, while “cat blood test” or “cat urine test” represented irrelevant veterinary intent. Terms such as “blood” or “urine” may help exclude irrelevant traffic, but negative keyword match types must be selected carefully. An overly broad negative can block useful searches.
+
+### 7. Display Network CTR benchmarks discussed in class
+The lecture mentioned a typical GDN CTR range of approximately **0.35%–0.5%** and used **1% conversion rate** as an illustrative assumption. These were presented as rough planning benchmarks for situations where the planner has little prior data—not universal standards. Actual performance varies by audience, creative, placement, offer and landing page.
+
+### 8. Planning takeaway
+Start with the business objective, identify the audience and intent, select a campaign type, build tightly related ad groups, control irrelevant traffic with negatives, and evaluate performance using real campaign data.
+
 <script src="assets/top-button.js"></script>

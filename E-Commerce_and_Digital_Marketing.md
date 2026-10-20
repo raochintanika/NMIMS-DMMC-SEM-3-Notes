@@ -440,8 +440,6 @@ Areas mentioned:
 - Split traffic.
 - Compare the results.
 
----
-
 ## 3. Scaling E-Commerce Strategy
 
 The class discussed the following areas:
@@ -473,5 +471,25 @@ A key focus was:
 
 - Focus on your **best customer**.
 - Improve **website performance**.
+
+## Lecture 5
+**Date:** 10 October 2026
+
+### 1. E-commerce marketing: evolution
+Class notes traced the development from early web commerce and online marketplaces to social commerce and in-app shopping. Examples mentioned include marketplaces such as Amazon/Flipkart and social/in-app commerce experiences. The broad takeaway is that discovery, evaluation, transaction and post-purchase engagement increasingly happen across connected digital touchpoints.
+
+### 2. Brand-owned versus marketplace channels
+- **Brand-owned website/store:** more control over presentation, customer journey and first-party customer relationships, but the brand must generate traffic and manage the shopping experience.
+- **Marketplace:** offers existing shopper demand and platform infrastructure, but brands compete with other sellers and operate within marketplace rules and fees.
+- **Social/in-app commerce:** can shorten the distance between content discovery and purchase, but depends on platform capabilities and audience behaviour.
+
+### 3. Customer journey and behaviour analytics
+The class notes connect marketing to the customer journey: awareness, consideration, intent, purchase, retention and advocacy. Each stage requires a different message and metric. For example, reach/traffic may indicate awareness, product engagement may indicate consideration, conversion rate measures purchase completion, and repeat purchase/retention measures ongoing value.
+
+### 4. Marketing mix and execution
+A practical e-commerce plan combines audience understanding, product positioning, content, paid/owned channels, a usable website, checkout optimisation, customer service and post-purchase communication. Avoid treating traffic growth as success if visitors do not convert or return.
+
+### 5. Measurement
+Use the metrics relevant to the objective: traffic and source mix, conversion rate, average order value, customer acquisition cost, repeat purchase and customer lifetime value. Definitions and denominators must remain consistent when comparing campaigns.
 
 <script src="assets/top-button.js"></script>

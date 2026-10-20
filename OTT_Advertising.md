@@ -687,4 +687,34 @@ Check the storage size of OTT/apps used on your phone and compare them.
 
 **Core idea:** OTT is a business ecosystem where content, technology, marketing, pricing, audience, rights and profitability have to be continuously balanced.
 
+## Lecture 5
+**Date:** 9 October 2026
+
+### 1. The measurement challenge
+The lecture contrasted traditional linear television with digital/OTT viewing. Linear television does not create the same user-level digital footprint as an app or website, so audience measurement has historically relied on sampled measurement and estimates. The transcript refers to BARC and TAM in the context of television ratings; the exact status and role of each provider was not fully clear in the transcript.
+
+For brands, weak or delayed measurement can make it difficult to understand who saw an ad, how often it was seen and what impact it had. OTT environments can offer more digital delivery and targeting signals, but measurement still depends on platform access, definitions and reporting quality.
+
+### 2. Two sides of the OTT advertising challenge
+- **Brand/advertiser:** needs reach, audience relevance, transparent delivery, frequency control and credible outcome measurement.
+- **OTT publisher/platform:** needs to monetise inventory while protecting the viewing experience and retaining subscribers/users.
+
+### 3. OTT business models and audience groups
+The class discussed free/ad-supported and paid subscription audiences. Free users may generate advertising revenue; paid users contribute subscription revenue and may have different advertising exposure depending on the service. Subscriber count alone does not establish profitability: content, technology, marketing, licensing and operating costs matter.
+
+### 4. Planning a campaign
+The later class exercise considered a skincare brand and a hypothetical budget of US$1 million, with a smaller amount available for media after costs. The transcript includes illustrative allocations to mass-reach OTT, free/ad-supported platforms, targeted OTT, creator content and retargeting. Treat these as a classroom planning exercise, not a universal allocation.
+
+Potential roles for formats: 
+- **Brand-recall video:** builds recognition and memory.
+- **Educational/product video:** explains product use or benefits.
+- **Short reminder ad (e.g. six seconds):** reinforces a message among viewers with limited attention.
+- **Creator marketing:** uses creator-produced content or a creator's audience; classify it separately from standard platform inventory when reporting costs and results.
+
+### 5. Audience and placement fit
+For a skincare brand, consider contextually relevant beauty, lifestyle and regional-language content, alongside broad entertainment or sports inventory where appropriate. Explain why each placement reaches the intended audience. Do not label a placement “targeted” without specifying the audience or contextual logic.
+
+### 6. Budget discipline
+Separate media spend from production/creator costs. State the objective and rationale for each allocation, and ensure all line items add up to the usable budget. Evaluate reach, frequency, completion/view-through metrics and business outcomes according to the campaign objective and what the platform can reliably report.
+
 <script src="assets/top-button.js"></script>
