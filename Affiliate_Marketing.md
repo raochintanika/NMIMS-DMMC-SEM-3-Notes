@@ -1,5 +1,4 @@
-# Affiliate Marketing — Exam Study Pack
-**PGPDMMC | Semester III | Exam sequence: 17 December 2026**
+# Affiliate Marketing
 
 This study pack has exactly three parts:
 1. Combined master notes

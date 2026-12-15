@@ -1,5 +1,4 @@
-# OTT Advertising — Exam Study Pack
-**PGPDMMC | Semester III | Exam: 16 December 2026**
+# OTT Advertising
 
 This file has exactly three parts:
 1. Combined master notes

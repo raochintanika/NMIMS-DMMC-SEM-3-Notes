@@ -1,4 +1,4 @@
-# Digital Media Planning & Buying — Exam Study Pack (3 Parts)
+# Digital Media Planning & Buying
 
 **Purpose:** Exam revision built from the available course study edition, class updates and existing master-note material. This is a separate study pack; original notes are not replaced.
 

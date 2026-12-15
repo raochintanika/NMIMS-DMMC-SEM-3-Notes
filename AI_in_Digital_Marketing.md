@@ -1,6 +1,4 @@
-# Artificial Intelligence in Digital Marketing — Exam Study Pack (3 Parts)
-
-**PGPDMMC | Semester III**
+# Artificial Intelligence in Digital Marketing
 
 This pack follows the same three-part structure as the supplied exam-pack examples. The combined notes below preserve the available syllabus-aligned study edition and its source labels.
 
