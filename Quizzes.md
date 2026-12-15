@@ -52,6 +52,4 @@ Test your understanding of the Semester 3 lecture notes with **20 multiple-choic
 
 **Total question bank:** 160 MCQs across 8 subjects.
 
-**NMIMS — PGPDMMC | Semester III**
-
 *Revision support based on the available subject notes. This is not an official professor-issued question bank.*
