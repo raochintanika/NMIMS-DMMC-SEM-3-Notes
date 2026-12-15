@@ -309,39 +309,44 @@ The suitable format depends on the campaign objective, audience, content context
 
 Do not select a format only because it is available. Explain why it fits the intended audience and campaign objective. **[Professor/Class]**
 
-### 7.4 Ad insertion technology
 
-**Ad insertion** is the process of placing an advertisement into a streaming experience at the intended point. The platform identifies an ad opportunity, an ad decisioning system selects an eligible advertisement, and the ad is delivered and played as part of the viewing experience. **[Professor/Class]**
+### 7.4 Ad Insertion Technology
+
+Ad insertion means adding advertisements into a video while someone is watching content on an OTT platform.
+
+There are two main methods:
 
 #### CSAI — Client-Side Ad Insertion
-- The viewer's app, player or device manages the switch between the programme and the advertisement.
-- The player requests an ad when it reaches an ad opportunity.
-- The ad is delivered separately from the main content stream.
-- The player switches from programme playback to ad playback and then back again.
-- Challenges can include playback transitions, device compatibility and ad-blocking.
 
-**Remember:** CSAI = the client/player is responsible for ad playback and switching.
+- The viewer's app or video player handles the advertisement.
+- When an ad break comes, the player requests and plays a separate advertisement.
+- After the ad finishes, the player switches back to the main programme.
+- This switching can sometimes cause interruptions or compatibility issues.
+
+**Example:** Your OTT app pauses the show, plays an advertisement and then resumes the show.
+
+**Remember:** CSAI = The viewer's device handles the ad.
 
 #### SSAI — Server-Side Ad Insertion
-- The advertisement is stitched into the streaming media on the server side before it reaches the viewer.
-- The server identifies an ad break and selects suitable ad content.
-- The ad media is assembled into the programme stream.
-- The viewer receives a more continuous stream that can create a TV-like experience.
-- Measurement, tracking and creative compatibility still require careful implementation.
 
-**Remember:** SSAI = the ad and programme segments are assembled server-side.
+- The streaming server adds the advertisement to the video stream before sending it to the viewer.
+- The server joins the programme and advertisement segments.
+- The viewer receives them as one continuous stream.
+- This can create a smoother, more TV-like viewing experience.
+- Ad tracking and measurement still need to be handled properly.
 
-#### CSAI vs SSAI — comparison
+**Example:** The server combines the show and advertisement before sending the video to your device.
 
-| Parameter | CSAI | SSAI |
-|---|---|---|
-| Where insertion/playback is handled | Client/player/device | Server-side stream assembly |
-| Delivery | Ad is delivered separately from the main content stream | Ad is stitched into the stream |
-| Viewing experience | Player switches between content and ad | Can feel more continuous |
-| Challenges | Device variability, playback transitions and ad-blocking | Server complexity, ad tracking and creative compatibility |
-| Measurement | Requires client-side tracking/validation | Also requires tracking/validation; implementation differs |
+**Remember:** SSAI = The server adds the ad to the stream.
 
-Neither approach is automatically best for every platform or use case. Do not say SSAI eliminates all ad-blocking or measurement problems. **[Professor/Class]**
+#### CSAI vs SSAI
+
+| CSAI | SSAI |
+|---|---|
+| Ad handled by the viewer's device/player | Ad assembled by the streaming server |
+| Ad delivered separately | Ad joined with the video stream |
+| Player switches between show and ad | Can provide a smoother transition |
+| Challenges include interruptions and device compatibility | Challenges include tracking and technical compatibility |
 
 ### 7.5 Ad breaks, ad pods and ad slots
 
@@ -444,18 +449,9 @@ Metrics must be interpreted using the platform's definitions. Do not compare two
 
 ### 7.12 Classroom campaign-planning exercise
 
-The course notes include a classroom activity for a new smartphone brand launching in India with a **₹50 lakh budget** and a target audience of **18–35-year-olds**. The campaign plan should answer:
-1. Which OTT platform would you choose, and why?
-2. Which advertising formats would you use?
-3. Would you choose pre-roll, mid-roll, pause ads or branded content? Explain the choice.
-4. How would you target the audience?
-5. Which campaign metrics would you track?
-
 A useful planning sequence is:
 
 **Objective → Audience → Platform/content context → Format/placement → Targeting → Budget → Measurement**
-
-The skincare campaign exercise in the class notes also asks students to connect format roles and placement to the intended audience. The full numerical allocation of its hypothetical **US$1 million** budget was not preserved; do not invent percentages or budget splits.
 
 Formats and roles discussed in that exercise:
 - **Brand-recall video:** build recognition and memory.
@@ -464,26 +460,6 @@ Formats and roles discussed in that exercise:
 - **Creator marketing:** creator-produced content or creator audience; keep creator costs/reporting distinct from platform ad inventory.
 
 Placement considerations include beauty/lifestyle content, relevant regional-language content, and broader entertainment or sports where they support the reach objective. Separate media spend from production and creator costs; explain each allocation and ensure the budget adds up. **[Professor/Class]**
-
-### 7.13 Classroom discussion prompts
-
-Prepare to discuss:
-- Why might two viewers watching the same programme see different advertisements?
-- Why might a brand prefer OTT advertising over television advertising?
-- What is the difference between CSAI and SSAI?
-- Why are pause-screen advertisements an interesting format?
-- Can OTT advertising be more effective than social media advertising? What would effectiveness mean for the campaign objective?
-- What challenges can arise when advertising on a subscription-based platform?
-
-For the final two questions, build an answer around the campaign objective, audience, context, available inventory, user experience, cost and measurement. Do not assume one channel is always more effective. **[Professor/Class question; AI Study Support for answer framework]**
-
-### Class observation activity
-Identify 4–5 brands advertising on OTT and record:
-1. Brand name.
-2. OTT app/platform.
-3. Content watched.
-4. Type of ad.
-5. Ad placement.
 
 ## 8. Syllabus gaps — AI study support
 
