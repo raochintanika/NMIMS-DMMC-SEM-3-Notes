@@ -434,7 +434,7 @@ A phone can consume OTT content, but it is not a connected television. OTT conte
 | **Impressions** | Number of ad deliveries/serves reported. |
 | **Reach** | Number of unique viewers reached, according to the platform's definition. |
 | **Frequency** | Average number of exposures per reached viewer; conceptually impressions ÷ reach when definitions and bases align. |
-| **VTR — View-Through Rate** | View-through measure as defined for the campaign/platform. Check the platform's exact definition. |
+| **VTR — View-Through Rate** | View-through rate (VTR) is the percentage of video ad impressions that turn into counted views. |
 | **Completion rate** | Percentage of eligible ad plays/views watched to completion, according to the platform's denominator. |
 | **CTR — Click-Through Rate** | Clicks relative to impressions, commonly calculated as clicks ÷ impressions × 100. |
 | **CPM — Cost Per Mille** | Cost per thousand impressions. |
