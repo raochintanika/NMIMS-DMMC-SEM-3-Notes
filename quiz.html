@@ -147,17 +147,20 @@
 
             document.getElementById("options").innerHTML = "";
 
-            questions = await loadQuiz(subject);
+            try {
+                questions = await loadQuiz(subject);
+            } catch (error) {
+                questions = [];
+                console.error("Quiz loading failed:", error);
+            }
 
             currentQuestion = 0;
             score = 0;
             wrongTopics = [];
 
             if (questions.length === 0) {
-
                 document.getElementById("questionText").textContent =
-                    "No quiz questions could be loaded.";
-
+                    "No quiz questions could be loaded. Please check the quiz-data.js file and subject key.";
                 return;
             }
 
@@ -247,8 +250,10 @@
             explanation.className =
                 "quiz-explanation";
 
-            explanation.innerHTML =
-                `<strong>Explanation:</strong> ${question.explanation}`;
+            const explanationLabel = document.createElement("strong");
+            explanationLabel.textContent = "Explanation: ";
+            explanation.appendChild(explanationLabel);
+            explanation.appendChild(document.createTextNode(question.explanation));
 
             document.getElementById("options")
                 .appendChild(explanation);
@@ -345,8 +350,8 @@
         }
 
         function goBack() {
-    window.location.href = "Quizzes.html";
-}
+            window.location.href = "Quizzes.html";
+        }
 
         const params =
             new URLSearchParams(window.location.search);
