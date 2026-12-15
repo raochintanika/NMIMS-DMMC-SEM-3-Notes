@@ -223,8 +223,15 @@ Class flow:
 **Content → Cloud → CDN → Internet → User Device**
 
 - **Cloud:** stores/processes content and supports platform infrastructure.
-- **CDN (Content Delivery Network):** distributes content efficiently from infrastructure closer to users, helping deliver streams.
+- **CDN (Content Delivery Network):** a network of distributed servers that delivers digital content to users from a server location closer to them. In OTT, it helps deliver video streams efficiently and supports smoother playback.
 - **Internet:** carries the stream to the viewer.
+
+### CDN — simple explanation
+A **Content Delivery Network (CDN)** is a group of servers placed in different locations. Instead of every viewer receiving video content from one central server, the CDN can deliver it from a nearby server. This reduces the distance the data needs to travel and helps reduce loading time, buffering and delays.
+
+**OTT example:** When viewers in Mumbai and Delhi stream the same programme, a CDN can deliver the video to each viewer through suitable nearby server locations rather than sending every stream from one distant central location.
+
+**Remember:** The CDN helps deliver the content; it does not create the programme or replace the internet connection.
 - **User device:** screen/device on which content is consumed.
 
 Cloud providers named in class: Azure and AWS.
