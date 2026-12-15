@@ -41,15 +41,22 @@ This file has exactly three parts:
 - The lecture notes mention BARC and TAM, but their exact roles in that lecture are unclear. **[Source unclear]**
 - OTT can provide more granular delivery/audience signals, but platform-reported metrics are not automatically comparable across services.
 
-### “Hoarding” — source ambiguity
-The notes use “Hoarding” in two contexts:
-1. “Hoarding data” in relation to IP tracking/approximation of audience exposure.
-2. A Netflix “Hoarding” campaign described as a PR stunt/innovation example for brand positioning and public buzz.
+### “Hoarding” — two separate class references
+The word **“Hoarding”** appears in two different contexts. They should not be treated as one concept.
 
-The notes say the terminology should be confirmed with the professor. Do not merge these meanings or present the first as a definite measurement method. **[Source unclear]**
+1. **“Hoarding data” and audience exposure:** The class notes connect this phrase with IP tracking and estimating audience exposure. However, the exact term and the method being described are unclear. Do not present “hoarding data” as an established OTT measurement technique. The intended meaning should be confirmed with the professor. **[Source unclear]**
+2. **Netflix “Hoarding” campaign:** A separate class example describes a Netflix campaign/stunt as a PR or innovation activity intended to attract public attention, generate conversation and create brand buzz/positioning. This is a marketing example, not an audience-measurement method. **[Professor/Class; terminology to confirm]**
+
+**Key distinction:** The first reference concerns an unclear audience-data/exposure concept; the second concerns a PR/brand-positioning example. Do not merge them.
 
 ### Local and regional OTT content
-Content choices can depend on audience preferences, content rights, language/localisation and censorship or market restrictions. The Middle East/Hindu-content example in the notes is a professor's illustration, not a universal statement. **[Professor/Class]**
+OTT platforms may adapt their content libraries for different markets. Content selection and availability can depend on:
+- **Audience preferences:** genres, stories and formats that appeal to viewers in that market.
+- **Content rights:** whether the platform has permission to distribute a title in that territory.
+- **Language and localisation:** subtitles, dubbing and regional-language versions.
+- **Censorship and market restrictions:** applicable local rules or other market-specific restrictions.
+
+The Middle East/Hindu-content example in the class notes is a professor's illustration of regional content considerations. It is not a universal statement about audiences in the Middle East or a rule that applies to every OTT platform. **[Professor/Class]**
 
 ## 2. OTT monetisation models
 
@@ -62,12 +69,19 @@ Content choices can depend on audience preferences, content rights, language/loc
 | **FAST** — Free Ad-Supported Streaming TV | Free, scheduled/linear internet-delivered channels funded by ads | Advertising revenue |
 | **Hybrid** | Combines models, e.g. SVOD + AVOD + FVOD | Multiple revenue sources |
 
-**FAST [Professor/Class]:** Scheduled, EPG-style linear programming delivered over the internet and funded by ads. The source note that FAST requires no subscription/login is marked for verification.
+**FAST [Professor/Class]:** FAST (Free Ad-Supported Streaming TV) provides scheduled, EPG-style linear channels over the internet and is funded by advertising. Unlike on-demand viewing, viewers generally watch according to a channel's programme schedule. The class notes also state that FAST requires no subscription/login, but this specific detail is marked for verification and should not be treated as a universal requirement or defining feature.
 
-**Premium model [Syllabus gap]:** The course guide mentions “Premium”, but the available class notes do not explain it separately.
+**Premium model [Syllabus gap]:** The course guide mentions “Premium”, but the available class notes do not explain it as a separate model. For basic conceptual understanding only, a premium offering generally means paid access to enhanced content, features or benefits, sometimes through a higher-priced tier. This is **AI Study Support**, not a definition recovered from the professor's notes. Confirm the exact meaning and expected treatment with the professor if it is important for the examination.
 
 ### Hybrid model — class case
-The notes describe an animation/fiction platform (“Anfiction”, as transcribed in class) with 18 million installs using SVOD + AVOD + FVOD. The rationale was that audiences differ in age, time spent, frequency of use and willingness to pay. Treat the platform name and install figure as class-case details, not independently verified data. **[Professor/Class; Verify]**
+The class notes describe an animation/fiction platform, transcribed as **“Anfiction”**, with a reported **18 million installs**. The example combines:
+- **SVOD:** subscription-based access.
+- **AVOD:** access supported by advertising.
+- **FVOD:** free-to-access content.
+
+The rationale discussed in class was that audience members differ in age, time spent, frequency of use and willingness to pay. A hybrid model can therefore serve multiple audience segments: some may prefer free content, some may accept advertisements, and others may pay for a subscription.
+
+Treat **“Anfiction”** and the **18 million installs** as class-case details only. The platform name may be a transcription and the install figure has not been independently verified. The example illustrates the logic of combining monetisation models; it should not be quoted as verified industry data. **[Professor/Class; Verify]**
 
 ### Who pays?
 OTT costs may be borne by:
