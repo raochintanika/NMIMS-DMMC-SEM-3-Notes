@@ -1,720 +1,414 @@
-# OTT Advertising
-**Credits:** 2
+# OTT Advertising — Exam Study Pack
+**PGPDMMC | Semester III | Exam: 16 December 2026**
 
-## Lecture 1
-**Date:** 21 August 2026
+This file has exactly three parts:
+1. Combined master notes
+2. Professor/class priority topics
+3. 20 practice questions
 
-## 1. OTT
-**OTT = Over The Top** — content/services delivered over the internet, bypassing traditional broadcast/cable infrastructure.
+## Source labels
+- **[Professor/Class]**: present in the available lecture notes/study edition.
+- **[AI Study Support]**: explanatory support added for understanding syllabus gaps; not represented as professor-taught material.
+- **[Source unclear]**: the source wording/context is uncertain.
+- **[Syllabus gap]**: named in the course guide but not adequately covered in the available class notes.
 
-- Netflix used as the class example.
-- OTT is a **non-linear** medium.
-- **DTH** = satellite/signal-based delivery
-- **Cable** = physical cable network
-- **OTT** = internet-based delivery
+---
 
-## 2. Traditional TV vs OTT
+# PART 1 — COMBINED MASTER NOTES
+
+## 1. What is OTT?
+
+**OTT (Over-The-Top)** means content or services delivered over the internet, bypassing traditional broadcast or cable infrastructure. Netflix was the class example. OTT is generally non-linear/on-demand. **[Professor/Class]**
+
+- **DTH:** satellite/signal-based delivery.
+- **Cable TV:** delivery through a physical cable network.
+- **OTT:** internet-based delivery.
+
+### Traditional TV vs OTT
 
 | Traditional TV | OTT |
 |---|---|
 | Fixed schedule / EPG | On-demand |
-| Local or national | Global content |
-| Family/group viewing | Individual consumption |
-| Limited user-level tracking | Tracks detailed user behaviour/metrics |
-| Geographic limitations | No traditional geographic boundary |
+| Often local or national distribution | Can reach audiences across regions |
+| Commonly family/group viewing | Often individual/device-based viewing |
+| Limited user-level tracking | Can provide more detailed viewing signals |
 | Linear | Non-linear |
+| More fixed inventory and scheduling | More flexible inventory and delivery |
 
-## 3. TRP (Television Rating Point)
-TRP is based on **sampling**, not a full population count.
-*(Fact-check: confirmed — in India, TRP is measured by BARC using "Bar-O-meters" installed in a panel of tens of thousands of households, extrapolated to represent the whole viewing population. Since it's sample-based, it's an estimate, not a perfect count — matching your notes.)*
+**Advertising perspective:** Traditional TV is associated with mass reach and scheduled exposure. OTT can offer more personalisation, audience targeting, flexible inventory and more granular delivery measurement. Measurement quality still depends on platform access and reporting definitions. **[Professor/Class]**
 
-## 4–5. Hoarding — Two Uses in Class
+### TRP and measurement
+- **TRP (Television Rating Point):** a sample-based estimate of television audience viewing, not a count of every viewer.
+- The lecture notes mention BARC and TAM, but their exact roles in that lecture are unclear. **[Source unclear]**
+- OTT can provide more granular delivery/audience signals, but platform-reported metrics are not automatically comparable across services.
 
-The term **“Hoarding”** was used in two different contexts during the lecture.
+### “Hoarding” — source ambiguity
+The notes use “Hoarding” in two contexts:
+1. “Hoarding data” in relation to IP tracking/approximation of audience exposure.
+2. A Netflix “Hoarding” campaign described as a PR stunt/innovation example for brand positioning and public buzz.
 
-### Hoarding Data — Section 4
+The notes say the terminology should be confirmed with the professor. Do not merge these meanings or present the first as a definite measurement method. **[Source unclear]**
 
-In this context, **Hoarding** was discussed in relation to **IP tracking/approximation** for understanding audience exposure.
+### Local and regional OTT content
+Content choices can depend on audience preferences, content rights, language/localisation and censorship or market restrictions. The Middle East/Hindu-content example in the notes is a professor's illustration, not a universal statement. **[Professor/Class]**
 
-- The data is an approximation.
-- It does not provide perfectly accurate audience-level measurement.
+## 2. OTT monetisation models
 
-> **Note:** The exact terminology and meaning should be confirmed with the professor before the exam.
+| Model | Meaning | Revenue logic |
+|---|---|---|
+| **TVOD** — Transactional Video on Demand | Pay/rent for an individual title | Payment per title |
+| **AVOD** — Advertising Video on Demand | Free to viewer; funded by ads | Advertiser pays platform |
+| **FVOD** — Free Video on Demand | Free-to-access content; not necessarily ad-funded | May support sampling/engagement or another model |
+| **SVOD** — Subscription Video on Demand | Recurring subscription fee | Subscriber pays monthly/quarterly/yearly |
+| **FAST** — Free Ad-Supported Streaming TV | Free, scheduled/linear internet-delivered channels funded by ads | Advertising revenue |
+| **Hybrid** | Combines models, e.g. SVOD + AVOD + FVOD | Multiple revenue sources |
 
-### Netflix “Hoarding” Campaign — Section 5
+**FAST [Professor/Class]:** Scheduled, EPG-style linear programming delivered over the internet and funded by ads. The source note that FAST requires no subscription/login is marked for verification.
 
-In this context, the **Netflix “Hoarding” Campaign** was discussed as an example of:
+**Premium model [Syllabus gap]:** The course guide mentions “Premium”, but the available class notes do not explain it separately.
 
-- PR stunt
-- Innovation
-- Brand positioning
-- Creating public conversation and buzz
+### Hybrid model — class case
+The notes describe an animation/fiction platform (“Anfiction”, as transcribed in class) with 18 million installs using SVOD + AVOD + FVOD. The rationale was that audiences differ in age, time spent, frequency of use and willingness to pay. Treat the platform name and install figure as class-case details, not independently verified data. **[Professor/Class; Verify]**
 
-The two uses of **“Hoarding”** appear to refer to different concepts, so the distinction should be confirmed with the professor.
+### Who pays?
+OTT costs may be borne by:
+- Consumer (subscription/rental).
+- Brand/advertiser (advertising spend).
+- Platform (technology, content and operating costs).
+- Content provider/developer (production or delivery investment).
 
-## 6. Local OTT Content
-Depends on: audience preferences, content rights, censorship differences.
-*(The "Middle Eastern countries — no Hindu content" example is preserved as your professor's specific illustration, not a universal or verified claim — treat it as a class example, not a fact to cite elsewhere.)*
+“Free” viewing does not mean the service is cost-free to operate. **[Professor/Class]**
 
-## 7. Traditional TV vs OTT — Advertising Positioning
+## 3. OTT business economics — CFO perspective
 
-| Traditional TV | OTT |
-|---|---|
-| Limited personalization | Greater personalization |
-| Linear | Non-linear |
-| Mass audience | Target audience |
-| Fixed inventory | Flexible inventory |
-| Fixed infrastructure | Portable infrastructure |
+The lecture used a hypothetical platform with **100 subscribers paying ₹199/month**. This is top-line revenue before expenses.
 
-## 8. OTT Monetization Models
-*(Fact-check: all four definitions below match standard industry usage.)*
-- **TVOD** (Transactional VOD): pay/rent per title — e.g., renting a new release for a limited window, sometimes with early access.
-- **AVOD** (Advertising VOD): free to watch, monetized via ads.
-- **FVOD** (Free VOD): free content, often used for sampling/engagement (distinct from AVOD in that it isn't necessarily ad-funded — though in practice the two overlap heavily).
-- **SVOD** (Subscription VOD): recurring subscription fee; some plans may still include ads (an "ad-supported subscription tier").
+### Three primary cost groups
+1. **Technology:** cloud, storage, product development, CDN, streaming infrastructure, maintenance and resources.
+2. **Content:** creation, acquisition, licensing/rights, localisation, regular development and refreshing the library.
+3. **Marketing:** performance marketing, communication, influencer marketing and PR.
 
-### Quick Revision
-- **OTT:** Internet-delivered, non-linear, on-demand
-- **Traditional TV:** Scheduled, linear, mass-audience
-- **TRP:** Sample-based TV measurement
-- **TVOD / AVOD / FVOD / SVOD:** Pay-per-title / Ad-funded / Free / Subscription
+Other operating costs in the notes include employees, operations, rent, equipment, legal costs and research.
 
-## Lecture 2
-**Date:** 4 September 2026
+### Profitability cycle
+**More relevant/fresh content → stronger audience interest → potential subscriber growth → revenue opportunity.**
 
-## 1. FAST Channels
-**FAST = Free Ad-Supported Streaming Television** — linear, scheduled (EPG-style) programming delivered over the internet, funded by ads.
+Growth is not automatic. Marketing, reliable technology, sensible pricing and retention also matter. If content is not refreshed or no longer matches audience interests, users may stop returning, churn can rise and revenue can decline.
 
-*(Clarification: the "Free" in FAST is a defining feature, not just implied — FAST channels require no subscription or login at all, unlike SVOD. Your notes' formula "Linear programming + Internet delivery + Ads" is accurate but worth remembering the "no-subscription/free-to-access" part explicitly, since that's what distinguishes FAST from a paid vMVPD service.)*
-
-## 2. OTT Ecosystem
-**Content → Cloud → CDN → Internet → User Device**
-
-- **Cloud:** stores/processes content
-- **CDN (Content Delivery Network):** distributes streamed content efficiently from cloud to device
-
-## 3. Cloud Infrastructure
-Major providers discussed: **Azure, AWS** (both real, major cloud infrastructure providers — correct).
-
-## 4. OTT Case Study
-- Genre: Animation/Fiction, "Anfiction" (as named in class), 18M installs
-- **Monetisation:** Hybrid — SVOD + AVOD + FVOD
-- **Why hybrid:** caters to young audiences, varying time-on-platform, occasional viewers, and different willingness to pay across the user base
-
-## 5. Monetisation Factors
-Two major cost drivers: **Cost of the App** + **Cost of Content**
-
-**App costs:** development, technology, maintenance, resources, marketing, cloud infrastructure, CDN
-**Content costs:** production, acquisition, rights, localisation, marketing
-
-**Content acquisition example:** Korean content → acquired → localised into Hindi/English for the target market.
-
-## 6. Top Content Categories (as discussed)
-Bollywood, Astrology, Spiritual/Devotional, Sports
-
-## 7. OTT Marketing Costs
-**Traditional media** (Print, Outdoor, TV, Radio) — challenges: attention, cost, measurability, visibility, limited audience-level data.
-**Digital media** (social, email, performance marketing, influencers, telemarketing) — advantage: far more measurable audience behaviour data.
-
-## 8. CDN (recap)
-**CDN = Content Delivery Network** — part of the delivery infrastructure: **Cloud → CDN → Internet → Device → Stream**
-
-## 9–10. User Journey: Acquisition → User → Active User
-- **Acquisition:** Installs → Users
-- **User:** has installed/has an account — not necessarily active
-- **Active User:** actually engages (watches, clicks, browses, interacts)
-
-> Install ≠ active use — an installed app doesn't guarantee an engaged user.
-
-## 11. Engagement & CLV/LTV
-Key metrics: Installs, Users, Active Users.
-**CLV/LTV (Customer/Lifetime Value):** the goal isn't just acquisition — it's understanding a user's long-term value to the platform.
-
-## 12. Subscription Periods
-Monthly, Quarterly, Yearly — platforms can structure plans around different billing cadences.
-
-## 13. Engagement Tactics
-1. Personalised recommendations
-2. Notifications (new episode/content, reminders)
-3. Offers (subscription, re-subscription, consumption)
-4. Watchlist
-5. Watch Party (shared viewing)
-6. Rewards
-7. Newer content (reason to return)
-8. Nostalgia value/calendar (old shows, festivals, anniversaries, seasonal content)
-
-## 14. Overall OTT Flow
-**Acquisition → Install → User → Active User → Engagement → Subscription/Revenue → Retention**
-
-> Acquisition alone isn't enough — platforms must convert installs into active, engaged, retained, high-LTV users.
-
-### Quick Revision — 4 September 2026
-- **FAST:** Free + Linear/EPG-style + Internet + Ads
-- **OTT Ecosystem:** Cloud → CDN → Internet → Device → Streaming
-- **Monetisation:** SVOD + AVOD + FVOD = Hybrid Model
-- **Costs:** App Cost + Content Cost (Production + Acquisition + Localisation + Rights; Marketing + Cloud + Maintenance + Resources + CDN)
-- **Content categories:** Bollywood, Astrology, Spiritual/Devotional, Sports
-- **User journey:** Installs → Users → Active Users → Engagement
-- **Value metric:** CLV/LTV
-- **Subscription periods:** Monthly / Quarterly / Yearly
-- **Engagement tactics:** Recommendations, Notifications, Offers, Watchlist, Watch Party, Rewards, New Content, Nostalgia/Calendar
-
-> **Core learning:** Acquiring a user is only the beginning — the platform must keep them active and engaged to generate long-term value.
-
-## Lecture 3
-**Date:** 18 September 2026
-
-## 1. OTT Monetization — Who Pays?
-
-The OTT ecosystem always has a cost. Someone in the ecosystem has to bear that cost.
-
-The cost may be borne by:
-- Consumer
-- Brand
-- Platform
-- Content provider/developer
-
-The lecture connected this to the monetization models discussed in the previous lectures.
-
-> **Key idea:** OTT content and streaming are not free to produce or operate. The cost is carried by someone in the ecosystem.
-
-## 2. OTT Business Case — CFO Perspective
-
-A case study was discussed from the perspective of a **CFO (Chief Financial Officer)**.
-
-The CFO's role is to manage:
-- Finances
-- Profitability
-- Balance sheet
-- P&L
-
-### Example discussed
-
-A hypothetical OTT company has:
-- **100 subscribers**
-- **₹199 per month** subscription
-
-The subscription revenue represents the **top-line revenue** before reductions/costs.
-
-The lecture then examined the major costs that an OTT company has to manage.
-
-## 3. Major OTT Cost Components
-
-Three primary costs discussed were:
-
-### 1. Technology
-Includes:
-- Cloud
-- Storage
-- Product development
-- CDN
-- Streaming/product infrastructure
-
-### 2. Content
-Includes:
-- Content creation
-- Content acquisition
-- Regular content development
-- Refreshing the content library
-
-### 3. Marketing
-Includes:
-- Performance marketing
-- Communication
-- Influencer marketing
-- PR/marketing activities
-
-> Even a small OTT company needs some form of marketing and communication to acquire customers.
-
-Other operating costs can also include:
-- Employees/resources
-- Operations
-- Rent
-- Laptops/equipment
-- Legal costs
-- Research
-
-## 4. Content Development as a Continuous Cost
-
-Content cannot remain static forever.
-
-If an OTT platform keeps showing the same content without refreshing its library:
-- Users may stop returning
-- Subscribers may churn
-- Revenue can decline
-
-Therefore, OTT platforms need to keep investing in **content development and content refreshment**.
-
-This creates a balance between:
-- Content investment
-- Subscriber growth
-- Marketing investment
-- Profitability
-
-> **CFO perspective:** The platform has to continuously balance how much it spends on content and marketing against the revenue generated by subscribers.
-
-## 5. OTT Profitability Cycle
-
-The lecture discussed the relationship between content, subscribers and marketing.
-
-One side of the cycle is:
-
-**More Content → More Subscribers**
-
-From the CFO perspective:
-
-**More Investment in Content → Potential Subscriber Growth → Higher Revenue**
-
-But marketing is also required to establish and grow that revenue.
-
-Therefore, OTT profitability involves continuously balancing:
-- Content
-- Technology
-- Marketing
-- Operations
-- Subscriber growth
-- Revenue
-
-## 6. OTT Advertising — Practical Observation Activity
-
-Students were asked to observe OTT platforms and identify brands currently advertising on OTT.
-
-### Task
-
-Identify **4–5 brands** advertising on OTT.
-
-For each example, note:
-
-1. **Brand name**
-2. **OTT app/platform**
-3. **Content watched**
-4. **Type of ad**
-5. **Ad placement**
-
-Examples of ad placements discussed:
-- Pre-roll / starter ad
-- Mid-roll
-- End-roll
-
-The purpose is to understand OTT advertising and monetization through practical observation.
-
-## 7. Ad-Funded / Brand-Backed Content
-
-The lecture also discussed content that is supported or backed by advertisers.
-
-Some programmes can be **ad-funded**, where brands support the content and advertising is integrated into the programme/content environment.
-
-Students were encouraged to observe:
-- In-content placements
-- Brand integrations
-- Ad-funded programmes
-- Other forms of branding within OTT content
-
-## 8. Customer Churn in OTT
-
-**Churn** means a subscriber stops or cancels their subscription.
-
-For an OTT platform:
-
-**Subscriber → Unsubscribes → Customer Churn**
-
-Customer churn directly affects the profitability of customer acquisition.
-
-For example, if a platform spends heavily on marketing to acquire a customer but the customer leaves quickly, the platform may not recover its acquisition cost.
-
-## 9. Major Reasons for OTT Churn
-
-Reasons discussed in class include:
-
-### Content
-- Content becomes dated
-- Content is not refreshed
-- Content does not match the customer's genre/interests
-
-### Price
-- Subscription becomes expensive
-- Price changes after an introductory offer
-- Customer feels the price is not justified
-
-### Too Many Ads
-A highly cluttered advertising experience can affect the customer experience.
-
-### Notifications
-Customers may dislike excessive notifications and interruptions.
-
-### Technology / App Experience
-Issues discussed included:
-- App UI
-- App performance
-- Storage limitations
-- App size
-
-### Event-Based Subscription
-Some customers subscribe for a particular event or sports season and unsubscribe once the event is over.
-
-Examples discussed included sports and other event-based content.
-
-## 10. Introductory Pricing
-
-OTT platforms may use an introductory price to acquire customers.
-
-Example discussed:
-
-**₹99 introductory price → ₹199 renewal price**
-
-A customer may subscribe because of the initial lower price and later unsubscribe when the price increases.
-
-Therefore, **price changes** can contribute to churn.
-
-## 11. Paid User vs Free User — Case Study
-
-A case study compared two users:
-
-### Free User
-- Pays **₹0**
-- Watches **40 hours per week**
-
-### Paid User
-- Pays **₹199 per month**
-- Watches **2 hours per week**
-
-Asked to evaluate:
-
-- Which user is more valuable?
-- Why?
-- Which user is more likely to be retained?
-- What should the platform consider before making the decision?
-
-### Key discussion
-
-For an **ad-supported OTT platform**, the free user's viewing volume can be valuable because advertising revenue depends on impressions and audience volume.
-
-The lecture highlighted that **CPM in India is relatively low**, so ad-supported OTT models need significant audience volume for advertising revenue to make sense.
-
-Therefore:
-
-**Ad-Supported OTT → Volume is important**
-
-For a paid platform:
-
-**Paid User → Direct subscription revenue**
-
-The value of each user depends on the platform's business model and strategy.
-
-> There is no single right answer. The platform has to consider its own business model, pricing, audience, marketing and customer acquisition strategy.
-
-## 12. OTT Pricing & Business Strategy
-
-The lecture discussed how OTT platforms balance:
+### Pricing strategy
+The class framework:
 
 **Price ↔ Volume ↔ Cost ↔ Revenue**
 
-A platform may choose:
-- Lower pricing to acquire more subscribers
-- Higher pricing with a smaller/niche audience
-- Different pricing for different markets
-- Short-duration or "sachet" pricing
-- Longer subscription plans
+Options include:
+- Lower price to attract more subscribers.
+- Higher price for a niche audience.
+- Different prices across markets.
+- Short-duration “sachet” plans (class examples: 1-day, 2-day, 7-day).
+- Monthly, quarterly or yearly subscriptions.
 
-### Sachet Pricing
+A platform must consider whether short plans generate enough lifetime value to justify acquisition and marketing costs.
 
-Examples discussed included:
-- 1-day pricing
-- 2-day pricing
-- 7-day pricing
+**Introductory pricing example:** ₹99 introductory price → ₹199 renewal price. A price increase can trigger cancellations if customers do not perceive enough value. **[Professor/Class]**
 
-However, the platform must consider whether short-duration pricing actually produces enough lifetime value to justify acquisition and marketing costs.
+### Paid user vs free user — class case
+- Free user: pays ₹0, watches 40 hours/week.
+- Paid user: pays ₹199/month, watches 2 hours/week.
 
-> **Key idea:** Pricing decisions must be connected to customer acquisition cost, subscriber volume and expected revenue.
+There is no universal answer to which user is more valuable:
+- In an ad-supported model, a highly active free user may create more ad opportunities/impressions.
+- In a subscription model, a paying user contributes direct subscription revenue.
+- Compare revenue, serving costs, engagement, retention, acquisition cost and business model.
 
-## 13. Content Formats
+The class mentioned that CPM in India is relatively low, so ad-funded services may need substantial audience volume. No numerical CPM benchmark was supplied.
 
-Different **content formats** discussed included:
+## 4. User journey, engagement, LTV and churn
 
-- Web shows
-- Music
-- Musicals
-- Podcasts
-- Interviews
-- Round tables
-- Recorded content
-- Catch-up TV
+### OTT user journey
+**Acquisition → Install → User → Active User → Engagement → Subscription/Revenue → Retention**
 
-A content format describes the form in which the content is presented.
+- **Acquisition:** attracting a person to the platform.
+- **Install:** app is downloaded.
+- **User:** person has installed/registered or has an account.
+- **Active user:** person watches, browses, clicks or interacts.
+- **Engagement:** meaningful activity and repeat use.
+- **Subscription/revenue:** user or advertiser generates revenue.
+- **Retention:** user continues using/paying.
 
-## 14. Content Genres
+**Install does not automatically mean active use.** **[Professor/Class]**
 
-Genres discussed included:
+### CLV/LTV
+**CLV/LTV (Customer Lifetime Value / Lifetime Value)** is the value a customer generates over the duration of their relationship with the platform. Acquisition alone is not enough; platforms need active, engaged and retained users.
 
-- Thriller
-- Mystery
-- Horror
-- Action
-- Kids
-- Education
-- Technology
-- Gaming
-- Animation
-- Reality shows
-- DIY
-- Sports
-- Historical
-- Costume drama
-- Rom-com
+### Engagement tactics discussed
+1. Personalised recommendations.
+2. Notifications about new episodes/content and reminders.
+3. Subscription, re-subscription or consumption offers.
+4. Watchlists.
+5. Watch parties/shared viewing.
+6. Rewards.
+7. Fresh/new content.
+8. Nostalgia and calendar-based content (older shows, festivals, anniversaries, seasonal moments).
 
-### Content Age
+### Churn
+**Churn** occurs when a subscriber stops or cancels a subscription.
 
-The lecture also distinguished content by age, such as:
-- Classics
-- Library content
-- Recent content
-- Newly released content
+Reasons discussed:
+- **Content:** dated library, insufficient updates, mismatch with preferred genre.
+- **Price:** expensive subscription or price rise after introductory offer.
+- **Advertising:** too many ads/cluttered viewing experience.
+- **Notifications:** excessive or unwanted notifications.
+- **Technology/app experience:** poor UI, performance issues, storage constraints or large app size.
+- **Event-based subscriptions:** viewer subscribes for a sports season/event and cancels after it ends.
 
-**Classic** describes the age/status of the content rather than being a genre itself.
+Churn makes acquisition spending harder to recover if customers leave before generating sufficient value.
 
-## 15. Fiction vs Non-Fiction
+## 5. OTT content strategy and rights
 
-### Fiction
+### Content formats
+Web shows, music, musicals, podcasts, interviews, round tables, recorded content and catch-up TV.
 
-Content that is imaginary or created as a story and may or may not have a factual connection to real life.
+A **format** describes the form or presentation structure of content.
 
-### Non-Fiction
+### Content genres
+Thriller, mystery, horror, action, kids, education, technology, gaming, animation, reality shows, DIY, sports, historical, costume drama and rom-com.
 
-Content connected to real-life events or activities.
+### Content age/status
+Classics, library content, recent content and newly released content. “Classic” is a content-age/status label, not a genre.
 
-Examples discussed:
-- Cooking shows
-- Travel content
-- Documentaries
-- DIY
-- Interviews
-- Reality shows
+### Fiction and non-fiction
+- **Fiction:** imaginary or created story-based content.
+- **Non-fiction:** content connected to real events or real-world activities, e.g. cooking, travel, documentaries, DIY, interviews and reality shows.
 
-The lecture also discussed how content can have multiple layers of classification, such as:
+Class classification framework:
 
-**Format → Genre → Fiction/Non-Fiction → Content Age**
+**Format → Genre → Fiction/Non-fiction → Content Age**
 
-## 16. Reality Shows & DIY Content
+### Content acquisition and production routes
+A platform may:
+1. **Produce** content itself.
+2. **License/buy** existing content.
+3. **Live-stream** sports, festivals, competitions or conferences (rights/licensing may be needed).
+4. **Commission** a project, e.g. commission a writer/director's script for production.
+5. **Co-produce** content jointly with another party.
 
-Reality shows were discussed as an important content category.
+### Content rights
+- **Exclusive rights:** content is available to one platform under the agreement.
+- **Non-exclusive rights:** content can be available on multiple platforms.
+- **Language-specific rights:** rights for a particular language.
+- **Multi-language rights:** rights covering multiple languages.
+- **Geographic/geo-fenced rights:** rights limited to territories.
 
-They can also use:
-- Influencer following
-- Controversy
-- Negative PR
-- Social media popularity
+Rights decisions depend on audience demand, budget and strategy. Existing content may be acquired when it already has a fan base, is valuable, or would be expensive to recreate.
 
-### DIY
+**Format rights:** permission to adapt a show's format for a local market, language, cast and production. Class example: Big Brother → Bigg Boss. Appropriate rights are required.
 
-DIY was discussed as a major category, particularly on YouTube.
+## 6. OTT ecosystem and infrastructure
 
-People may watch DIY content for long periods even if they do not actually make the things shown.
+Class flow:
 
-Longer content can also create opportunities for more advertising breaks.
+**Content → Cloud → CDN → Internet → User Device**
 
-## 17. How Content Reaches an OTT Platform
+- **Cloud:** stores/processes content and supports platform infrastructure.
+- **CDN (Content Delivery Network):** distributes content efficiently from infrastructure closer to users, helping deliver streams.
+- **Internet:** carries the stream to the viewer.
+- **User device:** screen/device on which content is consumed.
 
-The lecture discussed several ways an OTT platform can acquire or bring content onto its platform.
+Cloud providers named in class: Azure and AWS.
 
-### 1. Produce the Content
+## 7. OTT advertising and video advertising
 
-The platform produces its own content.
+### Advertiser and publisher needs
 
-### 2. Licence / Buy Content
+**Brand/advertiser:** reach, audience relevance, transparent delivery, frequency control and credible outcome measurement.
 
-The platform acquires rights to content created by someone else.
+**OTT publisher/platform:** monetise ad inventory while protecting viewing experience and retaining users.
 
-### 3. Live Streaming
+The platform must balance monetisation with viewer experience. Too many or poorly placed ads can contribute to dissatisfaction and churn. **[Professor/Class]**
 
-The platform can stream live events such as:
-- Sports
-- Festivals
-- Competitions
-- Conferences
+### Ad placements
+- **Pre-roll/starter:** before selected content begins.
+- **Mid-roll:** during the content.
+- **End-roll/post-roll:** after the content.
 
-A licence or arrangement with the content/event owner may be required.
+Content can also be ad-funded or brand-backed through in-content placements, brand integrations and brand-supported programmes.
 
-### 4. Commission a Project
+### Class observation activity
+Identify 4–5 brands advertising on OTT and record:
+1. Brand name.
+2. OTT app/platform.
+3. Content watched.
+4. Type of ad.
+5. Ad placement.
 
-The OTT platform can commission a project.
+### Skincare campaign planning exercise
+The lecture notes describe a hypothetical **US$1 million** skincare campaign. The full numerical allocation was not preserved; do not memorise invented percentages or budget splits.
 
-For example:
-- A writer/director has a script
-- The OTT platform commissions the project
-- Someone else produces the content
-- The platform receives the agreed rights/content
-
-### 5. Co-Production
-
-Content can also be produced jointly by multiple parties.
-
-## 18. Exclusive vs Non-Exclusive Content
-
-### Exclusive
-
-Content rights are available exclusively to one platform for the agreed scope.
-
-Example:
-
-A movie is available only on one OTT platform.
-
-### Non-Exclusive
-
-The same content can be available on more than one platform.
-
-The platform may choose non-exclusive rights when:
-- The budget is limited
-- Exclusive rights are too expensive
-- It wants to add more content within the available budget
-
-## 19. Language-Specific Rights
-
-An OTT platform may acquire rights for a particular language.
-
-For example:
-- Hindi rights
-- Punjabi rights
-- English rights
-
-A platform may choose only the language rights relevant to its audience instead of acquiring rights for every language.
-
-## 20. Multi-Language Rights
-
-A platform can also acquire rights across multiple languages.
-
-For example, content may be adapted or made available in:
-- Hindi
-- Punjabi
-- English
-
-The decision depends on the platform's audience and business strategy.
-
-## 21. Geo-Fencing & Geographic Rights
-
-Content rights can also be restricted by geography.
-
-Examples discussed:
-- India rights
-- Worldwide rights
-- US and Canada
-- Middle East
-- Other specific regions/countries
-
-The platform chooses geographic rights based on:
-- Where its consumers are
-- Budget
-- Business strategy
-- Expected demand
-
-## 22. Acquiring Existing Content
-
-An OTT platform may acquire existing content when:
-- Good content already exists in the market
-- The content has an established fan base
-- It would be difficult or expensive to recreate
-- Subscribers are likely to value the content
-
-Examples discussed included older/classic shows and regional content.
-
-## 23. Localisation & Format Rights
-
-OTT platforms can acquire the **format rights** of an existing show and then localise it.
-
-The original format can be adapted using:
-- Local actors
-- Local language
-- Local production
-
-The lecture discussed examples such as **Big Brother → Bigg Boss** and other shows whose formats have been adapted for different markets.
-
-> A platform needs the appropriate rights to use and adapt an existing format.
-
-## 24. Key Takeaways — Lecture 3
-
-- OTT always involves costs somewhere in the ecosystem.
-- Major OTT costs include **Technology, Content and Marketing**.
-- Content must be regularly refreshed to reduce churn.
-- Churn means a subscriber stops/cancels the subscription.
-- Major churn factors include **content, price, ads, notifications, technology/app experience and event-based subscriptions**.
-- Ad-supported OTT depends heavily on **audience volume**.
-- OTT pricing must balance **price, volume, acquisition cost and revenue**.
-- Content has different **formats, genres and classifications**.
-- OTT platforms can **produce, licence, buy, livestream, commission or co-produce** content.
-- Content rights can be **exclusive, non-exclusive, language-specific or geographically restricted**.
-- OTT platforms can acquire existing content and adapt formats for local audiences.
-- Business decisions depend on the platform's **audience, budget, strategy and data**.
-
-## Activities / Homework Discussed
-
-### Activity 1 — OTT Advertising Observation
-
-Identify **4–5 brands currently advertising on OTT**.
-
-Record:
-- Brand
-- OTT platform/app
-- Content watched
-- Ad type
-- Ad placement
-
-### Activity 2 — App Size Observation
-
-Check the storage size of OTT/apps used on your phone and compare them.
-
-- Netflix
-- Amazon
-- Hotstar
-
-## Quick Revision — Lecture 3
-
-**Major OTT costs:** Technology | Content | Marketing
-
-**Churn:** Subscriber stops/cancels subscription
-
-**Churn reasons:** Content | Price | Ads | Notifications | Technology/App experience | Event-based usage
-
-**Ad-supported OTT:** Volume is important
-
-**Content formats:** Web shows | Music | Podcasts | Interviews | Round tables | Recorded content
-
-**Content classification:** Format | Genre | Fiction/Non-Fiction | Content Age
-
-**Content acquisition:** Produce | Licence/Buy | Livestream | Commission | Co-produce
-
-**Rights:** Exclusive | Non-exclusive | Language-specific | Geographic
-
-**Pricing:** Price ↔ Volume ↔ Cost ↔ Revenue
-
-**Core idea:** OTT is a business ecosystem where content, technology, marketing, pricing, audience, rights and profitability have to be continuously balanced.
-
-## Lecture 5
-**Date:** 9 October 2026
-
-### 1. The measurement challenge
-The lecture contrasted traditional linear television with digital/OTT viewing. Linear television does not create the same user-level digital footprint as an app or website, so audience measurement has historically relied on sampled measurement and estimates. The transcript refers to BARC and TAM in the context of television ratings; the exact status and role of each provider was not fully clear in the transcript.
-
-For brands, weak or delayed measurement can make it difficult to understand who saw an ad, how often it was seen and what impact it had. OTT environments can offer more digital delivery and targeting signals, but measurement still depends on platform access, definitions and reporting quality.
-
-### 2. Two sides of the OTT advertising challenge
-- **Brand/advertiser:** needs reach, audience relevance, transparent delivery, frequency control and credible outcome measurement.
-- **OTT publisher/platform:** needs to monetise inventory while protecting the viewing experience and retaining subscribers/users.
-
-### 3. OTT business models and audience groups
-The class discussed free/ad-supported and paid subscription audiences. Free users may generate advertising revenue; paid users contribute subscription revenue and may have different advertising exposure depending on the service. Subscriber count alone does not establish profitability: content, technology, marketing, licensing and operating costs matter.
-
-### 4. Planning a campaign
-The later class exercise considered a skincare brand and a hypothetical budget of US$1 million, with a smaller amount available for media after costs. The transcript includes illustrative allocations to mass-reach OTT, free/ad-supported platforms, targeted OTT, creator content and retargeting. Treat these as a classroom planning exercise, not a universal allocation.
-
-Potential roles for formats: 
-- **Brand-recall video:** builds recognition and memory.
-- **Educational/product video:** explains product use or benefits.
-- **Short reminder ad (e.g. six seconds):** reinforces a message among viewers with limited attention.
-- **Creator marketing:** uses creator-produced content or a creator's audience; classify it separately from standard platform inventory when reporting costs and results.
-
-### 5. Audience and placement fit
-For a skincare brand, consider contextually relevant beauty, lifestyle and regional-language content, alongside broad entertainment or sports inventory where appropriate. Explain why each placement reaches the intended audience. Do not label a placement “targeted” without specifying the audience or contextual logic.
-
-### 6. Budget discipline
-Separate media spend from production/creator costs. State the objective and rationale for each allocation, and ensure all line items add up to the usable budget. Evaluate reach, frequency, completion/view-through metrics and business outcomes according to the campaign objective and what the platform can reliably report.
+Formats and roles discussed:
+- **Brand-recall video:** build recognition and memory.
+- **Educational/product video:** explain product use and benefits.
+- **Short reminder ad (e.g. six seconds):** reinforce the message quickly.
+- **Creator marketing:** creator-produced content or creator audience; keep creator costs/reporting distinct from platform ad inventory.
+
+Placement considerations:
+- Beauty/lifestyle content.
+- Regional-language content where relevant.
+- Broad entertainment or sports where it supports the reach objective.
+- Explain why the placement fits the intended audience.
+
+Budget discipline:
+- Separate media spend from production and creator costs.
+- State the objective and reason for every allocation.
+- Ensure line items add up to the usable budget.
+- Evaluate with suitable measures such as reach, frequency, completion/view-through and business outcomes, depending on platform reporting.
+
+## 8. Syllabus gaps — AI study support
+
+The available study edition marks several syllabus areas as missing or partial. The following short explanations are **AI Study Support**, not recovered professor notes.
+
+### OTT vs live streaming [Syllabus gap + AI Study Support]
+- **On-demand OTT/VOD:** viewer selects previously recorded content to watch when they choose.
+- **Live streaming:** content is transmitted as an event is happening.
+- A live stream may later be recorded and made available as VOD, subject to rights and platform capability.
+- Examples include sports, concerts, conferences and festivals.
+
+### Major OTT platform categories [Syllabus gap + AI Study Support]
+The course-guide list in the study edition includes:
+- **Video:** Netflix, Amazon Prime Video, HBO Max, Disney+, Hulu, YouTube.
+- **Audio:** Spotify.
+- **Communication:** WhatsApp, Telegram, Slack, Signal.
+
+Classify platforms by their primary service/content experience; do not assume every app has the same business model.
+
+### OTT aggregators [Syllabus gap + AI Study Support]
+An **OTT aggregator** brings content/services from multiple providers together through one discovery, access, subscription or distribution interface. It can make content easier to find and simplify access for users, while providers may gain distribution/partnership opportunities. The course guide names Viaccess-Orca, Comviva, Tata Sky Binge and telco partners; the available lectures do not explain their individual functions. Do not attribute specific features to these named companies without supporting material.
+
+### Devices and ad formats [Syllabus gap + AI Study Support]
+OTT viewing can happen on connected TVs/smart TVs, streaming devices, set-top boxes, smartphones, tablets and computers. The class notes explicitly cover pre-roll, mid-roll and end-roll. Other formats and platform-specific capabilities are not documented in the available class notes.
+
+### OTT advertising strategy and buying [Syllabus gap + AI Study Support]
+A basic planning sequence:
+1. Set objective (awareness, consideration, traffic or conversion).
+2. Define audience and geography.
+3. Select suitable OTT content/platforms and devices.
+4. Choose ad format and placement.
+5. Plan reach, frequency, timing and budget.
+6. Define measurement before launch.
+7. Monitor delivery and optimise where possible.
+
+Buying methods, platform-specific tools and detailed best practices were not explained in the available lecture notes. Do not claim every OTT platform offers the same targeting/buying options.
+
+### OTT advertising metrics [Syllabus gap + AI Study Support]
+- **Impressions:** number of ad deliveries/serves reported.
+- **Reach:** number of unique people/devices/accounts exposed, according to platform definition.
+- **Frequency:** average exposures among reached audience; conceptually impressions ÷ reach when definitions and bases align.
+- **Completion rate:** completed video views divided by platform-defined eligible video starts/plays.
+- **CTR:** clicks ÷ impressions × 100, where definitions are consistent.
+- **Engagement rate:** interactions divided by a stated base (e.g. impressions or reach); state the denominator.
+- **View-through/conversion measurement:** associates an outcome with an ad exposure without a click; attribution does not automatically prove causation.
+
+These are general study-support definitions. Platform metric definitions can differ.
+
+### CTV and Adjust [Syllabus gap]
+The study edition names “CTV Ad Vision”, CTV-to-mobile and CTV-to-CTV campaigns, and Adjust, but the available class notes do not explain them. **CTV** generally means connected television: a TV/device connected to the internet and able to stream digital content. Do not invent a specific “CTV Ad Vision” workflow or Adjust procedure from the available sources.
+
+---
+
+# PART 2 — PROFESSOR / CLASS PRIORITY
+
+**Important:** No separate formal professor-issued “important questions” list was found in the available OTT material. These priorities are extracted from repeated lecture coverage, worked cases and class activities. They are not guaranteed exam predictions.
+
+## Priority 1 — Learn thoroughly
+1. OTT definition; OTT vs DTH/cable; linear vs non-linear.
+2. Traditional TV vs OTT, especially advertising differences.
+3. TRP and sample-based TV measurement vs OTT platform signals.
+4. Monetisation models: TVOD, AVOD, FVOD, SVOD, FAST and hybrid.
+5. OTT ecosystem: Content → Cloud → CDN → Internet → Device.
+6. CFO cost structure: technology, content and marketing.
+7. Pricing: price, volume, cost and revenue; sachet and introductory pricing.
+8. User journey: acquisition, install, active user, engagement, revenue and retention.
+9. CLV/LTV and churn: definition, causes and profitability impact.
+10. Content formats, genres, fiction/non-fiction and content age.
+11. Content acquisition routes and rights: exclusive/non-exclusive, language, geography and format rights.
+12. OTT advertising stakeholders and pre-roll, mid-roll, end-roll.
+13. Ad-funded/brand-backed content and brand integrations.
+14. Skincare campaign exercise: objectives, format roles, placement fit and budget discipline.
+
+## Priority 2 — Prepare for application
+- Decide whether a free highly engaged user or paid low-engagement user is more valuable; justify by business model.
+- Explain why an OTT platform may choose a hybrid monetisation model.
+- Diagnose churn and recommend retention actions.
+- Recommend pricing for different audience segments.
+- Choose whether to produce, acquire, license, commission or co-produce content.
+- Plan an OTT campaign for a brand, explaining audience, content context, placement, budget and measurement.
+- Explain the trade-off between ad revenue and user experience.
+
+## Priority 3 — Cover syllabus gaps using the AI Study Support section
+- OTT vs live streaming.
+- Major OTT platform categories.
+- Aggregators.
+- Devices and OTT ad formats.
+- OTT campaign strategy and buying.
+- Impressions, reach, frequency, CTR, completion and engagement.
+- CTV, CTV-to-mobile/CTV-to-CTV and Adjust.
+
+## Definitions to recall directly
+OTT · DTH · Cable TV · Linear · Non-linear · TRP · TVOD · AVOD · FVOD · SVOD · FAST · Hybrid model · CDN · CLV/LTV · Active user · Churn · Pre-roll · Mid-roll · End-roll · Exclusive rights · Non-exclusive rights · Format rights · CTV · Impressions · Reach · Frequency · CTR.
+
+## Quick revision chains
+- **Delivery:** Content → Cloud → CDN → Internet → Device.
+- **User journey:** Acquisition → Install → User → Active User → Engagement → Subscription/Revenue → Retention.
+- **Business economics:** Technology + Content + Marketing + Operations.
+- **Content classification:** Format → Genre → Fiction/Non-fiction → Content Age.
+- **Ad placements:** Pre-roll → Mid-roll → End-roll.
+- **Campaign planning:** Objective → Audience → Platform/content → Format/placement → Budget → Measurement.
+
+---
+
+# PART 3 — 20 PRACTICE QUESTIONS
+
+**Attempt without looking up answers.** These questions cover direct recall, short notes, long answers and scenario-based critical thinking.
+
+## A. Direct definitions and concept checks — 5
+1. Define OTT (Over-The-Top) and explain how it differs from DTH and cable television.
+2. What is the difference between linear and non-linear content delivery?
+3. Define TVOD, AVOD, FVOD and SVOD. Explain the payment/revenue logic of each.
+4. What is FAST (Free Ad-Supported Streaming Television)?
+5. Define churn and CLV/LTV in the context of an OTT platform.
+
+## B. Short-answer questions — 5
+6. Write a short note comparing traditional television advertising with OTT advertising.
+7. Explain the OTT delivery ecosystem: Content → Cloud → CDN → Internet → User Device.
+8. Differentiate between pre-roll, mid-roll and end-roll advertisements.
+9. Explain any five reasons why users may churn from an OTT platform.
+10. Write a short note on the different ways an OTT platform can source or develop content.
+
+## C. Long-answer questions — 5
+11. Explain the major OTT monetisation models. Discuss why a platform may choose a hybrid model.
+12. Explain the CFO's perspective on OTT profitability. Discuss technology, content and marketing costs and how they influence revenue.
+13. Discuss OTT pricing strategies. Explain the relationship between price, volume, cost and revenue, using introductory-price and sachet-pricing examples.
+14. Explain OTT content strategy, including formats, genres, fiction/non-fiction, content age, acquisition routes and content rights.
+15. Discuss the role of OTT advertising in the digital media ecosystem. Explain advertiser and publisher objectives, ad placements, brand integrations and the importance of balancing monetisation with user experience.
+
+## D. Scenario-based and critical-thinking questions — 5
+16. **Free vs paid user:** An OTT platform has two users. User A pays nothing but watches 40 hours every week. User B pays ₹199 per month but watches only 2 hours every week. Which user is more valuable? Explain from both an ad-supported and subscription business perspective. What additional information would you ask for?
+
+17. **Churn problem:** A streaming platform notices that many users subscribe at an introductory price of ₹99 and cancel when the price increases to ₹199. Identify the likely problem and recommend a retention strategy covering pricing, content, communication and user experience.
+
+18. **Content investment decision:** A new OTT platform has a limited budget. It can produce an original show, acquire rights to an existing popular show, or co-produce a regional-language series. Evaluate the options and recommend one based on audience fit, cost, rights, differentiation and long-term value.
+
+19. **Skincare campaign:** A skincare brand has a hypothetical US$1 million campaign budget and wants to advertise on OTT. Propose a plan covering objective, target audience, content context, ad formats/placements, media versus production costs and measurement. Explain why each choice is suitable. Do not assume a fixed allocation unless you justify it.
+
+20. **Platform business model:** A young-audience OTT platform has many occasional viewers, a smaller group of highly engaged viewers and a segment willing to pay for premium content. Recommend a monetisation model. Explain how you would combine free/ad-supported and subscription options, increase engagement and reduce churn while protecting the viewing experience.
+
+---
+
+## Answer-writing reminders
+- **Definition:** meaning first, then one distinguishing feature or example.
+- **Short note:** definition → 3–5 key points → example.
+- **Long answer:** introduction → structured headings → explanation → example/case → conclusion.
+- **Scenario:** identify problem → apply relevant OTT concepts → compare options → recommend action → justify with business logic.
+- For metric/numerical answers, show formula, calculation, unit and denominator.
+- Keep professor/class examples distinct from AI Study Support. If a source is marked unclear, do not state it as certain.
 
 <script src="assets/top-button.js"></script>

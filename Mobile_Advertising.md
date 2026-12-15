@@ -1,860 +1,284 @@
-# Mobile Advertising
+# Mobile Advertising / Mobile Marketing — Exam Study Pack (3 Parts)
 
-### **Credits:** 3
+**PGPDMMC | Semester III**
 
-## Lecture 1
+This pack follows the same three-part structure as the supplied exam-pack examples. The combined notes below preserve the available syllabus-aligned study edition and its source labels.
 
-**Date:** 19 August 2026
+## Source labels and accuracy
+- Preserve the original `[Class]`, `[Class example]`, `[Course guide]`, `[AI Study Support]`, `[Synthesis]`, `[Gap]`, `[Verify]` and `[Source unclear]` labels wherever present.
+- Do not treat AI study support or syllabus-only explanations as professor-taught material.
+- Where source material is incomplete, ambiguous or unavailable, retain the gap rather than inventing class content.
 
-## 1. What Is Mobile Marketing?
+---
 
-The use of **mobile devices, apps, and networks through specific touchpoints** to communicate with and influence consumers.
+# PART 1 — COMBINED MASTER NOTES
 
-## 2. Types of Mobile Marketing
+# Mobile Advertising / Mobile Marketing — Exam Study Pack (3 Parts)
 
-1. Mobile Ads
+Structure follows the official course guide (Units 1-10). Sources: `Mobile_Advertising.md`, `Mobile_Marketing_New_Material_Oct_2026.md`, `Supplemental_Mobile_Marketing_Lecture_21_Oct_2026.md`. Not available: lecture PDFs, the 21 Oct photos, the "Final_Corrected_16_Sep" note version. Labels: **[Class]**, **[Class example]**, **[Verify]**, **[Source unclear]**, **[Gap]**.
 
-2. Mobile Messaging
+---
 
-3. Push Notifications
+## Unit 1 — Introduction to Mobile Advertising
 
-4. Mobile App Marketing
+### 1.1 What is mobile marketing? [Class]
+The use of **mobile devices, apps and networks through specific touchpoints** to communicate with and influence consumers.
+- **Types:** mobile ads; mobile messaging; push notifications; mobile app marketing; location-based marketing; mobile commerce.
+- **Objectives:** Awareness → Lead generation → App acquisition → Sales & conversion → Engagement → Retention → Loyalty.
+- **For** mobile marketing (class debate): more personalised, better targeting, reaches audiences instantly, measures the complete cycle.
+- **What makes it effective:** **Relevance + Timing + Value + Consent.**
+- **Role in the consumer journey:** awareness → amplify reach; discovery → capture intent.
 
-5. Location-Based Marketing
+### 1.2 Case: FreshBite [Class]
+Healthy meals, protein-rich food, salads/bowls, office lunch subscriptions, 30-minute delivery. Audience: urban, 22-35, corporate/tech professionals, fitness-conscious, frequent online food orderers, heavy mobile users.
+Journey: Awareness (mobile ads, social, influencers, events) → Consideration (app/website exploration, reviews) → Order (30-min delivery, subscriptions) → Experience (convenience, freshness, easy ordering) → Retention (push notifications, subscription/promo offers).
+Budget [Class example]: Meta/Instagram ₹3.5 lakh; Google Ads ₹2 lakh; influencers ₹1.5 lakh; fitness apps ₹3.5 lakh; events ₹10 lakh; gym ₹1.5 lakh; creators ₹8 lakh.
+Tactics: push notifications, in-app ads, location-based ads, Meta/Google Ads, Reels, event booths, PR packages, offers, word of mouth, posters, sampling, referral codes. **Mobile moment:** target the exact moment of need (e.g. a 12 PM lunch ping, dinner-hour reminder). KPIs: reach, views, CTR, orders, app downloads, subscriptions.
 
-6. Mobile Commerce
+### 1.3 Mobile marketing vs traditional; advantages and disadvantages; mobile ad ecosystem; mobile app
+[Gap] No class notes beyond the points above on traditional vs mobile, disadvantages, the ad ecosystem, or an introduction to mobile apps.
 
-## 3. Objectives of Mobile Marketing
+---
 
-Awareness → Lead Generation → App Acquisition → Sales & Conversion → Engagement → Retention → Loyalty
+## Unit 2 — Types of mobile advertisement
 
-## 4. Debate Point — "FOR" Mobile Marketing
+The guide lists: banner, interstitial, video, playable, rewarded, native, rich media, in-app, cross-promotional. Class notes define nine formats; **Native** appears in the later lecture (see Unit 3) rather than the first list, and the first list includes **Notification-Led**. [Possible discrepancy: the master note flags this; use the professor's PPT term "Notification-Led" for the notification format.]
 
-Can be more personalized, better at targeting, reach audiences instantly, and measure the complete cycle.
+- **Banner:** small rectangular ads (image + copy + CTA, e.g. "Buy Now"); good for visibility/traffic, average for interaction; useful for awareness and retargeting.
+- **Interstitial:** full-screen takeovers at natural breaks; high visibility, lower interaction (users can skip/close); best for launches and major campaigns; **high-impact and relatively expensive**.
+- **Video:** awareness and storytelling; communicates more than a static banner. Types: in-stream, out-stream, in-feed, video banner, social video, interactive video, 360°.
+  | In-stream | Out-stream |
+  |---|---|
+  | Plays inside existing video (YouTube pre-roll, OTT) | Plays outside a video player (mid-article) |
+  | User already watching video | User browsing/reading |
+  | Stronger video-viewing intent | Extends video reach |
+  Placement: **Pre-roll** (before) → **Mid-roll** (during) → **Post-roll** (after; limited use as many users do not finish).
+- **Playable:** interactive, mostly gaming; try a demo before downloading; high engagement and app acquisition.
+- **Rewarded:** a reward for completing an action (e.g. Google Pay rewards, scratch cards); drives active participation. **Rewarded video** = watch a video for an in-app reward.
+- **Notification-Led:** promotional messages via the app's notification system (promos, retargeting, reminders, e.g. a lunch-time offer).
+- **Native:** blends with the look and feel of surrounding content; content-led communication.
+- **Rich media:** interactive, multi-element (video + interactivity + 360°). Example: IKEA's AR furniture visualisation (IKEA Place; the note marks it verified).
+- **In-app:** describes **placement**, not creative format; an in-app ad can be banner, video, native, rewarded or rich media.
+- **Cross-promotional:** one app/product in an ecosystem promotes another (e.g. Nykaa Beauty → Nykaa Fashion); works best with overlapping audiences; channels: push, SMS, email, loyalty programme, exclusive benefits, in-app promotion.
+- **Full-screen** was also listed as a format in the professor's PPT.
 
-## 5. What Makes Mobile Marketing Effective?
-
-**Relevance + Timing + Value + Consent**
-
-## 6. Mobile's Role in the Consumer Journey
-
-| Consumer Journey | Role of Mobile |
-|---|---|
-| Awareness | Amplify reach |
-| Discovery | Capture intent |
-
-## Lecture 2
-
-**Date:** 26 August 2026
-
-## 1. FreshBite Mobile Marketing Case Study
-
-FreshBite: healthy meals, protein-rich food, salads/bowls, office lunch subscriptions, 30-min delivery.
-
-**Target audience:** Urban, age 22–35, corporate/tech professionals, fitness-conscious, frequent online-food-orderers, heavy mobile users.
-
-**Mobile consumer journey:**
-
-- **Awareness** — mobile ads, social, influencers, events
-
-- **Consideration** — app/website exploration, reviews
-
-- **Order** — 30-min delivery, subscriptions
-
-- **Experience** — convenience, freshness, easy ordering
-
-- **Retention** — push notifications, subscription/promo offers
-
-**Example channel budget (class case-study figures):**
-
-| Channel | Budget |
-|---|---:|
-| Meta/Instagram | ₹3.5 lakh |
-| Google Ads | ₹2 lakh |
-| Influencers | ₹1.5 lakh |
-| Fitness Apps | ₹3.5 lakh |
-| Events | ₹10 lakh |
-| Gym | ₹1.5 lakh |
-| Creators | ₹8 lakh |
-
-**Creative tactics:** push notifications, in-app ads, location-based ads, Meta/Google Ads, Reels, event booths, PR packages, offers, word-of-mouth, posters, sampling, referral codes.
-
-**The "Mobile Moment":** target the exact moment a consumer needs the product (e.g., 12 PM lunch ping, dinner-hour reminder) — relevance at the point of need.
-
-**KPIs:** Reach, Views, CTR, Orders, App downloads, Subscriptions.
-
-## 2. Mobile Advertising — 9 Formats
-
-**2.1 Banner Ads** — small rectangular ads (image + copy + CTA e.g. "Buy Now"). Strong for visibility/traffic, average for interaction.
-
-**2.2 Interstitial Ads** — full-screen takeovers. High visibility, lower interaction (users can skip/close). Best for launches/major campaigns.
-
-**2.3 Video Ads** — for awareness/storytelling; communicates more than a static banner.
-
-Types: In-stream, Out-stream, In-feed, Video banner, Social video, Interactive video, 360°.
-
-**In-Stream vs Out-Stream:**
-
-| In-Stream | Out-Stream |
-|---|---|
-| Plays inside existing video (YouTube pre-roll, OTT) | Plays outside a video player (mid-article) |
-| User already watching video | User browsing/reading |
-| Stronger video-viewing intent | Extends video reach |
-
-**Video placement:** Pre-Roll (before) → Mid-Roll (during) → Post-Roll (after — limited use, since many users don't finish the video).
-
-**2.4 Playable Ads** — interactive, mostly mobile gaming; lets users try a demo before downloading. High engagement + app acquisition.
-
-**2.5 Rewarded Ads** — user gets a reward for completing an action (e.g. Google Pay rewards, scratch cards). Drives active participation.
-
-**2.6 Notification-Led Ads** — promotional messages via the app's notification system (promos, retargeting, reminders — e.g. a lunch-time offer ping).
-
-**2.7 Rich Media Ads** — interactive/multi-element formats (video + interactivity + 360°). Example: IKEA's AR furniture-visualization experience **(real, verified example — IKEA Place)**.
-
-**2.8 In-App Ads** — describes **placement**, not creative format; an in-app ad can be a banner, video, native, rewarded, or rich-media unit. "In-app" and "banner/video" aren't competing categories.
-
-**2.9 Cross-Promotional Ads** — one app/product in an ecosystem promotes another (e.g. Nykaa Beauty → Nykaa Fashion). Works best with overlapping audiences.
-
-## Format Summary
-
-| Format | Visibility | Interaction | Best Objective |
+| Format | Visibility | Interaction | Best objective |
 |---|---|---|---|
-| Banner | ⭐⭐ | ⭐ | Awareness / Traffic |
-| Interstitial | ⭐⭐⭐⭐⭐ | ⭐⭐ | Awareness |
-| Video | ⭐⭐⭐⭐ | ⭐⭐⭐ | Awareness / Storytelling |
-| Playable | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | App Acquisition |
-| Rewarded | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | Engagement |
-| Notification-Led | ⭐⭐⭐ | ⭐⭐⭐ | Retention / Re-engagement |
-| Rich Media | ⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | Engagement / Demonstration |
-| In-App | Depends on format | Depends on format | Depends on objective |
-| Cross-Promotion | ⭐⭐⭐ | ⭐⭐ | App Acquisition |
+| Banner | ★★ | ★ | Awareness / traffic |
+| Interstitial | ★★★★★ | ★★ | Awareness |
+| Video | ★★★★ | ★★★ | Awareness / storytelling |
+| Playable | ★★★★ | ★★★★★ | App acquisition |
+| Rewarded | ★★★★ | ★★★★ | Engagement |
+| Notification-Led | ★★★ | ★★★ | Retention / re-engagement |
+| Rich media | ★★★★ | ★★★★★ | Engagement / demonstration |
+| In-app | Depends on format | Depends on format | Depends on objective |
+| Cross-promotion | ★★★ | ★★ | App acquisition |
+(Subjective classroom ratings, not measured benchmarks.)
 
-*(Subjective classroom ratings — a useful relative guide, not measured benchmarks.)*
+### 2.1 Attention, intent, brand integration [Class]
+- **6-second challenge:** a 6-second video cannot do what a 30-second one does; the goal is curiosity + attention (show brand, introduce product, prompt "learn more").
+- **Consumer intent:** the same ad performs differently by product category, mindset, platform, situation and intent level; an irrelevant ad interrupting a YouTube learning session irritates.
+- **Brand integration:** brands embedded in entertainment content (movies, web series, YouTube) are remembered within content the consumer cares about.
+- **In-app strategy:** combine formats by objective for **visibility + engagement**; example: subtle branded elements on a food-delivery order-tracking screen.
 
-## 3. Consumer Attention & the 6-Second Challenge
-
-Consumers face constant distraction (social, news, apps, notifications, email, video, ads) — marketers must capture attention fast.
-
-**6-second video:** can't do what a 30-second video does — objective is simply **curiosity + attention** (show brand, introduce product, prompt "learn more").
-
-## 4. Consumer Intent
-
-Same ad performs differently by product category, mindset, platform, situation, intent level.
-
-Example: an irrelevant ad interrupting someone's YouTube learning session feels irritating.
-
-**Lesson:** know your audience — otherwise the message becomes generic.
-
-## 5. Brand Integration
-
-Brands embed into entertainment content (movies, web series, YouTube) — works because the brand is remembered **within** content the consumer already cares about. Relevance to audience/content is key.
-
-## 6. In-App Advertising Strategy
-
-Combine formats (banner, video, native, rewarded, rich media) based on objective — **Visibility + Engagement**.
-
-Example: subtle branded elements inside a food-delivery order-tracking screen — visibility without feeling like a traditional ad.
-
-## 7. Cross-Promotion Strategy
-
-Use one product's existing user base to grow another within the same ecosystem (push, SMS, email, loyalty programme, exclusive benefits, in-app promotion).
-
-## 8. Class Activity — Scenario Recommendations
-
-| Scenario | Recommended Formats | Why |
+### 2.2 Class scenarios [Class]
+| Scenario | Formats | Why |
 |---|---|---|
-| New smartphone launch | Video, Rich Media, Interstitial | Needs awareness + demonstration + high visibility |
-| Mobile game wants new users | Playable, Interstitial | Try-before-download + strong visibility for acquisition |
-| Car brand — new SUV features | Rich Media, Video, In-App, Banner, 360° | Multiple features benefit from visualisation/interactivity |
-
-## 9. Key Takeaways
-
-1. Multiple formats, each with a different role
-2. Format should match the objective
-3. Video = awareness/storytelling
-4. Playable/Rewarded = high engagement
-5. Rich Media = interaction + brand experience
-6. In-App = placement; banner/video/native = creative format
-7. Cross-promotion grows other products in the same ecosystem
-8. Relevant ads > generic interruptions (intent matters)
-9. Short-form ads must grab attention fast
-10. Know the audience before deciding creative/format/message
-
-### Quick Revision
-
-- **Mobile Marketing:** devices + apps + networks → communicate & influence
-- **Effectiveness:** Relevance + Timing + Value + Consent
-- **9 formats:** Banner → Interstitial → Video → Playable → Rewarded → Notification-Led → Rich Media → In-App → Cross-Promotion **(corrected list — see flag above re: Native vs. Push Notification)**   
-**In-Stream** = inside existing video | **Out-Stream** = outside video player
-- **Placement:** Pre-Roll (before) → Mid-Roll (during) → Post-Roll (after)
-- **Playable:** experience → engagement → app acquisition
-- **Rewarded:** action → reward → engagement
-- **Rich Media:** interactive → demonstration → engagement
-- **In-App:** placement, not a creative format
-- **Cross-Promotion:** existing users → another product, same ecosystem
-- **6-Second Challenge:** capture attention + create curiosity
-- **Main principle:** Audience + Intent → Objective → Format → Creative → Message
-
-## Lecture 3
-
-**Date:** 16 September 2026
-
-## 1. Where, What & Who of Mobile Advertising
-
-The lecture focused on three basic questions:
-
-- **Where** — Ad placement
-- **What** — Ad type and ad format
-- **Who** — Target audience
-
-### Placement = Context
-
-The placement of an ad should make sense in the context in which the consumer sees it.
-
-If the placement is random or not contextual, the ad may be present but may not connect with the audience.
-
-**Example:** The same consumer may:
-
-- Read news in the morning
-- Think about food around lunch
-- Use gaming/OTT apps for entertainment later
-- Browse shopping apps at night
-
-The consumer is the same, but the **mindset and environment keep changing**.
-
-> **Main idea:** Placement should connect with the content, context and consumer mindset.
-
-## 2. Mobile Touchpoints & Context
-
-Consumers move across multiple mobile touchpoints during the day.
-
-Examples discussed in class:
-
-- News apps
-- Food-delivery apps
-- Gaming apps
-- OTT platforms
-- Shopping apps
-- Travel apps
-- Calendar/utility apps
-
-### Xiaomi Calendar Example
-
-The professor discussed how Xiaomi had previously used the phone calendar as an advertising touchpoint, including reminders around events, holidays and launches.
-
-The example showed that even a utility such as a calendar can become an advertising placement when the communication is relevant to the user's context.
-
-**Key lesson:**
-
-Relevance + Context → Higher chance of engagement
-
-An ad that is unrelated to the user's situation can feel intrusive, while a relevant ad may be accepted more easily.
-
-## 3. Ad Types & Ad Formats
-
-Today's PPT made the distinction between **ad types** and **ad formats**.
-
-**Ad Type:** The communication objective or advertising experience.
-
-**Ad Format:** The creative shape, size, style and way the ad is delivered.
-
-### Ad Types shown in the PPT
-
-1. **Banner** — small static or dynamic ads; useful for awareness/retargeting
-2. **Interstitial** — full-screen ads at natural breaks; useful for high-impact messaging
-3. **Native** — blends with the look and feel of surrounding content; useful for content-led communication
-4. **Video** — uses movement and sound; useful for storytelling and engagement
-5. **Rewarded Video** — users watch a video in exchange for an in-app reward; useful for gaming/incentives
-
-### Ad Formats shown in the PPT
-
-1. **Banner**
-2. **Interstitial**
-3. **Native**
-4. **Video**
-5. **Rewarded Video**
-6. **Playable**
-7. **Rich Media**
-8. **Full-Screen**
-9. **Notification-Led**
-
-> **Important:** The professor's PPT uses **Notification-Led** as the format. Your earlier notes used **Push Notification Ads** for the same general notification-based concept. For today's lecture, use the professor's PPT terminology: **Notification-Led**.
-
-## 4. Context & Consumer Mindset
-
-A consumer's mindset changes according to the environment and situation.
-
-For example:
-
-- Morning → information/focused activities
-- Afternoon → food/lunch decisions
-- Later in the day → entertainment
-- Night → shopping/product discovery
-
-Therefore, marketers need to consider **where the consumer is, what they are doing and what mindset they are in** before choosing the placement, format and message.
-
-## 5. Choosing the Right Ad Format
-
-The professor emphasized that **all formats can work, but there should be a logic behind the format selected**.
-
-Consider:
-
-- Objective
-- Audience
-- Placement
-- Context
-- Consumer mindset
-- Message
-- Timing
-- Budget
-
-### Example — Duolingo Subscription
-
-For promoting an upgrade from the free version to a paid/subscription feature:
-
-- **Playable** → give users a sneak peek of additional features
-- **Video** → explain the product/value visually
-- **Banner** → create awareness about the offer
-- **Notification-Led** → reach existing app users directly
-- **Rewarded Video** → offer an incentive such as temporary access to premium features
-- **Interstitial** → more suitable for a major one-day offer than a generic month-long discount because it is a high-impact placement
-
-The key is not to use every format simply because it is available. The choice should have a **clear reason**.
-
-## 6. Interstitials & Campaign Economics
-
-The professor discussed interstitial/full-screen advertising as a **high-impact and relatively expensive** option.
-
-These placements can make more sense for:
-
-- One-day offers
-- Major launches
-- Important time-sensitive communication
-
-### Class Example
-
-A one-day birthday offer with a large discount can justify a high-impact placement.
-
-A generic discount running for an entire month may not require the same high-impact investment.
-
-> **Marketing lesson:** Match the scale and cost of the format with the campaign objective and duration.
-
-## 7. Mobile Creative Considerations
-
-### Micro Screen
-
-Mobile advertising needs to be designed for the **small screen**.
-
-The creative must communicate clearly even when the consumer is viewing it on a mobile device.
-
-### Clear Value Proposition
-
-The main value proposition should be communicated quickly because users scroll, tap and switch between apps rapidly.
-
-### Movement
-
-Mobile users often multitask and move quickly between screens, so advertising needs to capture attention quickly.
-
-### Privacy & Consent
-
-Privacy is an important consideration in mobile advertising.
-
-SMS marketing was discussed as an example of communication where the consumer may have provided their number to a brand while making a purchase or sharing their details.
-
-**Key idea:** Relevant, consent-based communication is more acceptable than unexpected or irrelevant targeting.
-
-## 8. Targeting — Who Are We Reaching?
-
-Mobile advertising allows marketers to target audiences using different signals.
-
-### Demographic Targeting
-
-Based on factors such as:
-
-- Age
-- Gender
-- Income
-- Occupation
-
-### Geographic Targeting
-
-Based on location such as:
-
-- City
-- State
-- PIN code
-- Radius
-
-**Example:** Searching for **"pizza near me"** shows nearby options rather than pizza places in a distant location.
-
-### Behavioural Targeting
-
-Based on behaviours such as:
-
-- App usage
-- Browsing behaviour
-- Purchase behaviour
-- Purchase intent
-
-### Contextual Targeting
-
-Based on the content or environment the consumer is currently viewing.
-
-**Example:** A travel blog showing an SOTC advertisement is contextually relevant.
-
-### Interest-Based Targeting
-
-Based on interests such as:
-
-- Sports
-- Fashion
-- Travel
-- Gaming
-
-### Device-Based Targeting
-
-Based on device-related characteristics such as:
-
-- Device type
-- Operating system
-- Connectivity
-- Other device characteristics
-
-Some advertising platforms may also provide device price-range or similar device-level targeting signals.
-
-> **Important:** Device characteristics can be used as targeting signals, but they should not automatically be treated as a precise measure of a person's income.
-
-## 9. Ad Relevance
-
-The same ad can perform differently depending on:
-
-- Product category
-- Consumer mindset
-- Platform
-- Situation
-- Intent level
-- Context
-
-**Example:** An irrelevant ad interrupting someone while they are watching educational content may feel irritating.
-
-The lesson is to understand the audience before deciding the **placement, format, creative and message**.
-
-## 10. Nike Sneaker Example
-
-The class discussed a Nike sneaker launch targeting an audience of **18–30 years**.
-
-Possible formats included:
-
-- Video
-- Banner
-- Playable
-- Native
-- Rich Media
-
-The class also discussed Nike-related social content where an unusual sneaker visual and influencer activity created attention organically.
-
-**Key lesson:** The creative and format should help capture attention while communicating the product and its value.
-
-## 11. Class Activity — Uber: Airport Rides
-
-### Objective
-
-Increase Mumbai airport rides during the festive travel season and increase bookings through Mumbai airport.
-
-### Required Targeting/Planning Areas
-
-- Geographic targeting
-- Time targeting
-- Behavioural/intent signals
-- Mobile placement
-- Relevant creative
-
-### Uber Festive Season Strategy
-
-#### 1. Geographic Targeting
-
-- Target Mumbai areas with high airport traffic.
-- Focus on airport catchment areas and festive home-to-travel hubs.
-- Position airport rides as part of the overall festive journey.
-
-#### 2. Time Targeting
-
-- Increase advertising before major festive travel dates.
-- Send booking reminders closer to travel dates.
-
-#### 3. Behaviour / Intent
-
-Target people showing travel intent through:
-
-- Flight searches
-- Hotel searches
-- Holiday searches
-
-Retarget users showing festive travel interest and reach frequent Uber users where relevant.
-
-#### 4. Messaging & In-App
-
-Use:
-
-- SMS for booking reminders and festive offers
-- Email for festive travel offers
-- In-app banners
-- Push notifications / Notification-Led messages
-- Airport ride prompts
-- Relevant travel-booking touchpoints where appropriate
-
-#### 5. Festive Offers
-
-Possible offers:
-
-- Festive promo codes for airport rides
-- Advance-booking offers
-- Benefits for repeat/frequent airport travellers
-
-#### 6. Festive Creative
-
-Use festive visuals combined with travel/upcoming-trip moments.
-
-**Example messages:**
-
-- “Going home this festive season? Ride sorted.”
-- “Flight at 6 AM? Book your festive airport ride in advance.”
-
-> **Core idea:** Use the right audience, location, time, placement and creative to reach consumers close to the moment when the airport ride is needed.
-
-## 12. Key Takeaways — Lecture 3
-
-1. **Where = Placement**
-2. **What = Ad Type + Ad Format**
-3. **Who = Target Audience**
-4. **Placement = Context**
-5. Consumer mindset changes throughout the day.
-6. Ad format should be selected with a clear logic.
-7. Mobile creative must work on the micro screen.
-8. Value proposition should be communicated quickly.
-9. Relevance and context affect engagement.
-10. Targeting can use demographic, geographic, behavioural, contextual, interest and device signals.
-11. Privacy and consent matter in mobile communication.
-12. Campaign objective, audience, context, timing and budget should guide format selection.
-
-### Quick Revision
-
-**Where:** Placement → Context  
-**What:** Ad Type + Ad Format  
-**Who:** Target Audience  
-**Ad Type:** Communication objective/experience  
-**Ad Format:** Creative shape, size, style and delivery  
-**Targeting:** Demographic | Geographic | Behavioural | Contextual | Interest-Based | Device-Based  
-**Main principle:** Audience + Context + Intent → Objective → Format → Creative → Message
-
-## Lecture 4
-
-**Date:** 23 September 2026
-
-## 1. Buying Metrics & Campaign Objectives
-
-The lecture focused on choosing buying metrics according to the **campaign goal/objective**.
-
-- **CPM** — Cost Per Mille
-- **CPC** — Cost Per Click
-- **CPA** — Cost Per Acquisition
-- **CPL** — Cost Per Lead
-- **CPV** — Cost Per View
-- **CPI** — Cost Per Install
-
-## 2. Qualified Leads & Acquisition
-
-The lecture discussed **qualified leads** and **qualified acquisition**.
-
-A campaign can generate a large number of actions, but the quality of those actions also matters.
-
-## 3. Marketing Funnel & Measurement
-
-**Awareness → Engagement → Conversion → Business Value**
-
-The lecture connected media metrics with broader business outcomes.
-
-## 4. Bounce Rate
-
-**Bounce rate** was discussed as a website/app performance indicator and in relation to users leaving without continuing their journey.
-
-## 5. Attribution
-
-**Attribution** is used to understand which marketing touchpoints contributed to a conversion.
-
-### Models Discussed
-
-- Last-click
-- First-click
-- Multi-touch
-- View-through
-- Platform attribution
-
-## 6. Attribution Windows
-
-An **attribution window** is the period during which a conversion can be connected to an earlier marketing interaction.
-
-## 7. E-Commerce Conversion & Business Outcomes
-
-The lecture connected mobile campaign measurement with:
-
-- Installs
-- Paying users
-- Purchases
-- Revenue
-- Subscriptions
-
-One metric alone does not tell the full story.
-
-## 8. ROI & ROAS
-
-### ROI
-
-ROI looks at return relative to overall investment/cost.
-
-### ROAS
-
-**ROAS = Revenue from Ads ÷ Ad Spend**
-
-## 9. Mobile Measurement Platforms
-
-The lecture introduced **Mobile Measurement Platforms (MMPs)** as part of mobile measurement and attribution.
-
-## 10. Practical Attribution Activity
-
-The class worked through attribution examples to understand:
-
-- Which touchpoint receives credit
-- How attribution models change the result
-- Why the same campaign can appear different under different attribution models
-
-## 11. Media Plan Comparison Activity
-
-The class compared media plans using multiple campaign indicators.
-
-**Spend → Reach/Impressions → Clicks → Conversions → Revenue**
-
-## 12. Class Activity #3 — Changing App
-
-The class discussed a hypothetical app campaign where the **CPI was ₹15**.
-
-The exercise was to evaluate whether ₹15 CPI is actually good by looking beyond installs:
-
-- Number of installs
-- Paying users
-- Revenue
-- User lifetime value
-- ROAS
-- Overall business outcome
-
-### Key Idea
-
-A low CPI does not automatically mean a campaign is successful.
-
-## 13. Next Class
-
-The next class was indicated to focus on:
-
-- Measurement
-- Live dashboards
-
-## Quick Revision
-
-**CPM:** Cost per 1,000 impressions.
-**CPC:** Cost per click.
-**CPA:** Cost per acquisition.
-**CPL:** Cost per lead.
-**CPV:** Cost per view.
-**CPI:** Cost per install.
-**Attribution:** Assigning credit to marketing touchpoints contributing to a conversion.
-**Attribution Window:** Time period used to connect an interaction with a conversion.
-**ROI:** Return relative to investment/cost.
-**ROAS:** Revenue from Ads ÷ Ad Spend.
-**MMP:** Mobile Measurement Platform.
-**Core idea:** Evaluate campaigns according to their objective and connect media metrics to actual business value.
-
-## Lecture 5
-**Date:** 30 September 2026
-
-## 1. Mobile Marketing / Mobile Marketing Funnel
-
-Mobile marketing can be looked at across different stages of the customer and app journey.
-
-The areas discussed were:
-
-1. User Acquisition
-2. Attribution
-3. User Analytics
-4. Retargeting
-5. CRM
-6. Content Marketing
-7. Customer Communication
-
-## 2. User Acquisition
-
-- User acquisition focuses on getting users to the app/business.
-- The objective is to bring the right users through relevant acquisition activities.
-- Acquisition can be connected to paid advertising and app campaigns.
-
-## 3. Attribution
-
-Tools mentioned:
-
-- **AppsFlyer**
-- **Branch**
-
-Attribution helps understand where a user came from and connects user activity with the relevant acquisition source.
-
-## 4. User Analytics
-
-User analytics focuses on understanding:
-
-- What users do after acquisition
-- User behaviour inside the app
-- User actions and engagement
-- The journey after the user enters the app
-
-## 5. Retargeting
-
-- Retargeting focuses on bringing users back after their initial interaction.
-- It can be used to re-engage users who have already interacted with the business or app.
-
-## 6. CRM & Personalisation
-
-CRM focuses on tracking users after acquisition and understanding customer engagement.
-
-### CleverTap
-
-CleverTap was mentioned for:
-
-- Customer engagement
-- User segmentation
-- Email/SMS engagement
-- Behavioural analytics
-- Journey / campaign automation
-- Push notifications
-- Retention / engagement-related activities
-
-### Personalisation
-
-Personalisation can include:
-
-- Cross-channel engagement
-- Customer journey
-- Segmentation
-- Recommendations
-- Conversion optimisation
-
-## 7. Content Marketing
-
-Content marketing involves creating and using content to support communication and marketing goals.
-
-The lecture connected content with:
-
-- User engagement
-- Customer communication
-- Marketing activities
-- Retention
-
-## 8. Customer Communication
-
-Customer communication focuses on how businesses communicate with users after acquisition.
-
-It can include:
-
-- Direct communication
-- Marketing communication
-- Offers and updates
-- Customer engagement
-- Retention communication
-
-## 9. Social + Mobile Marketing
-
-### Instagram
-
-Areas discussed:
-
-- Instagram platform
-- Mobile optimisation
-- Reels
-- Stories
-- Feed
-- Carousel
-- Creator collaborations
-- Insights
-- Engagement metrics
-- Traffic / conversion objectives
-
-### Facebook / Meta
-
-Areas discussed:
-
-- Business presence
-- Mobile optimisation
-- WhatsApp Business
-- Customer communication
-- Product catalogue
-
-### YouTube
-
-- YouTube Studio was mentioned.
-
-## Lecture 6
-**Date:** 7 October 2026
-
-### 1. Evaluating SMS campaigns
-The lecture discussed how to assess bulk SMS campaigns, including delivery issues and whether messages generate meaningful action.
-
-- **Delivery rate:** whether messages reach valid, active numbers. Bulk lists may include old numbers or customers who have changed providers/numbers.
-- **Click-through rate (CTR):** unique clicks relative to messages delivered or the campaign denominator defined in the report. Always state the denominator used.
-- **Conversion rate:** the share of recipients/clickers who complete the intended action, such as a purchase, site visit or app download.
-- **Opt-out rate:** the share of users who unsubscribe or request that messages stop; a rising rate may indicate irrelevant or excessive messaging.
-- **Cost per conversion:** campaign cost divided by attributed conversions.
-- **Incrementality/uplift:** compare an exposed test group with a suitable holdout group to estimate whether SMS caused additional visits, downloads or purchases beyond what would otherwise have happened.
-
-### 2. Why SMS can still work
-SMS has broad reach, can reach people without smartphones or reliable internet, and is visible in a user's messaging inbox. Offers and referral codes can encourage action. However, poor targeting and excessive frequency can make SMS feel intrusive.
-
-### 3. Reactivation scenarios
-The class moved into designing SMS campaigns for different user situations. Segment by behaviour and send a message that matches the reason the user has become inactive. Examples discussed include users who have not ordered for a period and users who searched or showed interest without completing an order.
-
-A useful reactivation message should have a clear audience, relevant incentive or reminder, a single next step, and a measurable outcome. Use opt-out mechanisms and respect consent and applicable messaging rules.
-
-### 4. Measurement principle
-Do not judge a campaign on clicks alone. Review delivery, CTR, conversion rate, opt-outs, cost per conversion and incremental lift together. A high CTR with low conversion may indicate a mismatch between the message and landing experience.
-
-## Lecture 7
-**Date:** 14 October 2026
-
-### 1. Fashion-app case exercise
-The class worked through a new fashion-shopping app targeting Indian consumers aged approximately 18–30. The case budget was ₹20 lakh for Month 1, with the objective of building awareness and moving users towards app installation, signup, activation and eventual purchase.
-
-### 2. Distinguish the funnel events
-- **Install:** the app is downloaded. An install alone does not prove that the user has registered or experienced value.
-- **Signup/registration:** the user creates an account or supplies basic details.
-- **Activation:** the user completes a meaningful first action that demonstrates the app's core value. Define this specifically for the app (for example, completing onboarding and browsing a relevant catalogue; the class transcript did not establish a single mandatory activation event).
-- **Purchase:** the user completes a transaction.
-
-### 3. Campaign phases discussed
-- **First 15 days:** prioritise awareness and app installs. Suggested platforms included Meta and YouTube; Pinterest was raised as a relevant discovery platform for fashion.
-- **Next 15 days:** continue the campaign while shifting attention towards signup, activation, engagement and conversion, using early results to improve targeting and creative.
-
-Suggested calls to action included “Check out the collection,” “Install now” and “Learn more.” Match the CTA to the campaign objective and the destination.
-
-### 4. Engagement and retargeting strategy
-- Start with social image/video creatives and relevant fashion interests.
-- Review which audiences and creatives are producing meaningful results, not just installs.
-- Use consented first-party signals to segment users by behaviour and interest.
-- Build lookalike audiences from valuable converters where the platform and privacy settings allow it.
-- Retarget users with relevant product/category content rather than repeating the same generic ad.
-- Consider coupons or offers through email/push notifications where users have consented and the message is relevant.
-
-Possible behaviour buckets discussed include users who installed but stayed inactive, users who added to cart but did not purchase, and users who showed interest in a category such as shoes.
-
-### 5. App fit and acquisition quality
-The discussion raised an important strategic question: an app is not necessary for every business. A single-product brand may not have enough recurring utility to justify an app, while a broad catalogue or shopping experience may benefit from saved preferences, personalisation, convenience and repeat engagement.
-
-### 6. Evaluation
-Track the funnel beyond installs: install-to-signup rate, activation rate, cost per activated user, purchase conversion, retention and repeat purchase. Use these measures to decide whether to scale spend and which audiences to prioritise.
+| New smartphone launch | Video, rich media, interstitial | Awareness + demonstration + high visibility |
+| Mobile game wants new users | Playable, interstitial | Try-before-download + visibility for acquisition |
+| Car brand, new SUV features | Rich media, video, in-app, banner, 360° | Many features benefit from visualisation/interactivity |
+
+---
+
+## Unit 3 — Ad placement, ad types and formats, targeting
+
+### 3.1 Where, what, who [Class]
+**Where** = placement; **What** = ad type + ad format; **Who** = target audience. **Placement = context.** The same consumer moves through morning news, lunch-time food thoughts, evening gaming/OTT and night shopping, so mindset and environment keep changing.
+- **Ad type** = the communication objective or advertising experience. **Ad format** = the creative shape, size, style and delivery.
+- Touchpoints: news, food-delivery, gaming, OTT, shopping, travel, calendar/utility apps. **Xiaomi calendar example:** Xiaomi had used the phone calendar as an ad touchpoint around events, holidays and launches; relevance + context raises the chance of engagement.
+- **Choosing a format:** all formats can work, but there must be a logic: objective, audience, placement, context, mindset, message, timing, budget. **Duolingo example (free → paid):** playable (sneak peek), video (explain value), banner (awareness of the offer), notification-led (reach existing users), rewarded video (temporary premium access), interstitial (more suitable for a major one-day offer than a month-long generic discount).
+- **Interstitial economics:** a one-day birthday offer with a large discount can justify a high-impact placement; a month-long generic discount may not. Match scale and cost of format to objective and duration.
+
+### 3.2 Mobile creative considerations [Class]
+Micro screen; clear value proposition quickly; movement/attention (users multitask); **privacy and consent** (SMS example: the customer gave their number when purchasing; relevant, consent-based messages are more acceptable).
+
+### 3.3 Targeting [Class]
+Demographic (age, gender, income, occupation) · Geographic (city, state, PIN code, radius; "pizza near me") · Behavioural (app usage, browsing, purchase behaviour, intent) · Contextual (travel blog showing an SOTC ad) · Interest-based (sports, fashion, travel, gaming) · Device-based (device type, OS, connectivity; some platforms give price-range signals, but device traits are not a precise measure of income).
+**Nike sneaker example:** audience 18-30; formats video, banner, playable, native, rich media; organic attention from unusual sneaker visuals and influencer activity.
+
+### 3.4 Class activity: Uber airport rides [Class]
+Objective: increase Mumbai airport rides in the festive travel season. Geographic: airport traffic areas and festive home-to-travel hubs. Time: ramp up before major festive travel dates; booking reminders near travel dates. Behaviour/intent: flight, hotel and holiday searches; retarget festive travel interest; reach frequent Uber users. Messaging: SMS reminders and offers, email offers, in-app banners, push/notification-led messages, airport ride prompts. Offers: festive promo codes, advance-booking offers, benefits for frequent airport travellers. Creative: festive visuals with upcoming-trip moments, e.g. "Going home this festive season? Ride sorted." / "Flight at 6 AM? Book your festive airport ride in advance."
+
+### 3.5 Mobile advertising vs mobile marketing
+Implicit in class (advertising = paid ad formats and placements; marketing = the wider set of owned and messaging activities, as in Units 5-7). The distinction is not taught as a definition. [Gap]
+
+---
+
+## Unit 4 — Mobile advertising models (buying metrics)
+
+[Class] Choose the buying metric by campaign goal: **CPM** (cost per mille/1,000 impressions), **CPC** (cost per click), **CPA** (cost per acquisition), **CPL** (cost per lead), **CPV** (cost per view), **CPI** (cost per install). Formulas follow the general rule used in Media Planning: spend ÷ the named unit (CPM × 1,000). 
+Quality matters: class discussed **qualified leads** and **qualified acquisition**; many actions are not equal in quality.
+**Class activity (changing app):** CPI of ₹15; judge whether it is good by looking at installs, paying users, revenue, user lifetime value, ROAS and overall business outcome. **A low CPI does not automatically mean success.**
+Media plan comparison activity: Spend → Reach/impressions → Clicks → Conversions → Revenue.
+
+---
+
+## Unit 5 — Mobile marketing tools
+
+### 5.1 App marketing funnel [Class]
+**User acquisition → Attribution → User analytics → Retargeting → CRM → Content marketing → Customer communication.**
+- **User acquisition:** getting the right users to the app/business via paid advertising and app campaigns.
+- **Attribution:** where a user came from. Tools: **AppsFlyer, Branch.** A **Mobile Measurement Platform (MMP)** supports mobile measurement and attribution.
+- **User analytics:** what users do after acquisition and inside the app. Tools mentioned in analytics lecture: Amplitude.
+- **Retargeting:** bring users back after their first interaction.
+- **CRM and personalisation:** tracking users after acquisition. **CleverTap:** engagement, segmentation, email/SMS engagement, behavioural analytics, journey/campaign automation, push notifications, retention. Personalisation: cross-channel engagement, customer journey, segmentation, recommendations, conversion optimisation.
+- **Content marketing** and **customer communication** (direct and marketing communication, offers and updates, engagement, retention).
+
+### 5.2 Social and platform tools [Class]
+**Instagram:** platform, mobile optimisation, Reels, Stories, Feed, carousel, creator collaborations, insights, engagement metrics, traffic/conversion objectives. **Facebook/Meta:** business presence, mobile optimisation, WhatsApp Business, customer communication, product catalogue. **YouTube Studio** was mentioned. [Gap] Insider, Facebook Pages and Twitter for Business from the guide have no notes.
+
+---
+
+## Unit 6 — Starting a mobile marketing business
+[Gap] No class notes on mobile websites, location-based platforms, QR codes or setting up a first mobile ad campaign (aside from Meta/WhatsApp business setup in 5.2 and WhatsApp in 7.3).
+
+## Unit 7 — Mobile marketing strategies
+
+### 7.1 SMS marketing [Class]
+**Types:** transactional (OTPs, payment/order updates, service responses) vs promotional (offers and sales, e.g. a Big Billion Day promotion). SMS has high visibility and reaches feature-phone users and people without reliable internet; excessive messaging reduces effectiveness and harms trust. Banking SMS/WhatsApp examples raised privacy concerns (consent, data minimisation, careful handling).
+**Evaluating bulk SMS:**
+- **Delivery rate:** whether messages reach valid active numbers (old lists include changed numbers).
+- **CTR:** unique clicks ÷ messages delivered, or the denominator stated in the report; always state it.
+- **Conversion rate:** share of recipients/clickers completing the intended action.
+- **Opt-out rate:** share who unsubscribe; rising rates signal irrelevant or excessive messaging.
+- **Cost per conversion:** campaign cost ÷ attributed conversions.
+- **Incrementality/uplift:** compare an exposed test group with a holdout group to see if SMS caused additional visits, downloads or purchases.
+Do not judge on clicks alone; a high CTR with low conversion may mean a message/landing mismatch.
+**Reactivation scenarios:** segment by behaviour and match the message to why users went inactive (e.g. no order for a period; searched or showed interest without ordering). A good message has a clear audience, relevant incentive or reminder, a single next step, a measurable outcome, an opt-out and consent.
+
+### 7.2 Rural missed-call campaign [Class; Source unclear]
+HUL detergent campaign in rural Uttar Pradesh/Bihar using a missed-call callback with audio/entertainment to reach people with limited literacy or internet; local panchayat participation was mentioned. The campaign name, the scale ("over lakh" missed calls) and the history are uncertain in the transcript. Verify against the original slide before stating as fact.
+
+### 7.3 WhatsApp marketing [Class]
+**Customer journey:** Discovery (Instagram ads, QR codes, website buttons opening a chat) → Conversation (understand needs, answer questions, qualify leads) → Conversion (product catalogues, offers, booking options) → Retention (order updates, support, loyalty offers) → Advocacy (referral invitations, review requests).
+**WhatsApp Business app vs Platform/API:**
+| Area | Business app | Business Platform/API |
+|---|---|---|
+| Typical fit | Small businesses | Growing/larger businesses |
+| Communication | Mainly managed by a person | Integrated and automated workflows |
+| Automation | Basic tools | More advanced, depends on implementation |
+| CRM/marketing systems | Limited integration | Can integrate |
+| Example | A local bakery managing orders | An e-commerce brand managing conversations at scale |
+High-level only. [Verify current features, limits, pricing and message-template/consent rules with official WhatsApp documentation.]
+**Campaign formats:** product discovery; transactional communication; customer support; cart recovery and lead nurturing; retention and loyalty. **Principles:** appropriate personalisation; clear brand/offer information; relevant next step; subtle urgency only when genuine; respect consent and messaging rules.
+
+### 7.4 Social, location-based (GPS), proximity, in-app marketing
+Social media is covered under Unit 5.2; [Gap] location-based, proximity and in-app marketing strategies have no separate notes beyond ad formats (Unit 2) and the Uber example.
+
+### 7.5 App campaign case: fashion app [Class]
+New fashion-shopping app for Indian consumers about 18-30; **Month-1 budget ₹20 lakh** [Class example]. Funnel events:
+- **Install:** downloaded. **Signup:** account created. **Activation:** a meaningful first action showing core value (define per app; the transcript did not set one). **Purchase.**
+**Phases:** first 15 days prioritise awareness and installs (Meta, YouTube; Pinterest raised as a discovery platform); next 15 days shift to signup, activation, engagement and conversion using early results. CTAs: "Check out the collection," "Check out app," "Install now," "Learn more."
+**Engagement and retargeting:** start with image/video social creatives and fashion interests; review which audiences/creatives produce meaningful results; segment using consented first-party signals; build **lookalike audiences** from valuable converters where allowed; retarget with relevant product/category content; offer coupons by email/push where consented. Buckets: installed but inactive; carted but not purchased; category interest (e.g. shoes).
+**App fit:** an app is not necessary for every business; a single-product brand may lack recurring utility, while a broad catalogue benefits from saved preferences, personalisation and repeat engagement.
+**Evaluation:** install-to-signup rate, activation rate, cost per activated user, purchase conversion, retention, repeat purchase; use these to decide whether to scale spend. Treat as a class case, not a strategy that fits every app.
+
+---
+
+## Unit 8 — Mobile advertisement measurement
+
+### 8.1 Funnel and attribution [Class]
+Funnel: **Awareness → Engagement → Conversion → Business value.** Business outcomes: installs, paying users, purchases, revenue, subscriptions; one metric alone does not tell the whole story. **Bounce rate** indicates users leaving without continuing.
+**Attribution:** assigning credit to touchpoints that contributed to a conversion. Models discussed: last-click, first-click, multi-touch, view-through, platform attribution. **Attribution window:** the period during which a conversion can be linked to an earlier interaction. The same campaign can look different under different models (classroom attribution activity). (Attribution as a reporting concept is treated in depth in Web Analytics.)
+**ROI** = return relative to overall investment/cost. **ROAS = revenue from ads ÷ ad spend.** The next class was announced to cover measurement and live dashboards. [Gap] ARPU and DCR from the guide have no notes.
+
+### 8.2 Worked example: WhatsApp campaign [Class]
+Data: messages sent 8,000; delivered 7,200; unique clickers 1,080; orders 216; average order value ₹600; cost ₹30,000; repeat customers within 30 days 54 (healthy-meal delivery brand, Mumbai).
+| Metric | Calculation | Result |
+|---|---|---|
+| Delivery rate | 7,200 ÷ 8,000 × 100 | **90%** |
+| CTR (delivered base) | 1,080 ÷ 7,200 × 100 | **15%** |
+| Cost per order | ₹30,000 ÷ 216 | **≈ ₹138.89** |
+| Attributed revenue | 216 × ₹600 | **₹1,29,600** |
+| ROAS | ₹1,29,600 ÷ ₹30,000 | **4.32× (432%)** |
+| Repeat purchase rate | 54 ÷ 216 × 100 | **25%** (assumes the cohort is the 216 order-placing customers) |
+**Caveats:** CTR definitions vary by platform, so state the denominator. ROAS is not profit or ROI (no product, delivery or operating costs subtracted). Attributed revenue is not necessarily incremental. Clarify the attribution window, deduplication, refunds/cancellations, and whether the 54 are unique repeat purchasers or repeat orders. The slide did not define the cohort, so 25% is conditional. Conversion rate: conversions ÷ a stated denominator (delivered messages, unique clickers or landing visitors). Read metrics together: low delivery suggests list or delivery issues; check complaints, opt-outs, frequency and relevance as well as performance. Before any campaign define objective, eligible audience, consent basis, message type, CTA, destination, attribution window and success metric.
+
+---
+
+## Unit 9 — Mobile advertisement campaign examples
+[Gap] The guide lists Nissan (SMS), GasBuddy (geofencing), AAA, Duolingo (push), RXBAR x Spotify, Picard, Vail Resort, Snickers (QR), Cheetos (AR), Intermarché (AI chatbot). Class notes cover other examples (FreshBite, Duolingo format selection, Uber, Nike, IKEA, Xiaomi, the HUL missed-call campaign, the fashion app) but none of the guide's named campaigns.
+
+## Unit 10 — AI in mobile advertising
+[Gap] No class notes on automated bidding and optimisation or real-time personalisation in mobile advertising. Personalisation is touched on in CleverTap (5.1).
+
+---
+
+## Syllabus coverage map
+| Guide unit | Coverage | Section |
+|---|---|---|
+| 1 Introduction | Partial | Unit 1 |
+| 2 Types of mobile ads | Covered | Unit 2 |
+| 3 Placement, formats, targeting | Covered | Unit 3 |
+| 4 Advertising models | Partial | Unit 4 |
+| 5 Marketing tools | Partial | Unit 5 |
+| 6 Starting mobile marketing business | Missing | Unit 6 |
+| 7 Strategies | Covered for SMS and WhatsApp, app funnel; location/proximity missing | Unit 7 |
+| 8 Measurement | Partial (ARPU, DCR missing) | Unit 8 |
+| 9 Campaign examples | Missing guide examples | Unit 9 |
+| 10 AI in mobile ads | Missing | Unit 10 |
+
+---
+
+# PART 2 — PROFESSOR / CLASS PRIORITY TOPICS
+
+**How to use this section:** Priorities below are a revision map derived from the available course-unit structure and notes. They are not a professor-issued prediction or guarantee of exam questions. Study class examples, formulas, activities and labelled discrepancies alongside each unit.
+
+## Unit-wise revision priorities
+
+1. Unit 1 — Introduction to Mobile Advertising
+2. Unit 2 — Types of mobile advertisement
+3. Unit 3 — Ad placement, ad types and formats, targeting
+4. Unit 4 — Mobile advertising models (buying metrics)
+5. Unit 5 — Mobile marketing tools
+6. Unit 6 — Starting a mobile marketing business
+7. Unit 7 — Mobile marketing strategies
+8. Unit 8 — Mobile advertisement measurement
+9. Unit 9 — Mobile advertisement campaign examples
+10. Unit 10 — AI in mobile advertising
+
+## High-priority preparation approach
+- Learn definitions and distinctions exactly as labelled in the master notes.
+- Revise every professor/class framework, case, activity, formula and worked example.
+- Practise applying concepts to a short business or campaign scenario.
+- Review all `[Gap]`, `[Source unclear]` and `[Verify]` labels; do not memorise uncertain material as settled fact.
+- Keep AI Study Support separate from professor/class content in written answers.
+
+---
+
+# PART 3 — 20 PRACTICE QUESTIONS
+
+**Attempt these without looking at the notes.** Questions cover definitions, short notes, longer explanations and application. They are practice questions, not predictions of the actual paper.
+
+1. Define mobile marketing and explain its role in the consumer journey.
+2. Explain the principle Relevance + Timing + Value + Consent.
+3. Describe the FreshBite class case, including audience, journey, tactics and KPIs.
+4. Differentiate banner, interstitial, video, playable, rewarded, native and notification-led formats where covered.
+5. Explain the advantages and limitations of mobile advertising formats.
+6. Discuss location-based marketing and the mobile moment.
+7. Explain the role of push notifications in engagement and retention.
+8. Describe the mobile app marketing funnel from acquisition to retention.
+9. Explain app install campaigns and the distinction between installs and meaningful app activity.
+10. Discuss attribution in mobile marketing and the role of tools named in the notes.
+11. Explain the role of AppsFlyer and Branch as attribution tools, retaining any source limitations.
+12. Discuss Amplitude and CleverTap in the context recorded in class.
+13. Explain SMS marketing and its role in customer communication.
+14. Describe the WhatsApp marketing journey and worked calculations in the October update.
+15. Discuss consent and responsible use of mobile messaging.
+16. Explain how mobile marketing can support awareness, lead generation, sales and loyalty.
+17. Compare mobile advertising with traditional marketing using the syllabus topics.
+18. A food brand wants to reach office workers at lunchtime. Design a mobile campaign using timing, location, formats and KPIs.
+19. An app has many installs but low repeat usage. Diagnose the funnel and recommend engagement/retention actions.
+20. Plan a mobile campaign for a local business, justifying audience, formats, messaging, measurement and consent.
 
 <script src="assets/top-button.js"></script>

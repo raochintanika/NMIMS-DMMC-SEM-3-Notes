@@ -1,922 +1,245 @@
-# Web Analytics & Strategy Formulation
+# Web Analytics & Strategic Formulation — Exam Study Pack (3 Parts)
 
-### **Credits:** 3
+**PGPDMMC | Semester III**
 
-## Lecture 1
-**Date:** 18 August 2026
+This pack follows the same three-part structure as the supplied exam-pack examples. The combined notes below preserve the available syllabus-aligned study edition and its source labels.
 
-## 1. Analytics
-### Analytics = Story With Data
-- Story with data / backed by data
-- Make projections
-- Use intelligence to make decisions with reason
-
-## 2. Data
-- Web & App → First-party data
-- Google/Meta Ads → Second-party data
-- **Note:** Meta's "Pixel" (analogous to Google's tag) tracks a user's journey for ad platforms.
-
-## 3. Google Analytics & Search Console
-**Google Analytics (GA4)** — website/user behaviour: Users, Sessions, Time spent, Pages consumed, Leads/Sales.
-
-**Google Search Console** — search performance: Keywords, Impressions, Clicks, CTR, Average position.
-
-**Combining data:** Search Console can be linked to GA4 to view both data sets together.
-
-## 4. SEO Auditing
-**SEOptimer** — a website SEO auditing tool.
-
-## 5. Core Web Vitals
-Core Web Vitals measure **user experience**:
-- **LCP (Largest Contentful Paint):** loading speed of the largest visible element.
-- **INP (Interaction to Next Paint):** responsiveness after a user interaction.
-- **CLS (Cumulative Layout Shift):** visual/layout stability while loading.
-
-*(Fact-check: INP officially replaced "FID" as the responsiveness metric in March 2024 — your notes already use the current metric, correctly.)*
-
-## 6. Website Performance
-Page weight affects load speed — e.g., 10 images × 100 KB vs. 160 images × 10 KB. Content structure/size directly impacts performance.
-
-## 7. JavaScript & CSS
-- **JavaScript:** the "brain" of a website — interactivity/decision-making.
-- **CSS (Cascading Style Sheets):** website aesthetics — font, colour, buttons, layout.
-
-## 8. Cookies & Google Analytics
-GA4 drops a cookie on landing to track a user.
-
-**Cookie data captured:** Time, Location, Device, Page, Product, Duration, Name, Gender, Email/login info.   
-
-*(Note: name/gender/email are only captured if the site itself collects and passes this data to GA4 — GA4's own cookie doesn't inherently know PII like this. Worth keeping in mind for privacy/compliance context.)*
-
-**Basic flow:**
-User lands → GA4 → Cookie → Data tracked → Data sent → GA4 servers → Processed → Report
-
-## 9. Reasons Data May Not Be Collected
-1. Rejected cookie consent
-2. Incognito/private mode
-3. Website not loading correctly (blocks tracking code)
-4. Cache-related tracking issues
-
-## 10. What Does GA4 Track?
-**Source examples:** Direct, Organic, Ads, Backlinks, Social Media, Pinterest, Email
-(Unidentifiable sources can inflate "Direct" traffic.)
-
-**Channel (default groupings):** Direct, Organic, Ads, Referral
-
-**Landing Page:** first page a user enters (often homepage, but can be any page via ad/link).
-
-**Exit Page:** last page before leaving — via closing browser, third-party link, or inactivity.
-
-## 11. GA4 Session
-Default session timeout: **30 minutes** (adjustable up to 7 hrs 55 min). GA4 has no visibility into what a user does after leaving the site.
-
-## 12. GA4 Implementation
-GA4 code must be placed on every page of the site.
-**Google Tag Manager (GTM):** dashboard to manage/deploy multiple tags across a site.
-
-## 13. Google Analytics Debugger
-Browser extension to verify analytics code is present and firing correctly.
-
-### Quick Revision
-
-| Term | Meaning |
-|---|---|
-| Analytics | Story backed by data |
-| Search Console | Keywords, impressions, clicks, CTR, avg. position |
-| GA4 | Users, sessions, time, pages, leads/sales |
-| LCP | Largest Contentful Paint |
-| INP | Interaction to Next Paint |
-| CLS | Cumulative Layout Shift |
-| GTM | Manage multiple tags |
-| GA Debugger | Verify tracking implementation |
-
-## Lecture 2
-**Date:** 25 August 2026
-
-## 1. Analytics Across Different Websites
-Two websites' analytics don't automatically reconcile. If a creator/blogger claims "I sent you X visitors," don't assume it matches your own analytics — **ask for screenshots/evidence and compare.**
-
-## 2. Website Journey Terminology
-- **Landing Page:** first page a user reaches
-- **Source:** where the user came from
-- **Exit Page:** last page before leaving
-
-**Simple journey:** Source → Landing Page → Website Journey → Exit Page
-
-## 3. Channels vs Sources
-- **Channel = broad category** (e.g. Social, Referral, Direct, Organic Search/SEO, Paid Search/Ads)
-- **Source = specific origin** (e.g. Channel: Social → Source: Facebook, or a specific Facebook post)
-
-## 4. Similarweb
-Used for website traffic/market data: **similarweb.com** — explored **without logging in**.  
-Navigation: Products → Free Tools → Top Websites → select Category + Geography (class used **India, all categories**).  
-
-*(Note: free-tool navigation paths can shift with UI updates — verify menu names still match if revisiting.)*
-
-## 5. Website Data vs App Data
-Website data (desktop + mobile web) and app data are **separate** in Similarweb. E.g., Amazon/Flipkart get major traffic via apps, but Similarweb's website rankings only reflect web traffic — always clarify which you're analysing.
-
-## 6. Similarweb — Top Websites
-India's top sites discussed: Google, YouTube, Instagram, WhatsApp, ChatGPT, Amazon, Wikipedia.
-**Use case:** understanding where audiences spend time helps build broad media plans.
-
-## 7. Similarweb — Paid Data
-Free version = limited view. Paid version adds detailed audience segments, city-level data, demographics — useful for large campaigns.
-
-## 8. Homework
-Explore for India: Trending Websites, Top Android Apps, Top iOS Apps.
-
-## 9. User vs Session
-- **User/Visitor:** a person visiting the site
-- **Session:** a **30-minute tracking window** — repeat visits within 30 min = same session; after 30 min = new session. (User stays the same; session count can rise.)
-
-## 10. Why the Session Concept Matters
-Prevents inflation from repeated refreshing/re-visits — the 30-min window groups short-term repeat activity together.
-
-## 11. Bounce Rate vs Engaged Sessions
-- **Bounce rate:** user leaves without meaningful action (traditionally negative).
-- **Engaged session:** user does something meaningful.
-- Industry has shifted focus from bounce rate → engagement.
-
-## 12. What Makes a Session "Engaged"?
-Any **one** of the following qualifies (GA4 uses OR, not AND):
-1. Stays 10+ seconds
-2. Completes a valuable event/conversion
-3. Views 2+ pages
-
-*(Fact-check: GA4's official definition matches this — 10+ seconds, a key event, OR 2+ pageviews/screenviews — confirmed via Google's documentation.)*
-
-## 13. Events
-An **event** = any trackable website action (page load, scroll, video watched, search, form submission).
-- **Default events:** tracked automatically (page load, scroll)
-- **Custom events:** marketer-defined, business-specific (video watched, form filled)
-
-Key question: *"What user actions are valuable to my client/business?"*
-
-## 14. Conversion
-A business-valuable action (e.g., an education site's enquiry form submission).
-
-*(Note: GA4 renamed "conversions" to "Key Events" in 2024 — both terms are used interchangeably in practice/older material, so this doesn't conflict with your notes.)*
-
-## 15. Channels in GA4
-Direct, Organic Search, Paid Search, Social, Referral, Other/default, **Unassigned**.
-
-## 16. Unassigned Traffic
-Occurs when GA4 can't identify a source (info not passed to analytics).  
-
-**Example:** WhatsApp link clicks may not pass referral data → shows as Direct or Unassigned depending on the system.  
-Unassigned has become more common as tracking has evolved; older systems dumped more unidentified traffic into Direct.
-
-## 17. Referral Traffic
-Traffic from a link on another website. **Third-party site → link → your site.**
-
-## 18. Paid Search vs Display Ads
-- **Paid Search:** Google Search text ads
-- **Display:** banner ads
-Both paid, different environments.
-
-## 19. Direct Traffic
-Occurs via typed URL or bookmark — but doesn't always mean the user "memorised" it. A user may have first discovered the site via email/ads/WhatsApp, saved the URL, and returned directly later.
-
-## 20. Search vs Direct
-Searching a brand name on Google and clicking the result = **Organic Search**, not Direct — even if the user already knew the brand. Only a manually typed URL counts as Direct.
-
-## 21. Website Analysis — NMIMS Example
-Visits split: ~50% Desktop, ~49% Mobile — notable since most sites skew mobile-heavy.
-
-## 22. Why Education Sites Skew Desktop
-Complex forms, applications, and high-value/important transactions → users prefer desktop for these tasks.
-
-## 23. First-Time vs Repeat Users
-- First-time visitors: more likely mobile.
-- Repeat visitors: higher desktop share (e.g. jewellery, real estate, lifestyle sites).
-Journey: First visit (mobile discovery) → Repeat visit (more considered) → Desktop more likely.
-
-## 24. Visit Duration
-Example discussed: ~2.5 minutes. **Benchmark: >2 minutes = good.**
-
-## 25. Pages per Visit
-Example: ~6 pages/visit. **Benchmark: >3 pages = healthy** (varies by site type — a blog needs fewer pages than an e-commerce site).
-
-## 26. Improving Visit Duration
-Comparison tools, interactive elements/animations, videos, better mobile formatting (less text, bullet points), and internal navigation prompts.
-
-## 27. Increasing Pages per Visit
-"Related/recommended products" widgets; keep forms simple (2–3 fields for a basic enquiry).
-
-## 28. Content Structure
-Use short snippets, bullet points, clear sections, "read more" links to ease consumption.
-
-## 29. Clickable Elements & Navigation
-Avoid banners that *look* clickable but aren't — always give users a real path forward (buttons, links).
-
-## 30. Website Engagement
-More pathways (nav links, related content, videos, banners) → longer stay, more pages, deeper engagement.
-
-## 31. Geographic Traffic
-Unexpected high international traffic (e.g. 20–25% from outside India for an India-only business) can signal **spam/bot traffic** — investigate rather than assume it's genuine.
-
-## 32. Channel Split — NMIMS Example
-~Direct 41%, Organic Search 44%. Interesting because even an established brand's "Direct-seeming" traffic (brand-name Google searches) counts as Organic Search, not Direct.
-
-### Quick Revision
-- **Journey:** Source → Landing Page → Website Journey → Exit Page
-- **Channel** = broad group; **Source** = specific origin
-- **Session** = 30-min window
-- **Bounce** = no meaningful action; **Engaged** = meaningful action (10s+ / conversion / 2+ pages)   
-**Visit duration:** >2 min good | **Pages/visit:** >3 healthy
-- Similarweb: always separate website vs app data
-
-## Lecture 3
-**Date:** 1 September 2026
-
-## 33. AI Brand Visibility
-New area: analysing how a brand appears in AI-generated answers — Brand Visibility, Prompt Tracking, Citation Analysis, Sentiment Analysis.
-
-**Brand Visibility formula:**
-`Brand Mentions ÷ Total Relevant Category Mentions × 100`
-Example: 47 mentions / 100 category searches = **47%**
-
-## 34. My Brand Visibility
-Same concept applied to your own brand specifically — "out of all relevant category searches, how often was my brand mentioned?"
-
-## 35. Core Average
-- **Core = your category** (e.g., yoga pants/leggings for an activewear brand)
-- **Core Average** = average visibility level across brands within that category — a benchmark to compare against.
-
-## 36. Brand Mention Share
-How often your *specific brand name* is mentioned in AI answers — compared against competitors.
-
-## 37–38. AI Visibility Tabs
-Tabs explored: Brand Overview, Prompt Tracking, Citation Analysis, Sentiment Analysis. Activity: identify 4–5 client-relevant findings from these.
-
-**Brand Overview:** general presence/visibility snapshot, incl. competitive visibility.
-
-## 39. Prompt Tracking
-Identifies the **exact prompt/question** that led to a brand being mentioned — reveals content opportunities.
-
-## 40–41. Citation Analysis
-Identifies **which websites AI cited as sources** (AI Answer → Citation → Source Website). Useful for spotting SEO/digital PR/backlink opportunities beyond your own site.
-
-## 42. Sentiment Analysis
-Classifies brand mentions as Positive/Negative/Neutral — ties into **ORM (Online Reputation Management)**.
-
-## 43. Client Analysis Framework
-Don't just report numbers — explain what they *mean* for the client (why mentioned/not mentioned, which prompts, which sites, what sentiment, where the opportunities are).
-
-## 44–46. UTM Tracking
-Tracks traffic at a granular level via URL parameters:
-- `utm_source` — platform (Facebook, Google, Email)
-- `utm_medium` — traffic type (Social, CPC, Email)
-- `utm_campaign` — campaign name (e.g. `diwali`)
-- `utm_content` — distinguishes creative variants (e.g. `creative_a` vs `creative_b`)
-
-## 47. UTM Naming Rules
-- **Case-sensitive** — `Facebook` ≠ `facebook` ≠ `FACEBOOK`. Pick one convention, stay consistent.
-- **No spaces** — use `diwali-sale` or `diwali_sale`.
-
-## 48. UTM URL Rule
-Only **one `?`** per URL; additional parameters joined with `&`.
-
-- https://example.com/?utm_source=facebook&utm_medium=social&utm_campaign=diwali
-
-- https://example.com/product?id=123&utm_source=facebook&utm_medium=social
-
-
-## 49. Why UTM Matters
-Goes beyond "traffic came from Facebook" → tells you exact source, medium, campaign, and creative variant.
-Flow: Campaign → UTM → Website → Analytics → Analysis
-
-## 50–57. Enhanced Measurement (GA4 auto-tracking)
-Page view, Scroll (bottom-of-page), Click/outbound links, Video engagement (start/progress/completion), File downloads, Form interactions (start/submit/field drop-off).
-
-- **Scroll tracking:** if users reach the bottom, add more useful content there; if not, improve the top section.
-- **Outbound clicks:** you can track the click leaving your site, but **not** what happens after, on the third-party site.
-- **Form drop-off example:** Name → Email → DOB → drop-off may signal friction (too many fields, sensitive info, confusing UX, trust issues).
-
-## 58. Special Tracking Setup Needed For
-Carousels/horizontal scroll, logins, pop-ups, social embeds, third-party links — these often need custom event setup beyond default tracking.
-
-## 59–68. Attribution
-**Attribution** = deciding which channel gets credit for a conversion.
-Example journey: Instagram → Google → Email → Purchase
-
-| Model | Credit Given |
-|---|---|
-| Data-Driven | ML-based, weighted by actual conversion-path data |
-| First Click | 100% to first channel (Instagram) |
-| Last Click | 100% to last channel (Email) |
-| Linear | Equal credit to all (⅓ each here) |
-| Position-Based | **40% first + 40% last + 20% split among middle** channels (Instagram 40%, Google 20%, Email 40%) |
-| Time Decay | More credit to channels closer to conversion (Email > Google > Instagram) |
-| Ads Preferred | 100% to the last **Google Ads** touchpoint (if any) |
-
-> ⚠️ **Important update (verified):** Google officially **deprecated First Click, Linear, Time Decay, and Position-Based** as selectable attribution models in Google Ads and GA4 in 2023 — only **Last Click** and **Data-Driven** remain selectable today (existing conversions using the old models were auto-migrated to Data-Driven).  
-
-"Ads-preferred last click" also still exists. These models are still worth knowing conceptually (and may appear in exams/theory), but note they're no longer live options in the actual GA4/Google Ads interface.
-
-### Quick Revision
-- **Brand Visibility:** Mentions ÷ Category Mentions × 100
-- **Citation Analysis:** which site did AI cite as a source
-- **UTM:** Source → Medium → Campaign → Content; one `?`, `&` for the rest; case-sensitive, no spaces
-- **Attribution:**   
-First Click 100%→first | Last Click 100%→last | Linear equal | Position-Based 40/40/20 | Time Decay favours recency | Data-Driven ML-based | Ads Preferred 100%→last Google Ads touch
-
-**Overall mental model:**  
-Traffic → Behaviour → Engagement → Conversion → Attribution → Insight → Optimisation
-AI visibility: Prompt → AI Answer → Brand Mention → Citation → Sentiment → Opportunity
-Campaign tracking: Source → Medium → Campaign → Content → Analytics
-
-## Lecture 4
-**Date:** 8 September 2026
-
-### Attribution — Exceptions
-- **Last Click exception:** If **Direct** is the last channel, it does *not* get 100% credit — the **second-last source** gets it instead.  
-
-Reasoning: a Direct visit may just reflect the user recalling/bookmarking a URL first seen via another channel. *(This matches the old "Last Non-Direct Click" logic Google Analytics historically used by default.)*
-
-- **Ads Preferred exception:** If there's no Google Ads touchpoint in the path, the last channel gets full credit.
-
-- **Data-Driven example from class:** 0.7 Direct, 0.2 Search, 0.1 WhatsApp (illustrates ML-weighted, not rule-based, credit).
-
-## GA4 Demo Account — Key Points
-- GA4 tracks **properties you own** (websites/apps) — not third-party platforms like social media.
-- A tracked website/app = a **"property."**
-- **UTM parameters** (added to URLs) ≠ **GA4 tracking code** (tracks on-site behaviour after arrival) — different mechanisms working together.
-- **Real-time data:** shows the last 30 minutes — useful for verifying a fresh campaign/tracking setup is working.
-
-### GA4 Reports Covered
-
-| Report | Purpose |
-|---|---|
-| Real-time Overview | Current site activity |
-| Geography | Where active users are from |
-| Events | Page views, scrolls, add-to-cart, purchases |
-| Event Count | All recorded events (can be noisy — filter to what matters) |
-| Key Events | Marked important events for reporting |
-| User Acquisition | Acquisition by user |
-| Traffic Acquisition | Acquisition by session — **professor noted sessions are more important for reporting** |
-| User Acquisition Cohort | Purchase value trends over 120 days |
-| Lead Acquisition | Lead-specific reporting |
-| Non-Google Campaigns | Campaign report from UTM parameters |
-
-## Google Products/Platforms Discussed
-- **Google Ads** — paid advertising
-- **Google AdSense** — publisher ad monetisation
-- **GDN (Google Display Network)** — display ad inventory across partner sites
-- **Google AdMob** — mobile app advertising
-- **DV360** — programmatic display/video ad platform
-- **Google Business Profile** — local business presence
-- **Merchant Center** — shopping ads
-- **Search Console** — SEO data/inputs
-
-## GA4 Concepts Practised
-- **Acquisition:** where did the user come from?
-- **Cross-Network:** a Google Ads feature spanning multiple channels in one campaign/report view.
-- **New vs Returning Users:** analysed by date range.
-- **Date Comparison:** "Previous Period" (generally preferred by the professor) vs. "Previous Period — Match Day of Week."
-- **Avg. Engagement Time per User** / **Engaged Sessions per Active User.**
-
-## GA4 Exercise — Google Merchandise Store Demo
-**A. Acquisition/Source-Medium:** 
-1) Newsletter Feb 2025/Email 
-2) Direct + Google Organic 
-3) Referral 
-4) A: Google/CPC  
-B: Direct + Google Organic + Referral  
-
-**B. Date/Performance:** 
-1) 6 August 
-2) Sat & Sun 
-3) 23–29 August 
-4) Referral  
-
-**C. Non-Google Campaigns:** 
-1) Organic 
-2) Referral / ref-analytics.appspot.com
-
-### Quick Revision
-- **Last Click exception:** Direct as last touch → credit goes to the second-last source instead
-- **UTM:** Source + Medium + Campaign via URL
-- **GA4 Property:** any website/app you track
-- **Real-Time:** last 30 minutes of activity
-- **Sessions > Users** for acquisition reporting (per professor)
-- **Non-Google Campaign report:** UTM-based, non-Google-Ads traffic
-
-## Lecture 5
-
-**Date:** 15 September 2026
-
-## 1. Annotations in GA4
-
-**Annotations** let you add notes directly to GA4 reports to record events, explain changes in data, or highlight important observations.
-
-**Common uses:**
-
-| Use case | Example |
-|---|---|
-| Traffic changes | Spikes or dips in traffic |
-| Marketing | Campaign launches |
-| Product | Product launches |
-| General | Other important performance changes |
-
-## 2. Engagement & Events Reports
-
-GA4 reports can be customized to analyse specific parts of the data.
-
-| Feature | What it does |
-|---|---|
-| **Comparison** | Evaluate different subsets of data side by side |
-| **Filters** | Narrow the data shown in a report |
-
-Reports can also be customized and **shared** with others.
-
-## 3. Site Simulator Tool — TasteWP
-
-**TasteWP** is a tool for creating **temporary WordPress test sites**.
-
-**Used for:**
-- Experimenting with WordPress
-- Testing themes and plugins
-- Working with the WordPress backend without affecting a live website
-
-**Steps discussed:**
-1. Create a temporary WordPress site
-2. Access the **WordPress Admin/Backend**
-3. Install or manage **Plugins**
-4. Edit and test the site
-
-## 4. Enhanced Measurement
-
-**Enhanced Measurement** automatically collects certain website interactions once it's **enabled for a web data stream**.
-
-**Examples:**
-- Scrolls
-- Site search
-- Outbound clicks
-
-These events can be viewed in GA4 reports.
-
-> ⚠️ **Important:** Enhanced Measurement isn't activated just by creating a GA4 property — it must be enabled/configured at the **web data stream** level.
-
-## 5. Setting Up Events
-
-GA4 events measure specific interactions or occurrences on a website or app.
-
-**Examples:** Page views · Clicks · Searches · Purchases
-
-**Event conditions discussed:**
-
-| Condition type | Example |
-|---|---|
-| **URL-based** | Trigger an event when a specific page/URL is viewed |
-| **Click-based** | Track a specific click interaction |
-
-> ℹ️ These are examples of event *conditions*, not the only two GA4 event types overall. GA4 also has automatically collected, enhanced measurement, recommended, and custom events.
-
-## 6. Integrating WordPress with GA4 — 3 Techniques
-
-| # | Technique | How it works |
-|---|---|---|
-| a | **Plugins** | A WordPress plugin connects the site to Google Analytics |
-| b | **Google Tag Manager** | Acts as the tag-management layer between the site and tracking tools |
-| c | **Direct Tracking Code** | The Google tag is added directly to the site's HTML, immediately after the opening `<head>` tag |
-
-**Placement rules:**
-- **Shared header file** across pages → edit that one file to place the tag on all pages using it
-- **Independent landing page** (not using the shared header) → add the tag to that page separately
-
-> 💡 **Key idea:** The Google tag needs to be present on every page you want Google Analytics to measure.
-
-## 7. Pages & Landing Pages
-
-### Page
-An individual webpage a visitor views on a website. (For apps, the equivalent is generally a **screen**.)
-
-### Landing Page
-The **first page** a visitor lands on when arriving at a website.
-
-- GA4's **Landing page** dimension = the page associated with the **first page view in a session**
-- Can be the homepage, a product page, a blog post, a sign-up page — any page where the visitor first arrives
-
-## 8. Analysing Events & Purchases
-
-**Key question:** Which user actions, pages, or journeys are associated with more purchases?
-
-To answer this, track relevant events and analyse their relationship with **purchases/key events**:
-- Which pages receive the most engagement?
-- Which clicks lead to important actions?
-- Which landing pages are associated with better outcomes?
-- Which user journeys lead to purchases?
-
-*The exact answer depends on the website's data and the events being tracked.*
-
-## 9. Basic GA4 + WordPress Setup Flow
-
-```
-→ Create/Access WordPress Site 
-→ Add Plugin or Tracking Method 
-→ Connect GA4 → Set Up Tracking/Events 
-→ Test & Analyse Data
-```
-
-**Direct Google tag implementation:**
-```
-→ GA4 Web Data Stream 
-→ Google Tag 
-→ Website <head> 
-→ Data Collection
-```
-
-## Quick Revision — Lecture 5
-
-| Concept | Summary |
-|---|---|
-| **Annotations** | Add notes/context to explain important changes in GA4 data |
-| **Comparison** | Compare subsets of data side by side |
-| **Filters** | Narrow the data shown in reports |
-| **TasteWP** | Temporary WordPress testing/sandbox tool |
-| **Enhanced Measurement** | Auto-collects selected interactions (Scrolls, Site Search, Outbound Clicks) once enabled |
-| **Events** | Measure specific user interactions/occurrences |
-| **Event conditions** | URL-based · Click-based |
-| **GA4 + WordPress** | Plugins · Google Tag Manager · Direct Google tag |
-| **Direct tag placement** | Immediately after the opening `<head>` tag |
-| **Shared header** | Edit once → tag applies to all pages using it |
-| **Independent landing page** | Add tag separately |
-| **Landing Page** | First page a visitor lands on in a session |
-
-**Core idea:** Track meaningful user actions, analyse the data, and identify which interactions and journeys contribute to important outcomes such as purchases.
-
-## Lecture 6
-
-**Date:** 22 September 2026
-
-## 1. Properties & Dimensions
-
-- The asset being tracked is called a **property**.
-- In reports, the first column is generally the **dimension**.
-- Other columns show **metrics**.
-- Additional dimensions can be added to analyse the report.
-
-### Examples of Dimensions
-
-- Country
-- Language
-- Age
-
-## 2. Landing Page Report
-
-The **Landing Page** report can be analysed using different dimensions and filters.
-
-## 3. E-Commerce Tracking
-
-The lecture discussed e-commerce tracking and the use of events to understand the customer journey on an e-commerce website.
-
-For WordPress/WooCommerce, the lecture discussed plugins and Google Tag Manager for analytics integration and tracking.
-
-## 4. E-Commerce Events
-
-### Discovery & Browsing
-
-- **view_item_list**
-- **select_item**
-- **view_item**
-
-### Cart Actions
-
-- **add_to_cart**
-- **remove_from_cart**
-- **view_cart**
-
-### Checkout & Purchase
-
-- **begin_checkout**
-- **add_shipping_info**
-- **add_payment_info**
-- **purchase**
-- **refund**
-
-## 5. Promotion
-
-**Promotion** was discussed in the context of marketing banners on a website, such as banners displayed on the home page.
-
-## 6. Transaction
-
-Transaction analysis includes:
-
-- Item ID
-- Transaction ID
-
-## 7. Retention & User Lifetime Value
-
-The lecture discussed **retention** and **user lifetime value**.
-
-### 120-Day Value Example
-
-If 100 users spent a total of ₹32,000:
-
-**Average 120-day value = ₹32,000 ÷ 100 = ₹320**
-
-## 8. E-Commerce Monetization Examples
-
-Examples discussed included:
-
-- Google Marine Layer 1998
-- Google Recycled Canvas Tote
-- Google 1998 Pickleball Set
-
-They were used to compare items viewed, add to carts, purchases, revenue, audience segments and retention.
-
-## 9. Purchase Journey
-
-The lecture discussed analysing the **purchase journey** from product discovery through cart and checkout to purchase.
-
-## 10. Retention Analysis
-
-The lecture discussed:
-
-- Day 7 retention
-- Continuous users
-- 120-day order value
-- Comparing Direct, Organic and Paid channels
-
-# Google Analytics 4 Exercise
-
-### Date Range
-
-**1st August – 31st August**
-
-### Acquisition → User Acquisition
-
-1. Which was the **best-performing source/medium combination** on the basis of **Engaged Sessions** and **Average Engagement Time**?
-
-2. Which was the **best-performing source/medium combination** based on **Returning Users**?
-
-3. Which was the **best-performing source/medium combination** based on **Event Count**?
-
-4. Which was the **best-performing source/medium combination** based on the **Add to Carts** event?
-
-5. Exclude **Direct / (none)** and **Google / organic** from consideration. Identify the source/medium combination that shows the strongest potential for driving purchases.
-
-6. Compare the **1st August–31st August** data with the previous period:
-   - Which source/medium combination has **lost share of purchases**?
-   - Which source/medium combination has **gained/increased its share of purchases**?
-
-## User Acquisition — Cohorts
-
-1. Looking at the **Day** view of the graph, on which day did the website acquire the **highest number of users**?
-
-2. Looking at the **Day** view, identify some days of the week that do not perform as well as the others.
-
-3. Change the graph to **Week**. Which week recorded the **highest number of users**?
-
-4. Which source/medium combination generated the **third highest amount of revenue**?
-
-## Non-Google Campaigns
-
-1. Which non-Google campaign generated the **highest number of engaged sessions**?
-
-2. Which non-Google campaign generated the **third highest number of add-to-carts**?
-
-3. Which non-Google campaign would you recommend increasing the budget for?
-
-## Monetization — Ecommerce Purchases
-
-**Sort by Items Viewed**
-
-1. Which product had a great number of add to carts, but poor sales? Why do you think this happened?
-
-2. What’s your opinion on the **Google Marine Layer 1998 Pullover** performance?
-
-3. Why do you think **Google Recycled Canvas Tote** has more add to carts than items viewed?
-
-4. Which product purchased by men contributed to maximum revenue?
-
-5. Prove that **18–24 year olds have a great intention to purchase**, but do not ultimately land up purchasing.
-
-## Purchase Journey
-
-1. Visit the website product page from **mobile and desktop** and share why the add-to-cart ratio is so skewed towards Desktop.
-
-2. Why is **Chrome** outperforming other browsers?
-
-## Retention
-
-1. Why is **Day 7 average time spent** most times better than **Day 1**?
-
-2. Out of **Direct, Organic and Paid**, which channel had the highest **120-day order value**?
-
-## Quick Revision
-
-**Property:** The asset being tracked.
-**Dimension:** A descriptive attribute used to organise/report data.
-**Metric:** A numerical measurement in a report.
-**E-commerce journey:** Discovery → Product → Cart → Checkout → Purchase.
-**Key e-commerce events:** view_item_list → select_item → view_item → add_to_cart → begin_checkout → purchase.
-**Transaction:** Includes identifiers such as item ID and transaction ID.
-**Retention:** Analysis of continued user activity/value over time.
-**120-day value:** Value generated by users over a 120-day period.
-
-# Web Analytics & Strategy Formulation
-
-**Credits:** 3
+## Source labels and accuracy
+- Preserve the original `[Class]`, `[Class example]`, `[Course guide]`, `[AI Study Support]`, `[Synthesis]`, `[Gap]`, `[Verify]` and `[Source unclear]` labels wherever present.
+- Do not treat AI study support or syllabus-only explanations as professor-taught material.
+- Where source material is incomplete, ambiguous or unavailable, retain the gap rather than inventing class content.
 
 ---
 
-## Lecture 7
-**Date:** 29 September 2026
+# PART 1 — COMBINED MASTER NOTES
 
-## 1. SEO & Ubersuggest
+# Web Analytics & Strategic Formulation — Exam Study Pack (3 Parts)
 
-### Ubersuggest
+Structure follows the official course guide (Units 1-8). Sources: `Web_Analytics_and_Strategy_Formulation.md` and `Web_Analytics_and_Strategy_Formulation_New_Material_Oct_2026.md`. Not available: the 109-page slide deck, lecture PDFs, the user's images, older note versions. Labels: **[Class]**, **[Class example]** (classroom threshold, not a universal benchmark), **[Verify]** (platform behaviour that changes), **[Source unclear]**, **[Gap]**.
 
-- In Ubersuggest, **search volume** represents the demand.
-- Ubersuggest has **long-tail keywords**, which can be useful for:
-  - FAQs
-  - Blogs
+**Subject move:** Master-note Lecture 9 (Google Ads campaign types, Performance Max, Keyword Planner, ad groups, match types, negative keywords, GDN CTR benchmark) belongs to **Digital Media Planning & Buying** and is *not* repeated here (see that edition, Unit 7). Measuring results of those campaigns stays here. The master note also lists "Google Products/Platforms Discussed" (Ads, AdSense, GDN, AdMob, DV360, Business Profile, Merchant Center); these are kept here only as a one-line list in 1.4 and cross-referenced to Media Planning.
 
-### Demand, Supply & Keyword Difficulty
+---
 
-- If there is demand and low supply, and the keyword is important for the client, the **keyword difficulty score is low**.
-- Work according to SEO based on the demand, supply and importance of the keyword.
+## Unit 1 — Web Analytics
 
-### AnswerThePublic
+### 1.1 What is analytics? [Class]
+"Analytics = story with data": story backed by data, make projections, use intelligence to make decisions with reason. **Web analytics** is the systematic measurement and analysis of website/app behaviour to understand journeys and improve decisions.
+- **Data types:** web and app = **first-party data**; Google/Meta Ads = **second-party data** (as stated in class). [Possible discrepancy: second-party data is usually defined as another organisation's first-party data shared directly; check with the professor.] Meta's **Pixel** (like Google's tag) tracks a user's journey for ad platforms.
 
-- AnswerThePublic is also a platform that helps with keyword research.
-- It can also be used for **AI prompts** and generates results according to **frequency**.
+### 1.2 Tools by purpose
+- **Google Analytics 4 (GA4):** on-site/app behaviour: users, sessions, time spent, pages, events, acquisition, engagement, conversions/leads/sales.
+- **Google Search Console:** search performance: keywords/queries, impressions, clicks, CTR, average position, indexing context. It can be linked to GA4 to view both datasets together.
+- **SEO audit tools:** **SEOptimer** (site SEO audit), Ubersuggest, AnswerThePublic, Ahrefs diagnose issues but do not replace analytics.
+- **Similarweb**, **TasteWP**, **Google Tag Manager (GTM)**, **Google Analytics Debugger** (see 1.5, 1.6).
+Class activity: choose a popular website, run a SEOptimer report, identify ten insights and recommend actions (team size 3-4 per class instruction, if still current).
 
-## 2. Ahrefs & Backlinks
+### 1.3 SEO analytics [Class]
+- **Ubersuggest:** search volume represents demand; long-tail keywords suit FAQs and blogs. With demand and low supply, for a keyword important to the client, keyword difficulty is low. Plan SEO from demand, supply and keyword importance. **AnswerThePublic:** keyword research; results by frequency; usable for AI prompts.
+- **Ahrefs and backlinks:** checks backlinks, helps outreach and competitor differentiation. Prefer sites with better **Domain Authority**; a free Domain Authority Checker exists.
+- **Rank Math, Yoast, All in One SEO** (three popular WordPress plugins). Rank Math steps: search Rank Math SEO, connect the account, activate. It edits the **snippet** (title, description, permalink). The **permalink** is the page URL and should contain the search keyword; the keyword should also appear in the first 10% of the content. Add internal links (own domain) and external links; links are **follow** by default unless marked `nofollow`. Make titles friendly with words such as top, best, browse words, positive keywords, best sources.
+- **Core Web Vitals** (user experience): **LCP** (loading speed of the largest visible element), **INP** (responsiveness after an interaction), **CLS** (layout stability). Note: INP replaced FID as the responsiveness metric in March 2024 (master-note fact-check, [Verify]); the AI lecture notes still list FID.
+- **Website performance:** page weight affects load speed (e.g. 10 images × 100 KB vs 160 images × 10 KB). **JavaScript** is the interactivity "brain"; **CSS** handles look and layout.
+- **Google vs SEO analytics** (guide question): Search Console covers search visibility before the click; GA4 covers behaviour after arrival. [Synthesis from the tool descriptions above; the professor's exact framing was not available.]
+- **AI brand visibility** (see Unit 7).
 
-- Ahrefs helps to check **backlinks**.
-- It can help with outreach to clients through backlinks.
-- It can also help differentiate competitors.
+### 1.4 Google products named in class [Class]
+Google Ads (paid advertising), AdSense (publisher monetisation), GDN (display inventory), AdMob (mobile app ads), DV360 (programmatic display/video), Google Business Profile (local presence), Merchant Center (shopping ads), Search Console (SEO data). Buying and campaign details: see Media Planning.
 
-### Backlink Approach
+### 1.5 How GA4 collects data [Class]
+GA4 drops a **cookie** on landing. Flow: user lands → GA4 → cookie → data tracked → sent to GA4 servers → processed → report. Captured: time, location, device, page, product, duration. The master note lists name, gender and email/login as possible cookie data but notes they only appear if the site itself collects and passes them to GA4. [Verify privacy/compliance]
+**Reasons data may not be collected:** cookie consent rejected; incognito/private mode; site not loading correctly (blocks the tracking code); cache issues.
+**Implementation:** the GA4 code must be on every page you want measured. **GTM** is a dashboard to manage multiple tags. **GA Debugger** is a browser extension verifying the code fires. 
+**WordPress setup (three techniques):** (a) plugin; (b) GTM; (c) direct Google tag placed immediately after the opening `<head>`. Shared header file → edit once; independent landing page → add the tag separately. **TasteWP** creates temporary WordPress test sites (create a site, open the WordPress admin, install plugins, test). Flow: create/access site → add plugin or tracking method → connect GA4 → set up events → test and analyse. Direct tag flow: GA4 web data stream → Google tag → site `<head>` → data collection.
 
-- When looking for backlinks, prefer websites that have **better Domain Authority**.
+---
 
-## 3. Rank Math & SEO Plugins
+## Unit 2 — Use cases and examples
 
-For SEO, **TasteWP** can help to add a plugin and search for Rank Math or another plugin.
+Guide use cases: customer acquisition analysis, personalised marketing, content customisation, subscription retention, loyalty programme, checkout improvement, customer journey mapping and analysis, CLV optimisation, cross-selling and upselling. Class coverage is by example rather than listed use cases:
+- **Acquisition:** User Acquisition report (by user) vs Traffic Acquisition (by session); the professor noted **sessions matter more for reporting**.
+- **Checkout/purchase journey:** e-commerce events (Unit 3.4); class exercise questions below.
+- **Retention and lifetime value:** day-7 retention, continuous users, 120-day order value; **average 120-day value = total spend ÷ users** (example: 100 users spent ₹32,000 → ₹320).
+- **Subscription retention, loyalty, personalisation, cross-/upselling, content customisation:** [Gap: no class notes in this subject; lifecycle strategy sits in E-Commerce]. Cross-reference the E-Commerce edition for lifecycle strategy.
+- **Pepperfry WhatsApp-offer UTM example** (new material): see 3.3.
 
-### Popular Plugins
+### 2.1 GA4 practice exercises [Class]
+Demo data: Google Merchandise Store. Exercise sets as given in the notes:
+- *User Acquisition (1-31 August):* best source/medium by engaged sessions and average engagement time; by returning users; by event count; by add to carts; strongest purchase potential excluding Direct/(none) and Google/organic; compare with the previous period for gain/loss in purchase share.
+- *Cohorts:* highest day, weak days of the week, highest week for new users, third-highest revenue source/medium.
+- *Non-Google campaigns:* highest engaged sessions, third-highest add-to-carts, which to increase budget for.
+- *Monetization:* sort by items viewed; products with many add-to-carts but poor sales and why; Google Marine Layer 1998 Pullover; why the Google Recycled Canvas Tote has more add-to-carts than items viewed; top male-revenue product; show that 18-24 year olds intend to buy but do not purchase.
+- *Purchase journey:* mobile vs desktop add-to-cart skew; why Chrome outperforms other browsers.
+- *Retention:* why day-7 average time spent is usually better than day 1; which of Direct/Organic/Paid has the highest 120-day order value.
+The notes record partial answers for an earlier exercise (for example 6 August, Sat and Sun, 23-29 August, referral; non-Google campaigns: organic, referral/ref-analytics.appspot.com), but the question sheet is incomplete, so the answers are not reproduced as a key. [Source unclear] Descriptive data does not prove causation.
 
-Three popular plugins mentioned:
+---
 
-1. Rank Math
-2. Yoast
-3. All in One SEO
+## Unit 3 — Web analytics metrics
 
-### Rank Math — Steps
+### 3.1 Sessions and engagement [Class]
+- **User/visitor:** a person; **session:** a 30-minute tracking window (repeat visits within 30 minutes = same session; after 30 = new). The default timeout is 30 minutes, adjustable up to 7 h 55 min. [Verify current GA4 settings] GA4 cannot see what a user does after leaving.
+- **Engaged session** (any ONE, OR logic): stays 10+ seconds; completes a key event/conversion; views 2+ pages/screens. [Verify against current GA4 documentation]
+- **Bounce rate:** leaves without meaningful action; the industry focus has shifted to engagement. A single user can have multiple sessions: always state the denominator.
+- **Events:** any trackable action (page load, scroll, video watched, search, form submission). **Default** events are automatic; **custom** events are marketer-defined. Key question: which actions are valuable to the business? **Conversion** (renamed **Key event** in 2024, [Verify]) = business-valuable action.
+- **Enhanced measurement:** auto-collects scrolls, site search, outbound clicks, video engagement, file downloads, form interactions, once **enabled at the web data stream** (not just by creating a property). Scroll insight: if users reach the bottom, add useful content there; if not, improve the top. Outbound clicks are tracked up to the exit, not on the third-party site. Form drop-off (Name → Email → DOB → drop) may signal friction (too many fields, sensitive info, UX, trust). Carousels, logins, pop-ups, social embeds and third-party links often need custom event setup.
+- **Event conditions** taught: URL-based, click-based (examples, not the only GA4 event categories; GA4 also has automatic, enhanced, recommended and custom events).
 
-1. Search for **Rank Math SEO**.
-2. Connect the account.
-3. Activate it.
+### 3.2 Channels, sources, landing and exit pages [Class]
+Journey: **Source → Landing page → Website journey → Exit page.** **Channel** = broad group (Direct, Organic Search, Paid Search, Social, Referral, Other, **Unassigned**); **source** = specific origin (e.g. Facebook). **Landing page** = first page of a session (any page, not only the home page); **exit page** = last page before leaving (closing the browser, a third-party link, inactivity).
+- **Unassigned** appears when GA4 cannot identify the source; e.g. WhatsApp link clicks may show as Direct or Unassigned depending on the system. Unassigned has grown as tracking evolved; older systems dumped more into Direct. Direct and Unassigned are not interchangeable.
+- **Referral:** traffic from a link on another site. **Direct:** typed URL or bookmark, but the user may have found the site elsewhere first. **Search vs Direct:** a brand-name Google search and click = **Organic Search**, not Direct.
+- **Paid search** = Google Search text ads; **display** = banner ads.
+- Two websites' analytics do not automatically reconcile: ask for screenshots when a blogger says "I sent you X visitors."
+- Unexpected international traffic (e.g. 20-25% outside India for an India-only business) can signal spam/bot traffic.
 
-## 4. Rank Math / SEO Settings
+### 3.3 Metrics discussed and class benchmarks [Class example]
+- Visit duration: example 2.5 minutes; **"more than 2 minutes is good"**. Pages per visit: example about 6; **"more than 3 is healthy"** (varies by site type). These are classroom thresholds.
+- NMIMS site example: about 50% desktop and 49% mobile (unusual); education sites skew desktop because of forms and high-value transactions; first-time visitors lean mobile, repeat visitors lean desktop; channel split about Direct 41% and Organic Search 44%.
+- Improve duration: comparison tools, interactive elements, videos, mobile formatting, internal navigation prompts. Increase pages per visit: related/recommended products, simple forms (2-3 fields), short snippets and bullets, clickable elements that are really clickable, more pathways.
+- Landing page sessions and bounce: classroom examples use sorting by sessions and a **60% bounce / 600 session** investigation threshold, not a universal benchmark.
+- The guide's list (abandoned cart rate, AOV, revenue per visitor, cart conversion rate, product views, product conversion rate, sales by category/source, coupon usage, return rate, CLV, page views, unique visitors, average session duration, pages per session, new vs returning, device, geography, browser/OS, CTR, exit rate, user flow) is only partly in the notes. Taught: sessions, engagement time, engaged sessions per user, bounce, new vs returning, device, geography, landing page, exit, key events, purchases, add-to-cart, 120-day value. [Gap for the rest]
 
-- Rank Math can be used to edit snippets for:
-  - Title
-  - Description
-  - Permalink
-- The **permalink** is the page URL and should include the keyword used in the search.
-- After getting the required elements, the keyword should appear in the **first 10% of the content** because it is important for the user.
-- Additional sections can be used to:
-  - Add an image
-  - Add a URL for a post
-  - Copy the page
-  - Generate an image on the blog
-- Internal links can be added from the website's own domain.
-- External links can be added by searching for other domains.
-- By default, links on the internet are **follow links** unless a `nofollow` comment is added.
-- Domain Authority helps indicate whether a domain has greater or lesser authority.
-- The URL can also be edited using advanced settings, including no-follow options where applicable.
-- Make page titles friendly by using words such as:
-  - Top
-  - Best
-  - Browse words
-  - Positive keywords
-  - Best sources
+### 3.4 E-commerce events [Class]
+Discovery/browsing: `view_item_list`, `select_item`, `view_item`. Cart: `add_to_cart`, `remove_from_cart`, `view_cart`. Checkout/purchase: `begin_checkout`, `add_shipping_info`, `add_payment_info`, `purchase`, `refund`. **Promotion** = marketing banners (e.g. home page). **Transaction analysis** uses item ID and transaction ID. For WordPress/WooCommerce use plugins or GTM. Purchase journey: discovery → product → cart → checkout → purchase.
 
-## 5. Domain Authority
+### 3.5 Annotations, comparisons, filters
+**Annotations** add notes to reports (traffic spikes/dips, campaign launches, product launches). **Comparison** evaluates data subsets side by side; **filters** narrow data. Reports can be customised and shared.
 
-- **Domain Authority Checker** is a free tool.
-- Domain Authority is used as a formula/measure for SEO.
-- When looking for backlinks, prefer websites with better Domain Authority.
+### 3.6 GA4 Explore, dimensions and metrics [Class]
+**Property** = the asset tracked. **Dimensions** describe categories (usually rows: country, age, device category, landing page, language); **metrics** are numbers (columns: purchases, add-to-carts, sessions, engagement, revenue, bounce rate).
+**Class exercise:** open Explore → simple exploration → add Country as a dimension → add Purchases and Add to carts → Country in rows, metrics in values → review → add a second dimension or segment only after the base report works → try visualisations. Comparisons: All users vs Direct traffic; Mobile vs All users; Country × Device category for the highest purchase count; Landing page + sessions + bounce rate sorted by sessions. Start with one dimension and one metric; answer a clear question; **path exploration** shows navigation sequences and points where users leave. Practice checklist: report with two dimensions and two metrics; add a segment and compare; find the top country/device combo by purchases; find high-session landing pages and inspect bounce; change the visualisation and explain which view shows the pattern best. Describe what a report shows and what action is worth testing; do not claim causation.
 
-## 6. Google Analytics — Audience Analysis
+### 3.7 Audiences vs segments [Class]
+- **Audiences:** user groups defined using dimensions and/or events, configured for an ongoing use case such as remarketing, including when used with Google Ads where integrations, consent and policy allow. Examples: age 18-24 (dimension); viewed a particular product or tattoo page (event); the combination.
+- **Segments:** ad-hoc groups used in Explore to analyse historical data; act like filters; creating one does not create a remarketing audience.
+- Use segments to investigate what has happened; audiences for future activation. The 30-day lookback mentioned in class depends on configuration; do not assume every audience backfills. [Verify in account]
+- Audience analysis example (Lecture on SEO): an audience view of non-purchasers, adding age, and an unknown/25-34 group; the US and a Chinese-speaking market contributing to purchases. The example is fragmentary. [Source unclear]
 
-Examples discussed in audience analysis:
+### 3.8 Real-time and acquisition reports [Class]
+GA4 tracks **properties you own** (not third-party social platforms). **UTM parameters** (on links) ≠ **GA4 tracking code** (on-site behaviour). **Real-time** shows the last 30 minutes (useful to verify a new campaign or tag). Reports: Real-time Overview, Geography, Events, Event Count (noisy; filter), Key Events, User Acquisition, Traffic Acquisition (by session), User Acquisition Cohort (purchase value trends over 120 days), Lead Acquisition, Non-Google Campaigns (UTM-based). Concepts: acquisition (where users came from), **Cross-Network** (a Google Ads feature spanning channels), new vs returning users by date range, date comparison (Previous Period preferred; Previous Period matching day of week), average engagement time per user, engaged sessions per active user.
 
-- United States, apart from Taiwan, has a Chinese-speaking country/audience contributing to purchase.
-- In Audiences:
-  - Non-purchase
-  - Add age
-  - Unknown / 25–34
+---
 
-The examples were used to understand audience and purchase behaviour.
+## Unit 4 — Web analytics tools
 
-## 7. Tools Mentioned
+### 4.1 Google Analytics [Class]
+Covered throughout Units 1 and 3, including GTM, Debugger, annotations, Explore and the demo account.
 
-Tools mentioned for tracking, analytics and customer/audience analysis:
+### 4.2 Similarweb [Class]
+Website traffic and market data (similarweb.com), used without logging in; path in class: Products → Free Tools → Top Websites, then category + geography (India, all categories). [Verify: menu names may have changed] Website (desktop + mobile web) and app data are separate: Amazon/Flipkart traffic via apps is not in website rankings, so say which you analyse. India's top sites noted: Google, YouTube, Instagram, WhatsApp, ChatGPT, Amazon, Wikipedia. Use: understanding where audiences spend time to build media plans. The paid version adds audience segments, city-level data and demographics. Homework: India trending websites, top Android apps, top iOS apps.
 
-- AppsFlyer
-- Branch
-- Amplitude
-- CleverTap
-- Instagram
-- WhatsApp / Mailchimp
+### 4.3 Other tools
+Adobe Analytics, Mixpanel, Kissmetrics, Woopra, Webtrends and Piwik from the guide: [Gap, no class notes]. Tools mentioned for tracking and customer/audience analysis in a SEO lecture: AppsFlyer, Branch, Amplitude, CleverTap, Instagram, WhatsApp/Mailchimp (no detail).
 
-## Lecture 8
-**Date:** 6 October 2026
+---
 
-### 1. GA4 Audiences
-Audiences group users who meet conditions based on dimensions and/or events. They can be used for remarketing, including when exported or used with Google Ads.
+## Unit 5 — Web analytics strategy
+[Gap] No class notes define an analytics strategy, the difference between data strategy and analytics strategy, or why it matters. What exists is the practice framework used for client reporting: **don't just report numbers; explain what they mean** (why a brand is or isn't mentioned, which prompts, which sites, what sentiment, where the opportunities are). Overall mental model from class: **Traffic → Behaviour → Engagement → Conversion → Attribution → Insight → Optimisation.**
 
-- **Dimension example:** age group 18–24.
-- **Event example:** viewed a particular product or tattoo page.
-- **Combined audience example:** users aged 18–24 who viewed a selected page or completed a relevant event.
-- Audiences are useful when a marketer wants to reach a defined user group again.
+## Unit 6 — How to create an analytics strategy
+[Gap] No dedicated class notes. Related practice: campaign tracking flow **Campaign → UTM → Website → Analytics → Analysis**; the class campaign-KPI funnel (awareness, findability, reputation, conversion, advocacy, with owned-asset metrics) described in the new material; and the planning questions in 2.1. The campaign KPI definitions themselves are taught in Media Planning (Unit 3), with the analytics measurement view cross-referenced here.
 
-**Timing note from class:** the lecture discussed GA4 audience membership and the possibility of including recent prior activity (the transcript refers to a 30-day lookback). Exact eligibility and lookback behaviour depend on the audience configuration and product settings; verify in the account rather than assuming every audience automatically backfills.
+### 6.1 UTM tracking [Class]
+UTM parameters label links so reports classify traffic: `utm_source` (platform: Facebook, Google, Email), `utm_medium` (traffic type: social, cpc, email), `utm_campaign` (e.g. diwali), `utm_content` (creative variants, e.g. creative_a vs creative_b); `utm_term` optional. Rules: **case-sensitive** (Facebook ≠ facebook), pick one convention; **no spaces** (use diwali-sale or diwali_sale); **one `?`**, further parameters joined with `&`; avoid sensitive personal data in URLs; test tagged URLs before launch; **do not tag internal navigation** (it overwrites the acquisition source). Examples: `https://example.com/?utm_source=facebook&utm_medium=social&utm_campaign=diwali` and `https://example.com/product?id=123&utm_source=facebook&utm_medium=social`. Value: tells you exact source, medium, campaign and creative variant. The Pepperfry WhatsApp-offer example was in the slides, which were not available. [Source unclear]
 
-### 2. Audiences vs. Segments
-- **Audiences:** user groups intended for activation/remarketing; they are configured for an ongoing use case.
-- **Segments:** ad-hoc groups used to analyse historical GA data, especially in Explore. They behave like filters for analysis and can be changed without creating a remarketing audience.
-- Use segments when investigating what has already happened; use audiences when you intend to define users for future activation.
+---
 
-### 3. GA4 Explore
-Explore is used to build custom reports and compare patterns that may not be visible in standard reports.
+## Unit 7 — AI and ML in web analytics
 
-**Dimensions and metrics**
-- Dimensions describe categories and usually appear as rows: country, age, device category, landing page.
-- Metrics are measured values and usually appear as columns: purchases, add-to-cart events, sessions, engagement, revenue.
+### 7.1 AI/ML in analytics [Class, from the new-material brief; the source transcript was not available]
+AI/ML helps find patterns in large datasets and supports reporting and prediction: **anomaly/noise detection**, conversational queries in analytics, turning visual reports into text summaries, forecasting purchase probability/sales, flagging risks or traffic drops, **personalised customer experiences**, and UX tools such as **Contentsquare** for observing clicks/mouse behaviour and friction. The transcript's product naming/history claim should be verified before repeating it. [Verify] AI/ML outputs need validation and do not establish causality. This material comes from a mixed transcript that follows the affiliate activity; it is assigned here, not to Affiliate Marketing.
 
-**Class exercise: build a report**
-1. Open Explore and start a simple exploration.
-2. Add a dimension such as Country.
-3. Add metrics such as Purchases and Add to carts.
-4. Place Country in Rows and the metrics in Values.
-5. Review which countries generate purchases and add-to-cart activity.
-6. Add a second dimension or segment only after the basic report is working.
-7. Try different visualisations and compare how the same data is presented.
+### 7.2 AI brand visibility analysis [Class]
+New area: how a brand appears in AI-generated answers: **Brand Overview** (presence and competitive visibility), **Prompt Tracking** (the exact prompt that led to a mention, revealing content opportunities), **Citation Analysis** (which sites the AI cited: AI answer → citation → source website; useful for SEO, digital PR and backlink opportunities), **Sentiment Analysis** (positive/negative/neutral; ties to ORM, online reputation management).
+- **Brand visibility = brand mentions ÷ total relevant category mentions × 100** (example: 47 of 100 category searches = 47%).
+- **Core** = your category (e.g. yoga pants for an activewear brand); **Core average** = average visibility across brands in the category (a benchmark). **Brand mention share** = how often your brand name is mentioned compared with competitors.
+Class activity: identify 4-5 client-relevant findings from these tabs.
 
-### 4. Comparison and interpretation exercises
-- Compare All Users with Direct Traffic.
-- Compare Mobile Traffic with All Users.
-- Use Country and Device Category together to investigate which country/device combination has the highest purchase count.
-- A landing-page report can combine Landing Page, Sessions and Bounce Rate. Sort by sessions and inspect high-traffic pages with unusually high bounce rates.
-- The lecture used examples such as 600 sessions and a 60% bounce rate as investigation thresholds, not universal performance benchmarks.
+---
 
-### 5. Why this matters
-- Reports should answer a clear question rather than contain as many dimensions as possible.
-- Start with one dimension and one metric; then add complexity.
-- Path exploration can help identify navigation patterns and points where users leave a website, informing page structure and journey optimisation.
+## Unit 8 — Customer journey analytics and attribution
 
-### Practice checklist
-- [ ] Create a report with two dimensions and two metrics.
-- [ ] Add a segment and compare results.
-- [ ] Identify the country/device combination with the most purchases.
-- [ ] Find high-session landing pages and inspect their bounce rates.
-- [ ] Change the visualisation and explain which view makes the pattern easiest to interpret.
+### 8.1 Attribution [Class]
+**Attribution** = deciding which channel gets credit for a conversion. The model changes reported credit, not the actual journey. Example journey: Instagram → Google → Email → Purchase.
+| Model | Credit |
+|---|---|
+| Data-driven | ML-based, weighted by conversion-path data (class example: 0.7 Direct, 0.2 Search, 0.1 WhatsApp) |
+| First click | 100% to the first channel (Instagram) |
+| Last click | 100% to the last channel (Email) |
+| Linear | Equal (⅓ each) |
+| Position-based | 40% first + 40% last + 20% shared by the middle (Instagram 40, Google 20, Email 40) |
+| Time decay | More credit nearer the conversion (Email > Google > Instagram) |
+| Ads Preferred | 100% to the last Google Ads touchpoint if any; if none, the last channel gets full credit |
+**Exceptions as taught:** with last click, if Direct is last it does *not* get 100%; the second-last source does. The slide note reads "Direct can never get 100% attribution." [Possible discrepancy / Verify: depends on the analytics system, reporting identity, channel rules and available touchpoints; do not teach it as a universal rule.]
+**Master-note fact-check [Verify]:** Google deprecated first click, linear, time decay and position-based as selectable models in Google Ads/GA4 in 2023, leaving last click and data-driven (plus ads-preferred last click). The models remain valid theory.
 
-## Lecture 9
-**Date:** 13 October 2026
+### 8.2 Journey topics
+Customer journey mapping, personalised marketing, subscription retention, loyalty, lifetime value and cross/upselling are named in the slides; keep them in analytics when the emphasis is measurement, with E-Commerce holding lifecycle strategy and Media Planning holding paid-media execution. Journey optimisation as a topic: [Gap].
 
-### 1. Google Ads campaign types
-The lecture covered five campaign families: Search, Display, Video, Shopping and App.
+---
 
-- **Search:** text ads shown in response to search queries; commonly associated with PPC (pay-per-click) and search engine marketing (SEM).
-- **Display:** image/banner and other formats on third-party sites and apps in the Google Display Network (GDN). Major properties such as Meta and Amazon operate their own advertising ecosystems and are not part of the GDN.
-- **Video:** video ads, often on YouTube; video inventory can also appear in supported display environments.
-- **Shopping:** product-listing ads showing product details such as image, name and price. These typically require product data through Google Merchant Center. Shopify/WooCommerce integrations may simplify feed setup; custom stores may require a product feed.
-- **App:** campaigns designed to promote app installs or app engagement, depending on the setup.
+## Syllabus coverage map
+| Guide unit | Coverage | Section |
+|---|---|---|
+| 1 Web analytics, tools, SEO analytics | Covered | Unit 1 |
+| 2 Use cases | Partial | Unit 2 |
+| 3 Metrics | Partial | Unit 3 |
+| 4 Tools | Google Analytics and Similarweb covered; Adobe, Mixpanel, Kissmetrics, Woopra, Webtrends, Piwik missing | Unit 4 |
+| 5 Analytics strategy | Missing | Unit 5 |
+| 6 Creating a strategy | Missing (UTM and tracking only) | Unit 6 |
+| 7 AI/ML | Partial (handoff-based) | Unit 7 |
+| 8 Journey and attribution | Covered for attribution | Unit 8 |
 
-### 2. Performance Max versus traditional campaigns
-Performance Max uses Google automation to distribute ads across eligible Google inventory based on campaign goals, assets, signals and conversion measurement. Traditional Search/Display campaigns provide more explicit control over particular campaign types and settings.
+---
 
-The professor's planning point was that a new client with limited conversion history may benefit from starting with a more controlled campaign to learn and gather reliable data before relying heavily on automation. Automation is not automatically the right choice for every new account. The decision should consider objective, tracking quality, budget, creative assets and the amount of useful conversion data.
+# PART 2 — PROFESSOR / CLASS PRIORITY TOPICS
 
-### 3. Google Keyword Planner
-Path discussed in class: Tools → Planning → Keyword Planner → Discover new keywords. The tool can provide keyword ideas, average monthly search estimates, top-of-page bid ranges and forecasts for potential clicks/costs. Estimates are planning inputs, not guaranteed outcomes.
+**How to use this section:** Priorities below are a revision map derived from the available course-unit structure and notes. They are not a professor-issued prediction or guarantee of exam questions. Study class examples, formulas, activities and labelled discrepancies alongside each unit.
 
-### 4. Ad groups and keyword intent
-Group keywords by closely related intent so that the ad and landing page match the search. Class examples included programme name, fees, placements, trainers, syllabus and start date. Separate ad groups can make copy and landing-page relevance easier to manage.
+## Unit-wise revision priorities
 
-### 5. Keyword match types
-- **Broad match:** can match searches related to the keyword's meaning and intent; it offers reach but may bring less relevant queries if not monitored.
-- **Phrase match:** targets searches that include the meaning of the keyword phrase, with additional words possible depending on current Google Ads matching rules.
-- **Exact match:** targets searches with the same meaning or intent, including close variants; it is not necessarily a literal character-for-character match.
+1. Unit 1 — Web Analytics
+2. Unit 2 — Use cases and examples
+3. Unit 3 — Web analytics metrics
+4. Unit 4 — Web analytics tools
+5. Unit 5 — Web analytics strategy
+6. Unit 6 — How to create an analytics strategy
+7. Unit 7 — AI and ML in web analytics
+8. Unit 8 — Customer journey analytics and attribution
 
-Review the actual search terms report and refine match types based on relevance and results.
+## High-priority preparation approach
+- Learn definitions and distinctions exactly as labelled in the master notes.
+- Revise every professor/class framework, case, activity, formula and worked example.
+- Practise applying concepts to a short business or campaign scenario.
+- Review all `[Gap]`, `[Source unclear]` and `[Verify]` labels; do not memorise uncertain material as settled fact.
+- Keep AI Study Support separate from professor/class content in written answers.
 
-### 6. Negative keywords
-Negative keywords prevent ads from showing for unwanted searches. The class example used “cat test” as a desired keyword for a coaching-related context, while “cat blood test” or “cat urine test” represented irrelevant veterinary intent. Terms such as “blood” or “urine” may help exclude irrelevant traffic, but negative keyword match types must be selected carefully. An overly broad negative can block useful searches.
+---
 
-### 7. Display Network CTR benchmarks discussed in class
-The lecture mentioned a typical GDN CTR range of approximately **0.35%–0.5%** and used **1% conversion rate** as an illustrative assumption. These were presented as rough planning benchmarks for situations where the planner has little prior data—not universal standards. Actual performance varies by audience, creative, placement, offer and landing page.
+# PART 3 — 20 PRACTICE QUESTIONS
 
-### 8. Planning takeaway
-Start with the business objective, identify the audience and intent, select a campaign type, build tightly related ad groups, control irrelevant traffic with negatives, and evaluate performance using real campaign data.
+**Attempt these without looking at the notes.** Questions cover definitions, short notes, longer explanations and application. They are practice questions, not predictions of the actual paper.
+
+1. Define web analytics and explain the class framing “analytics = story with data”.
+2. Differentiate Google Analytics 4 and Google Search Console.
+3. Explain SEO analytics and how keyword demand, competition and relevance inform decisions.
+4. Describe the role of SEOptimer, Ubersuggest, AnswerThePublic and Ahrefs in the class notes.
+5. Explain Core Web Vitals: LCP, INP and CLS.
+6. Describe how website performance, JavaScript and CSS relate to user experience as taught.
+7. Explain cookies and the basic GA4 data-collection flow recorded in class, noting source caveats.
+8. Differentiate source, channel, landing page and exit page.
+9. Explain key website metrics: users, sessions, page views, bounce/engagement, session duration and conversion rate.
+10. Discuss e-commerce metrics such as abandoned cart rate, AOV, RPV and cart conversion rate.
+11. Explain the use cases of customer acquisition analysis and customer journey mapping.
+12. Discuss personalization, content customization and subscription retention as analytics use cases.
+13. Explain the difference between data strategy and analytics strategy, noting where the class notes have gaps.
+14. Describe how to create an analytics strategy using business objectives, questions, KPIs and measurement.
+15. Explain UTM parameters: source, medium, campaign, content and term.
+16. Why should internal navigation not be tagged with campaign UTMs?
+17. Explain GA4 audiences, segments and Explore as covered in the October update.
+18. Discuss attribution and how it helps interpret campaign contribution.
+19. A campaign generates traffic but few conversions. Explain how you would use analytics to investigate the journey.
+20. Create a measurement strategy for an e-commerce website, linking objectives, events, KPIs, UTMs, attribution and optimisation.
 
 <script src="assets/top-button.js"></script>

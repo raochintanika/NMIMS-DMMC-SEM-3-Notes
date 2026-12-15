@@ -1,495 +1,254 @@
-# E-Commerce & Digital Marketing
-**Credits:** 3
+# E-Commerce & Digital Marketing — Exam Study Pack (3 Parts)
 
-## Lecture 1
-**Date:** 22 August 2026
+**PGPDMMC | Semester III**
 
-## 1. E-Commerce
-**Objective:** create an online presence so customers can discover, evaluate, purchase, and return to the brand.  
+This pack follows the same three-part structure as the supplied exam-pack examples. The combined notes below preserve the available syllabus-aligned study edition and its source labels.
 
-**Customer journey:** Discover → Consider → Buy → Come Back
+## Source labels and accuracy
+- Preserve the original `[Class]`, `[Class example]`, `[Course guide]`, `[AI Study Support]`, `[Synthesis]`, `[Gap]`, `[Verify]` and `[Source unclear]` labels wherever present.
+- Do not treat AI study support or syllabus-only explanations as professor-taught material.
+- Where source material is incomplete, ambiguous or unavailable, retain the gap rather than inventing class content.
 
-**Five digital marketing channels:** SEO, SEM, Content Marketing, Email Marketing, Social Media Marketing
+---
 
-## 2. Why Does E-Commerce Matter?
-Large, growing market; hundreds of millions of active online shoppers; quick-commerce speed/convenience.
-> **Attention is the new shelf space.**
-**Attention → Awareness → Consideration → Purchase → Repeat Purchase**
+# PART 1 — COMBINED MASTER NOTES
 
-## 3. The Five Channels
+# E-Commerce & Digital Marketing — Exam Study Pack (3 Parts)
 
-**SEO (Search Engine Optimization):** organic visibility, free/earned traffic, product discovery, compounds over time (blogs/guides).
+Structure follows the official course guide (Units 1-10). Sources: `E-Commerce_and_Digital_Marketing.md` and `E_Commerce_and_Digital_Marketing_New_Material_Oct_2026.md`. Not available: the original class photos/slides, `.pptx` decks, older note versions. Labels: **[Class]**, **[Class example]** (classroom figure, not a benchmark), **[Verify]**, **[Source unclear]**, **[Gap]**, **[Synthesis]** (explanatory text from the handoff brief rather than recorded class wording).
 
-- **SEO → GEO:** the lecture's introduction of **GEO (Generative Engine Optimization)** — optimizing for visibility inside AI-generated answers rather than just classic search rankings — reflects a real, current shift in the industry as AI search grows.
+Several "verified" fact-check remarks in the master note (market sizes, ad spend, DPDP status) were added by the earlier note-taker; they are kept as labelled and have not been re-checked here.
 
-**SEM (Search Engine Marketing):** paid search visibility. **SEO = earn visibility, SEM = pay for visibility.** Fast, measurable, good for launches/time-bound sales.
+---
 
-**Content Marketing:** useful/entertaining/educational content that pulls people toward the brand — builds trust, educates, reduces uncertainty/returns, compounds over time.
+## Unit 1 — What is E-Commerce Digital Marketing?
 
-**Email Marketing:** targeted, permission-based comms. Useful for personalization, retention, abandoned-cart recovery.[^1]
+### 1.1 Definition and objective [Class]
+- **E-commerce** = the business of selling online. **Digital marketing** = everything that gets the right person to the product and back again.
+- Objective: create an online presence so customers can **discover, evaluate, purchase and return** to the brand. Customer journey: **Discover → Consider → Buy → Come Back (Return).**
+- A key advantage over traditional marketing is **measurability**. Traditional marketing is broadcast-oriented; digital allows measuring behaviour, responses and outcomes.
 
-Types: Welcome, Offers, Brand story, Reminders, Updates, Transactions, FOMO, Personalized.
+### 1.2 Why it matters [Class]
+"**Attention is the new shelf space.**" Flow: Attention → Awareness → Consideration → Purchase → Repeat purchase.
+Class figures for India [Class example; Verify, estimates vary by source and definition]: $120B+ e-commerce market; 82% of transactions on mobile; 350M+ active online shoppers; roughly 10-minute quick-commerce delivery benchmark. Global advertising: $1.17T ad spend in 2026 with a 68.7% digital share (other forecasters give roughly $1.0T-$1.3T); retail media is a fast-growing category.
 
-**Email = relationship + retention + repeat purchase**
-
-**Social Media Marketing:** discovery, awareness, community, engagement, creators/influencers, paid ads, product discovery, sales.
-
-**Attention → Awareness → Interest → Community → Purchase**
-
-## 4. How the Channels Work Together
-
-| Channel | Main Role | Speed | Strength |
-|---|---|---|---|
-| SEO | Awareness → Consideration | Slow | Long-term organic traffic |
-| SEM | Consideration → Purchase | Fast | Paid, measurable traffic |
-| Content | Awareness → Trust | Slow | Education + authority |
-| Email | Purchase → Retention | Fast | Relationship + loyalty |
-| Social | Awareness → Community | Fast | Brand voice + visibility |
-
-SEO + Content → Earn attention | SEM + Social → Capture attention | Email → Keep the relationship alive
-
-**Overall: Attract → Engage → Convert → Retain**
-
-## 5. Nykaa Case Study
-Product guides + educational content: Search → Educational Content → Product Discovery → Consideration → Purchase.  
-
-*(Preserved as stated: "Product guides, no ads" is the specific class observation — not a claim that Nykaa runs no advertising at all.)*
-
-## 6. Assignment — Myntra
-Study last 6 months of activity (social, email, web/app, YouTube, creators, paid); pick one campaign, analyse Pre → During → Post; identify Myntra's unique offering in 5–6 lines.
-
-**Recommended campaign:** "Fashion As YOU Like It."
-
-### Quick Revision
-E-Commerce: Discover → Consider → Buy → Come Back   
-SEO: earn visibility   
-SEM: pay for visibility   
-Content: educate + trust   
-Email: retain   
-Social: capture attention + community   
-**Attract → Engage → Convert → Retain**
-
-[^1]: **Abandoned cart:** item added to cart, purchase not completed. **Abandoned-cart email:** follow-up nudging completion.
-
-## Lecture 2
-**Date:** 29 August 2026
-
-## 1. E-Commerce & Digital Marketing Ecosystem
-**E-Commerce** = the business of selling online. **Digital Marketing** = everything that gets the right person to that product (and back again).
-
+### 1.3 The ecosystem [Class]
 | Segment | Examples | Notes |
 |---|---|---|
-| Horizontal Marketplaces | Amazon, Flipkart, Myntra | Broad catalogue, pay-to-play via SEM/retail media |
-| Quick Commerce | Blinkit, Zepto, Instamart, Amazon Now | Fast delivery, growing ad revenue stream |
-| D2C & Social Commerce | Mamaearth, boAt, Instagram/WhatsApp Shops | Brand-owned relationships, content/community-led |
-| Value & Reseller Commerce | Meesho, Shopsy | Affordability-focused, tier-2/3 adoption |
+| Horizontal marketplaces | Amazon, Flipkart, Myntra | Broad catalogue, pay-to-play via SEM/retail media |
+| Quick commerce | Blinkit, Zepto, Instamart, Amazon Now | Fast delivery, growing ad revenue |
+| D2C & social commerce | Mamaearth, boAt, Instagram/WhatsApp Shops | Brand-owned relationships, content/community-led |
+| Value & reseller commerce | Meesho, Shopsy | Affordability-focused, tier-2/3 adoption |
 
-## 2. Why E-Commerce Matters
+### 1.4 Types of e-commerce [Class]
+B2C (Amazon) · B2B (IndiaMART) · C2C (OLX) · D2C (brand-owned website) · Social commerce (Instagram Shop, TikTok Shop).
 
-**India (class figures, verified as reasonable/directionally accurate):**
-- $120B+ e-commerce market size — *(matches independent 2026 estimates in this range; other sources cite a wider $120B–$195B range depending on methodology/scope, so treat as a ballpark, not a single fixed number)*
-- 82% of transactions on mobile — *(confirmed, matches independent India e-commerce data for 2026)*
-- 350M+ active online shoppers — *(confirmed, matches independent estimates)*
-- ~10-minute quick-commerce delivery benchmark — *(consistent with current quick-commerce positioning in India)*
+### 1.5 Evolution [Class]
+1994-2000 desktop · 2007-2012 mobile · 2016-2019 e-commerce · 2020-2023 quick commerce · 2024-2026 AI. Later notes: from early web commerce and marketplaces to social commerce and in-app shopping; discovery, evaluation, transaction and post-purchase engagement now occur across connected touchpoints.
 
-*(Your notes' own caveat — "directional estimates, may vary by source" — is the right way to hold these numbers; market-size estimates for India's e-commerce sector vary quite a bit by research firm and definition.)*
+### 1.6 Brand-owned vs marketplace vs social/in-app channels [Class]
+- **Brand-owned site/store:** control over presentation, journey and first-party customer relationships; the brand must generate traffic and run the experience.
+- **Marketplace:** existing shopper demand and infrastructure; competition from other sellers; marketplace rules and fees.
+- **Social/in-app commerce:** shortens the path from content to purchase; depends on platform capabilities and audience behaviour.
 
-**Global advertising economy (verified):**
-- $1.17T global ad spend in 2026 and 68.7% digital share — both figures match published 2026 industry forecasts (e.g., eMarketer-style estimates), though note other forecasters (Dentsu, WPP, GroupM) give slightly different totals (roughly $1.0T–$1.3T) depending on methodology — the direction (crossing $1T, digital majority) is solid across all of them.
+---
 
-- Retail media as a fast-growing digital ad category — confirmed, widely cited as one of the fastest-growing ad segments in 2026.
+## Unit 2 — E-commerce marketing channels
 
-**Attention is the new shelf space:** Attention → Awareness → Consideration → Purchase. Zepto/Blinkit's fast, humorous social presence example — consistent with their real, well-known brand voice in the market.
+Five channels: **SEO, SEM, content marketing, email marketing, social media marketing.**
 
-## 3. SEO
-**Checklist:** right keywords/intent, fast mobile-friendly pages, clear titles/meta descriptions, quality backlinks, fresh content.  
-
-**Nykaa:** long-form guides, ingredient explainers, listicles — answer the real question first, don't keyword-stuff.  
-
-**SEO in 2026:** **GEO (Generative Engine Optimization)** and **AEO (Answer Engine Optimization)** — becoming a citable source for AI/search experiences, not just ranking. *(Both terms reflect a real and current shift in SEO practice as AI-generated answers increasingly mediate search.)*
-
-## 4. SEM
-Paid ads on search engines/marketplaces (Google Ads, Amazon, Flipkart, Myntra). Instant visibility, measurable, good for launches/sales, targets existing intent.  
-
-**SEO = earn visibility, SEM = pay for visibility**  
-
-**boAt case:** festive-sale sponsored ads + retail-media placements around high-intent searches.  
-
-**Checklist:** clear goal, keyword targeting, negative keywords[^2], landing page matches ad promise, monitor budget/bids.  
-
-**Retail Media:** advertising directly on marketplaces/quick-commerce apps where intent is already high (Amazon Ads, Flipkart Ads, Blinkit Ads).
-
-## 5. Content Marketing
-Useful/entertaining content (video, blogs, guides, reels) that pulls people in by helping/entertaining first.  
-
-**Mamaearth:** ingredient-education content on YouTube/Instagram — answers real questions before pushing product.  
-
-**Checklist:** solve a real question first, native formats per platform, consistent cadence, repurpose one asset into many formats, track saves/shares (not just likes).  
-
-**2026 shift:** AI-assisted content creation, UGC, creator-economy investment, short-form video, more human/imperfect-looking content.
-
-## 6. Email Marketing
-Targeted, permission-based emails; brand owns the subscriber relationship.
-
-**Lifecycle:** Welcome → Browse/Cart abandonment → Post-purchase → Win-back
-
-**Myntra:** behaviour-triggered flows (cart abandonment, post-purchase).   
-Key learning: **Right trigger + Right message + Right moment.**
-
-**Checklist:** clear consent at signup, welcome series, one trigger per key event, concise subject lines, easy unsubscribe.
-
-**2026 shift:** AI-powered personalization, interactive email elements, behaviour-based messaging, data privacy/consent requirements.
-
-## 7. Social Media Marketing
-Building presence/sales via Instagram, YouTube, X — organic content, influencer partnerships, paid social.  
-
-**Zepto & Blinkit:** witty, meme-fluent, culturally reactive social presence — real, verifiable brand positioning for both.  
-
-**Checklist:** consistent brand voice, react to culture quickly, mix organic + paid, track shares/saves, keep a human presence behind the account.  
-
-**Social Commerce:** Creators → Content → Discovery → Trust → Purchase — creators moving from ad space to part of the selling experience itself.
-
-## 8. Putting the Five Channels Together
-
-| Channel | Funnel Stage | Speed | Cost | Best For |
+| Channel | Main role | Speed | Cost | Strength / best for |
 |---|---|---|---|---|
 | SEO | Awareness → Consideration | Slow | Low, ongoing | Long-term organic traffic |
-| SEM | Consideration → Purchase | Instant | Pay-per-click | Launches, sales events |
-| Content | Awareness → Trust | Slow | Low–Medium | Education, brand trust |
-| Email | Purchase → Retention | Fast | Very low | Cart recovery, loyalty |
-| Social | Awareness → Community | Fast | Low–High | Brand voice, virality |
+| SEM | Consideration → Purchase | Instant | Pay per click | Launches, sales events, measurable paid traffic |
+| Content | Awareness → Trust | Slow | Low-Medium | Education, authority |
+| Email | Purchase → Retention | Fast | Very low | Cart recovery, loyalty, relationship |
+| Social | Awareness → Community | Fast | Low-High | Brand voice, visibility, virality |
 
-**SEO + Content → Earn attention | SEM + Social → Capture attention | Email → Keep the relationship alive**
-**Integrated: Attract → Engage → Convert → Retain**
+**SEO + Content → earn attention. SEM + Social → capture attention. Email → keep the relationship alive.** Integrated flow: **Attract → Engage → Convert → Retain.**
 
-## 9. Mamaearth — Integrated Example
-SEO (ingredient blogs) + SEM (sponsored placements) + Content (YouTube/Insta education) + Email (replenishment reminders) + Social (influencer/UGC community).
+### 2.1 SEO
+Organic visibility, free/earned traffic, product discovery; compounds over time. Checklist: right keywords/intent, fast mobile-friendly pages, clear titles/meta descriptions, quality backlinks, fresh content. **SEO = earn visibility.** **GEO (Generative Engine Optimization)** and **AEO (Answer Engine Optimization):** becoming a citable source in AI/search answers, not just ranking. **Nykaa [Class case]:** long-form guides, ingredient explainers, listicles; answer the real question first, no keyword stuffing; flow Search → Educational content → Product discovery → Consideration → Purchase. The class observation "product guides, no ads" is not a claim that Nykaa runs no advertising.
 
-## 10. AI Across the Five Channels
-- **SEO:** AI-generated results affect visibility pre-click
+### 2.2 SEM
+Paid ads on search engines/marketplaces (Google Ads, Amazon, Flipkart, Myntra); instant, measurable, targets existing intent. **SEM = pay for visibility.** Checklist: clear goal, keyword targeting, **negative keywords** (search terms excluded from a campaign), landing page matching the ad promise, monitor budget/bids. **boAt [Class case]:** festive-sale sponsored ads plus retail-media placements around high-intent searches. **Retail media:** ads on marketplaces/quick-commerce apps where intent is already high (Amazon Ads, Flipkart Ads, Blinkit Ads). Detailed Google Ads mechanics live in Digital Media Planning & Buying.
 
-- **SEM:** AI automates bidding/targeting/optimization
+### 2.3 Content marketing
+Useful, entertaining or educational content (video, blogs, guides, reels) that pulls people in; builds trust, educates, reduces uncertainty and returns, compounds over time. **Mamaearth [Class case]:** ingredient education on YouTube/Instagram that answers real questions before pushing product. Checklist: solve a real question first; native formats per platform; consistent cadence; repurpose one asset into many; track saves/shares, not just likes. 2026 shift: AI-assisted creation, UGC, creator economy, short-form video, more human-looking content.
 
-- **Content:** AI assists first-pass drafting
+### 2.4 Email marketing
+Targeted, permission-based; the brand owns the subscriber relationship. **Email = relationship + retention + repeat purchase.** Types: welcome, offers, brand story, reminders, updates, transactions, FOMO, personalised. Lifecycle: **Welcome → Browse/cart abandonment → Post-purchase → Win-back.** Rule: **right trigger + right message + right moment.** Myntra uses behaviour-triggered flows. Checklist: clear consent at signup, welcome series, one trigger per key event, concise subject lines, easy unsubscribe. 2026 shift: AI personalisation, interactive elements, behaviour-based messaging, consent requirements.
+*(See Unit 6 for the lifecycle email flow from the new material.)*
 
-- **Email:** AI personalizes subject lines, send times, offers, content
+### 2.5 Social media marketing
+Discovery, awareness, community, engagement, creators/influencers, paid ads, product discovery, sales. Flow: Attention → Awareness → Interest → Community → Purchase. **Zepto/Blinkit [Class case]:** witty, meme-fluent, culturally reactive presence. Checklist: consistent voice, react to culture quickly, mix organic and paid, track shares/saves, keep a human presence. **Social commerce:** Creators → Content → Discovery → Trust → Purchase.
 
-- **Social:** AI supports content recommendations, ad-variant generation, audience/creative optimization
+### 2.6 Integrated example and AI
+**Mamaearth:** SEO (ingredient blogs) + SEM (sponsored placements) + content (YouTube/Instagram education) + email (replenishment reminders) + social (influencer/UGC community). **AI across channels:** SEO (AI results affect pre-click visibility), SEM (AI automates bidding/targeting/optimisation), content (first-pass drafting), email (subject lines, send times, offers), social (recommendations, ad-variant generation, audience/creative optimisation).
 
-## 11. Digital Privacy & DPDP
-India's **Digital Personal Data Protection (DPDP) Act** — consent is becoming part of marketing execution, not just a legal box to tick.
+### 2.7 Class assignment: Myntra
+Study the last six months across social, email, web/app, YouTube, creators and paid; pick one campaign, analyse Pre → During → Post; state Myntra's unique offering in 5-6 lines. Recommended campaign: "Fashion As YOU Like It."
 
-*(Fact-check/current status as of Sept 2026, for context: the DPDP Rules 2025 were officially notified on 13 November 2025, and implementation is rolling out in phases through 2026–2027 — the Data Protection Board of India has been established, but full enforcement (including things like the Consent Manager framework) is still being phased in. Your notes' own caution — "check against the latest official legal guidance" — is exactly right, since specific compliance deadlines are still being notified by the government on a rolling basis.)*
+---
 
-## 12. Career Opportunities
-**SEO** → SEO Specialist, Content Strategist, Technical SEO Analyst  
+## Unit 3 — E-commerce marketing: build, execute, refine
 
-**SEM** → Performance Marketing Manager, PPC Analyst, Retail Media Manager  
+### 3.1 Building the strategy [Class]
+Steps before the plan: market research; understand the customer; identify the market gap; analyse competitors and their products/positioning; define the target audience; decide positioning. **Target audience** = who you want to reach; **positioning** = how you want the brand to be perceived. A **customer persona** is a semi-fictional representation of the ideal customer (who they are, needs and pain points, behaviour, which message may work).
 
-**Content** → Content Marketing Manager, Brand Storyteller, Creator Partnerships Lead  
+### 3.2 SMART goals
+Specific, Measurable, Achievable, Relevant, Time-bound.
 
-**Email** → CRM/Lifecycle Marketing Manager, Marketing Automation Specialist  
+### 3.3 Choosing channels
+Select by **the customer + the funnel stage + where the audience is**; do not choose a channel because it is trending. Funnel KPIs: Awareness → reach/impressions; Consideration → CTR; Purchase → conversion rate; Retention → repeat purchase.
 
-**Social** → Social Media Manager, Community Manager, Influencer Marketing Lead  
+### 3.4 The plan: execution areas and example budget
+Performance marketing (paid, fast, measurable) · content marketing (trust, understanding) · social commerce (discover and buy on social) · influencer marketing (awareness, consideration) · email and WhatsApp (retention, inexpensive, bring customers back) · marketplace marketing (visibility on marketplaces). **Example allocation [Class example]:** 50% performance marketing; 25% content and influencer; 15% retention (email and WhatsApp); 10% testing (new channels and creatives). Review allocations against performance data.
+**Execution chain:** Goal → Audience → Channel → Execution → Measurement → Optimisation.
 
-**Cross-Channel** → Growth Marketer, Digital Marketing Manager, Marketing Analytics Lead, CMO
+### 3.5 Customer lifecycle as a connected system [Synthesis, from the new-material brief]
+- **Acquisition:** the right potential customers discover the brand and reach the site/store.
+- **Conversion:** reduce uncertainty and friction so visitors complete the action.
+- **Retention:** encourage a satisfying second and later purchase via service, reminders, offers.
+- **Advocacy:** experiences customers recommend or review.
+Keep acquisition and retention distinct; the right budget split depends on the customer base, margins, growth goal and data. The original photos were not available, so any diagram or example on the slides is not reproduced. [Source unclear: verify against slides]
 
-### Quick Revision — Lecture 2
-- **E-Commerce:** Discover → Consider → Buy → Come Back
-- **SEO:** earn visibility
-- **SEM:** pay for visibility
-- **Content:** educate + trust
-- **Email:** retain
-- **Social:** capture attention + community
-- **Integrated: Attract → Engage → Convert → Retain**
-- **AI:** operating layer across channels  
+### 3.6 Revenue drivers and owned/paid/earned media [Synthesis]
+- **Owned:** assets the brand controls (website, app, email list, brand social profiles; platform rules still apply).
+- **Paid:** distribution bought through ads, sponsored placements, paid partnerships.
+- **Earned:** attention or endorsement gained via reviews, shares, press, word of mouth, not purchased placement.
+Tie channel choice to lifecycle stage and objective; measure the role each channel actually plays. The photo content on "revenue drivers" was not available in detail. [Source unclear]
 
-**Core idea:** Digital marketing is multiple channels working together across the customer journey.
+---
 
-[^2]: **Negative keywords:** search terms excluded from an ad campaign.
+## Unit 4 — Marketing steps to drive more sales [Class]
 
-## Lecture 3
+**Seven actions:** 1. Know exactly who you are selling to. 2. Get found by the right people. 3. Earn trust before they add to cart. 4. Remove every checkout friction point. 5. Recover the sales you almost lost. 6. Sell more to each customer. 7. Turn buyers into repeat buyers.
 
-**Date:** 12 September 2026
+**Eight scaling areas:** automate processes; improve customer retention; enhance customer service; leverage customer reviews; ensure strong product marketing; expand marketing efforts; improve website performance; focus on your best customer. Expand marketing when unit economics support it.
 
-## 1. E-Commerce Marketing
+### 4.1 "Six numbers every marketer must know" [Class; Source unclear]
+Five were recorded; the slide title says six and no sixth was captured. Verify the slide before asserting a sixth.
+1. **CAC:** cost to acquire a customer.
+2. **CLV:** customer lifetime value; consider it against CAC. Class example: **3× CAC** [Class example].
+3. **Conversion rate:** percentage of visitors who buy.
+4. **Bounce rate:** percentage who leave after one stage; lower is healthier.
+5. **Repeat purchase rate:** percentage who buy a second time. Class example about **27%** [Class example, not a benchmark].
+Definitions and denominators must stay consistent across campaigns. Also tracked: traffic and source mix, average order value. Handoff notes: CLV assumptions must be explicit; repeat purchase rate needs a stated cohort/period. Formulas used in Media Planning (CAC, CLV = AOV × purchase frequency × customer lifespan, ROAS) are in that edition. **ROAS & attribution** appeared as a heading in the class notes with no further content. [Gap]
 
-### Customer Journey Loop
+---
 
-**Discover → Consider → Buy → Return**
+## Unit 5 — Conversion Rate Optimisation (CRO)
 
-The customer moves through different stages before and after purchase.
+### 5.1 CRO and testing [Class]
+CRO improves conversion performance across **landing page, product page and checkout.** **A/B testing:** change one thing, split traffic, compare results. Test design from the handoff [Synthesis]: state hypothesis, audience, primary metric, guardrail metric and duration/sample limits; do not declare a winner from tiny or biased samples.
 
-### E-Commerce vs Traditional Marketing
+### 5.2 Cart abandonment [Class]
+**Abandoned cart:** item added, purchase not completed; **abandoned-cart email:** follow-up nudging completion. Evaluate recovery on incremental recovered orders/revenue where possible, not just opens or clicks [Synthesis].
 
-A key advantage of e-commerce marketing is **measurability** — digital activities can be tracked and measured.
+### 5.3 Recommendation engine, lead generation, CRO tools
+[Gap] The guide lists recommendation engines, lead generation and the tools Sumo, OptinMonster and TrustPulse; the class notes do not cover them.
 
-## 2. Customer Persona
+---
 
-A **customer persona** is a semi-fictional representation of the ideal customer.
+## Unit 6 — E-commerce marketing strategies
 
-It helps marketers understand:
-- Who the customer is
-- Their needs and pain points
-- Their behaviour
-- What kind of marketing message may work for them
-
-## 3. E-Commerce Marketing Strategy
-
-Before creating the strategy:
-
-1. Conduct **market research**
-2. Understand the **customer**
-3. Identify the **market gap**
-4. Analyse **competitors**
-5. Understand competitor products and positioning
-6. Define the **target audience**
-7. Decide the brand's **positioning**
-
-### Target Audience & Positioning
-
-**Target audience:** Who you want to reach.
-
-**Positioning:** How you want the brand/product to be perceived in the market.
-
-## 4. SMART Goals
-
-Marketing goals should be:
-
-- **Specific**
-- **Measurable**
-- **Achievable**
-- **Relevant**
-- **Time-bound**
-
-Goals should be measurable so that performance can be tracked.
-
-## 5. Choosing Marketing Channels
-
-Marketing channels should be selected based on:
-
-**The customer + the funnel stage + where the audience is**
-
-Do not choose a channel only because it is currently trending.
-
-### Funnel-Based Channel Selection
-
-- **Awareness:** Reach / Impressions
-- **Consideration:** CTR
-- **Purchase:** Conversion Rate
-- **Retention:** Repeat Purchase
-
-## 6. E-Commerce Marketing Plan
-
-The lecture discussed a mix of different execution areas:
-
-### Performance Marketing
-- Paid
-- Fast
-- Focused on driving measurable results
-
-### Content Marketing
-- Builds trust
-- Helps customers understand the product
-
-### Social Commerce
-- Helps customers discover and buy through social platforms
-
-### Influencer Marketing
-- Helps create awareness and consideration
-
-### Email & WhatsApp
-- Useful for retention
-- Relatively inexpensive
-- Can be effective for bringing customers back
-
-### Marketplace Marketing
-- Helps products gain visibility on e-commerce marketplaces
-
-> **Key idea:** A strong e-commerce marketing plan uses a **mix of channels**, rather than depending on only one.
-
-## 7. Example Budget Allocation
-
-The class discussed an example allocation:
-
-- **50%** — Performance Marketing
-- **25%** — Content & Influencer Marketing
-- **15%** — Retention: Email & WhatsApp
-- **10%** — Testing: New Channels & New Creatives
-
-> Budget allocation should be reviewed based on performance and the data collected.
-
-## 8. Execution of an E-Commerce Marketing Plan
-
-The plan should connect:
-
-**Goal → Audience → Channel → Execution → Measurement → Optimization**
-
-The performance of each activity should be monitored so that budget and effort can be adjusted.
-
-## 9. E-Commerce Evolution
-
-The lecture discussed the broad evolution of e-commerce:
-
-| Period | Major Development |
-|---|---|
-| 1994–2000 | Desktop |
-| 2007–2012 | Mobile |
-| 2016–2019 | E-Commerce |
-| 2020–2023 | Quick Commerce |
-| 2024–2026 | AI |
-
-### Broadcaster vs Measurable
-
-Traditional marketing is largely **broadcast-oriented**.
-
-E-commerce and digital marketing allow marketers to **measure user behaviour, responses and outcomes**.
-
-## 10. Types of E-Commerce
-
-### B2C — Business to Consumer
-Business sells directly to consumers.
-
-**Example:** Amazon
-
-### B2B — Business to Business
-One business sells products/services to another business.
-
-**Example:** IndiaMART
-
-### C2C — Consumer to Consumer
-Consumers sell to other consumers.
-
-**Example:** OLX
-
-### D2C — Direct to Consumer
-A brand sells directly to customers through its own website or direct channel.
-
-**Example:** Brand-owned website
-
-### Social Commerce
-
-Selling or enabling shopping through social platforms.
-
-**Examples:** Instagram Shop, TikTok Shop
-
-## Quick Revision — Lecture 3
-
-- **Customer journey:** Discover → Consider → Buy → Return
-- **Customer persona:** Semi-fictional representation of the ideal customer
-- **Strategy:** Research → Customer → Competitor → Target Audience → Positioning
-- **SMART:** Specific → Measurable → Achievable → Relevant → Time-bound
-- **Channel selection:** Customer + Funnel Stage + Audience
-- **Funnel KPIs:** Reach/Impressions → CTR → Conversion Rate → Repeat Purchase   
-**Budget example:** 50% Performance | 25% Content & Influencer | 15% Retention | 10% Testing   
-**E-Commerce types:** B2C | B2B | C2C | D2C | Social Commerce
-- **Core idea:** Use the right mix of channels, measure performance, and optimise based on data.
-
-## Lecture 4
-**Date:** 1 October 2026
-
-## 1. Six Numbers Every Marketer Must Know
-
-### 1. Customer Acquisition Cost (CAC)
-
-**CAC = Cost to Acquire Customer**
-
-CAC represents the cost involved in acquiring a customer.
-
-### 2. Customer Lifetime Value (CLV)
-
-**CLV = Customer Lifetime Value**
-
-Class note:
-
-- CLV should be considered in relation to CAC.
-- The example discussed was **3× your CAC**.
-
-### 3. Conversion Rate
-
-- Conversion rate = percentage of visitors who buy.
-- The class discussed conversion rate as an important measure of how effectively visitors are converted into customers.
-
-### 4. Bounce Rate
-
-- Bounce rate = percentage of people who leave after one stage.
-- A lower bounce rate was discussed as healthier.
-
-### 5. Repeat Purchase Rate
-
-- Repeat purchase rate = percentage of people who buy a second time.
-- The class example noted approximately **27%** as a benchmark/example.
-
-> **Note:** The handwritten notes listed five numbers/metrics here. There was no sixth metric recorded.
-
-## 2. ROAS & Attribution
-
-### Conversion Rate Optimisation (CRO)
-
-CRO focuses on improving conversion performance.
-
-Areas mentioned:
-
-- Landing page
-- Product page
-- Checkout
-
-### A/B Testing
-
-- Change one thing.
-- Split traffic.
-- Compare the results.
-
-## 3. Scaling E-Commerce Strategy
-
-The class discussed the following areas:
-
-1. Automate processes
-2. Improve customer retention
-3. Enhance customer service
-4. Leverage customer reviews
-5. Ensure strong product marketing
-6. Expand marketing efforts
-7. Improve website performance
-8. Focus on your best customer
-
-## 4. How to Drive More Sales
-
-The notes listed these actions:
-
-1. Know exactly who you are selling to.
-2. Get found by the right people.
-3. Earn trust before they even add to cart.
-4. Remove every checkout friction point.
-5. Recover the sales you almost lost.
-6. Sell more to each customer.
-7. Turn buyers into repeat buyers.
-
-## 5. Customer Focus
-
-A key focus was:
-
-- Focus on your **best customer**.
-- Improve **website performance**.
-
-## Lecture 5
-**Date:** 10 October 2026
-
-### 1. E-commerce marketing: evolution
-Class notes traced the development from early web commerce and online marketplaces to social commerce and in-app shopping. Examples mentioned include marketplaces such as Amazon/Flipkart and social/in-app commerce experiences. The broad takeaway is that discovery, evaluation, transaction and post-purchase engagement increasingly happen across connected digital touchpoints.
-
-### 2. Brand-owned versus marketplace channels
-- **Brand-owned website/store:** more control over presentation, customer journey and first-party customer relationships, but the brand must generate traffic and manage the shopping experience.
-- **Marketplace:** offers existing shopper demand and platform infrastructure, but brands compete with other sellers and operate within marketplace rules and fees.
-- **Social/in-app commerce:** can shorten the distance between content discovery and purchase, but depends on platform capabilities and audience behaviour.
-
-### 3. Customer journey and behaviour analytics
-The class notes connect marketing to the customer journey: awareness, consideration, intent, purchase, retention and advocacy. Each stage requires a different message and metric. For example, reach/traffic may indicate awareness, product engagement may indicate consideration, conversion rate measures purchase completion, and repeat purchase/retention measures ongoing value.
-
-### 4. Marketing mix and execution
-A practical e-commerce plan combines audience understanding, product positioning, content, paid/owned channels, a usable website, checkout optimisation, customer service and post-purchase communication. Avoid treating traffic growth as success if visitors do not convert or return.
-
-### 5. Measurement
-Use the metrics relevant to the objective: traffic and source mix, conversion rate, average order value, customer acquisition cost, repeat purchase and customer lifetime value. Definitions and denominators must remain consistent when comparing campaigns.
+### 6.1 Email lifecycle flows, segmentation, cross-sell/upsell [Synthesis, from new photo brief]
+1. **Welcome:** introduce the brand, set expectations, help the subscriber find relevant products.
+2. **Segmentation:** group by purchase history, category interest, lifecycle stage or consented preferences.
+3. **Abandoned-cart recovery:** remind about an unfinished checkout; accurate, timely, consent- and privacy-compliant.
+4. **Cross-sell:** a complementary product that fits the original purchase.
+5. **Upsell:** a genuinely suitable higher-value or advanced option.
+6. **Retention/reactivation:** support repeat purchases and re-engage inactive customers without excessive frequency.
+Personalisation should be useful, proportionate and based on appropriate data; respect consent, unsubscribe preferences, law and platform rules.
+
+### 6.2 SMS, live chat, referrals, giveaways, competition, blog content
+[Gap] Guide topics (SMS marketing, live chat, blog content, customer communication, product giveaways, referral bonuses, your competition) have no class notes in this subject. SMS campaign evaluation is taught in Mobile Advertising. WhatsApp and email are described as inexpensive retention channels in 3.4.
+
+---
+
+## Unit 7 — E-commerce operations
+[Gap] No class notes on order fulfilment, customer service or inventory management as an operations topic (customer service and reviews appear only as scaling levers in Unit 4).
+
+## Unit 8 — E-commerce payments
+[Gap] No class notes on payment methods, card processing, PayPal or gateways (payment friction and "easy payment options" appear only as conversion levers).
+
+## Unit 9 — Upcoming trends
+Covered partly through class content: **GEO/AEO**, **AI across channels** (2.6), retail media, quick commerce, creators and short-form video, AI-powered personalisation (all in Units 1-2). **Digital privacy and the DPDP Act** [Class]: consent is becoming part of marketing execution, not a box to tick. Master-note fact-check: DPDP Rules 2025 notified 13 November 2025 with phased implementation through 2026-2027. [Verify law; the Digital Laws edition holds the legal material.]
+[Gap] Programmatic/contextual advertising, live broadcasting and video commerce, marketing automation, true north metric, improved shipping, voice search, emotional marketing and growth marketing are not covered in the notes.
+
+## Unit 10 — Cases
+Class cases already integrated: Nykaa, boAt, Mamaearth, Myntra (assignment), Zepto/Blinkit.
+
+**Career opportunities (class):** SEO → SEO specialist, content strategist, technical SEO analyst; SEM → performance marketing manager, PPC analyst, retail media manager; content → content marketing manager, brand storyteller, creator partnerships lead; email → CRM/lifecycle manager, marketing automation specialist; social → social media manager, community manager, influencer marketing lead; cross-channel → growth marketer, digital marketing manager, marketing analytics lead, CMO.
+
+---
+
+## Syllabus coverage map
+| Guide unit | Coverage | Section |
+|---|---|---|
+| 1 What is e-commerce digital marketing | Covered | Unit 1 |
+| 2 Marketing channels | Covered | Unit 2 |
+| 3 E-commerce marketing plan | Covered | Unit 3 |
+| 4 Steps to drive more sales | Covered (sixth metric unresolved) | Unit 4 |
+| 5 CRO | Partial | Unit 5 |
+| 6 Marketing strategies | Partial | Unit 6 |
+| 7 Operations | Missing | Unit 7 |
+| 8 Payments | Missing | Unit 8 |
+| 9 Upcoming trends | Partial | Unit 9 |
+| 10 Cases | Covered via class cases | Unit 10 |
+
+---
+
+# PART 2 — PROFESSOR / CLASS PRIORITY TOPICS
+
+**How to use this section:** Priorities below are a revision map derived from the available course-unit structure and notes. They are not a professor-issued prediction or guarantee of exam questions. Study class examples, formulas, activities and labelled discrepancies alongside each unit.
+
+## Unit-wise revision priorities
+
+1. Unit 1 — What is E-Commerce Digital Marketing?
+2. Unit 2 — E-commerce marketing channels
+3. Unit 3 — E-commerce marketing: build, execute, refine
+4. Unit 4 — Marketing steps to drive more sales [Class]
+5. Unit 5 — Conversion Rate Optimisation (CRO)
+6. Unit 6 — E-commerce marketing strategies
+7. Unit 7 — E-commerce operations
+8. Unit 8 — E-commerce payments
+9. Unit 9 — Upcoming trends
+10. Unit 10 — Cases
+
+## High-priority preparation approach
+- Learn definitions and distinctions exactly as labelled in the master notes.
+- Revise every professor/class framework, case, activity, formula and worked example.
+- Practise applying concepts to a short business or campaign scenario.
+- Review all `[Gap]`, `[Source unclear]` and `[Verify]` labels; do not memorise uncertain material as settled fact.
+- Keep AI Study Support separate from professor/class content in written answers.
+
+---
+
+# PART 3 — 20 PRACTICE QUESTIONS
+
+**Attempt these without looking at the notes.** Questions cover definitions, short notes, longer explanations and application. They are practice questions, not predictions of the actual paper.
+
+1. Define e-commerce digital marketing and explain the customer journey from discovery to repeat purchase.
+2. Differentiate B2C, B2B, C2C, D2C and social commerce with examples from the notes.
+3. Explain the role of SEO, SEM, content, email and social media in an e-commerce strategy.
+4. What is a customer persona? Explain how target audience and positioning differ.
+5. Explain SMART goals and how channel selection should relate to funnel stage.
+6. Discuss the acquisition, conversion, retention and advocacy lifecycle.
+7. Explain owned, paid and earned media with an integrated brand example.
+8. Write a short note on email lifecycle flows: welcome, cart recovery, post-purchase and win-back.
+9. Differentiate cross-selling and upselling with suitable e-commerce examples.
+10. Explain conversion rate optimisation and identify website/checkout friction points.
+11. Discuss the role of marketplaces, quick commerce and D2C in the e-commerce ecosystem.
+12. Explain how content marketing builds trust and reduces purchase uncertainty.
+13. Discuss the role of social commerce, influencers and user-generated content.
+14. Explain how a brand can use email and WhatsApp for retention.
+15. Describe the e-commerce customer journey and suggest suitable KPIs at each stage.
+16. Explain why order fulfilment, customer service and inventory management matter to e-commerce.
+17. Discuss payment methods and payment gateways as part of checkout experience.
+18. Analyse the Myntra class assignment using pre-campaign, during-campaign and post-campaign stages.
+19. A store has high traffic but low checkout completion. Diagnose likely causes and propose CRO improvements.
+20. Create an integrated e-commerce marketing plan for a new D2C brand, stating audience, goals, channels, budget logic and measures.
 
 <script src="assets/top-button.js"></script>
