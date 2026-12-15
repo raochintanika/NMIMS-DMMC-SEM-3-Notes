@@ -236,22 +236,246 @@ A **Content Delivery Network (CDN)** is a group of servers placed in different l
 
 Cloud providers named in class: Azure and AWS.
 
-## 7. OTT advertising and video advertising
+## 7. OTT ADVERTISING — FORMATS, DELIVERY, TARGETING AND MEASUREMENT
 
-### Advertiser and publisher needs
+This is a core part of the subject, not just a small extension of OTT business models. The following material brings together the advertising topics from the Lecture 5 PPT and the OTT Advertising Course Notes. **[Professor/Class]**
 
-**Brand/advertiser:** reach, audience relevance, transparent delivery, frequency control and credible outcome measurement.
+### 7.1 What is OTT advertising?
 
-**OTT publisher/platform:** monetise ad inventory while protecting viewing experience and retaining users.
+OTT advertising is advertising delivered through content or services streamed over the internet. It allows brands to place advertisements within the viewing experience and, where the platform supports it, use audience, content, device or location signals to make delivery more relevant.
 
-The platform must balance monetisation with viewer experience. Too many or poorly placed ads can contribute to dissatisfaction and churn. **[Professor/Class]**
+Two sides of the advertising relationship:
+- **Advertiser/brand:** wants reach, relevant audiences, clear delivery, suitable frequency and credible measurement.
+- **OTT publisher/platform:** wants to monetise available ad inventory while protecting the viewing experience and retaining users.
 
-### Ad placements
-- **Pre-roll/starter:** before selected content begins.
-- **Mid-roll:** during the content.
-- **End-roll/post-roll:** after the content.
+The platform must balance advertising revenue with viewer experience. Too many or poorly placed ads can contribute to dissatisfaction and churn. **[Professor/Class]**
 
-Content can also be ad-funded or brand-backed through in-content placements, brand integrations and brand-supported programmes.
+### 7.2 OTT advertising formats
+
+Formats can be grouped by how viewers experience the advertisement.
+
+#### A. Video advertising
+- **Pre-roll:** plays before the selected programme begins. It can capture attention at the start of viewing.
+- **Mid-roll:** appears during a programme, film or live stream. Placement should consider natural breaks so the interruption is less disruptive.
+- **Post-roll/end-roll:** plays after the content ends. It can deliver a final message, although some viewers may leave before it appears.
+- **Bumper ad:** a very short video advertisement, commonly around six seconds.
+- **Ad pod:** a group of advertisements played together within one ad break.
+
+Important timing terms:
+- **Ad duration:** length of one creative, e.g. 15 or 30 seconds.
+- **Pod duration:** combined length of all advertisements in the pod.
+- **Ad sequencing:** order in which advertisements appear.
+- **Frequency control:** helps manage how often the same viewer is shown a campaign.
+
+Example: A 90-second ad pod may contain three 30-second ads, or a mix of 30-, 15- and 15-second ads. **[Professor/Class]**
+
+#### B. Display advertising
+Display placements can appear while viewers browse, search or decide what to watch, even when they are not watching a video.
+- Homepage or home-screen banner ads.
+- Sponsored content tiles.
+- Display ads within the app interface.
+- Promotional banners and other branded placements.
+
+#### C. Interactive advertising
+These formats invite the viewer to take an action or interact with the advertisement.
+- Clickable video ads.
+- QR-code advertisements that viewers can scan.
+- Pause-screen advertisements.
+- Interactive polls and product discovery experiences.
+- Shoppable advertisements that connect viewing with product exploration or shopping.
+
+Example: A viewer sees a QR code for a fashion brand during an OTT ad and scans it to visit the brand's shopping website. **[Professor/Class]**
+
+#### D. Branded content and sponsorship
+These approaches connect a brand with the programme or content itself rather than only interrupting viewing with a separate ad.
+- Brand integrations within original shows.
+- Sponsored episodes or segments.
+- Product placements.
+- Brand association with a particular genre or show.
+- Presenting sponsorships.
+
+Example: A beverage brand sponsors a reality show or is integrated into a web series. Remember the distinction: a conventional ad interrupts the content; a brand integration becomes part of, or is associated with, the content. **[Professor/Class]**
+
+### 7.3 Choosing an advertising format
+
+The suitable format depends on the campaign objective, audience, content context and budget. The Lecture 5 material connects formats to these broad roles:
+
+| Campaign objective | Possible formats / role |
+|---|---|
+| **Awareness** | Short video, bumper ads and high-visibility display placements |
+| **Consideration** | Longer video, interactive overlays and contextual placements |
+| **Action** | QR codes, clickable formats and shoppable experiences |
+| **Brand association** | Sponsorships and carefully executed brand integrations |
+
+Do not select a format only because it is available. Explain why it fits the intended audience and campaign objective. **[Professor/Class]**
+
+### 7.4 Ad insertion technology
+
+**Ad insertion** is the process of placing an advertisement into a streaming experience at the intended point. The platform identifies an ad opportunity, an ad decisioning system selects an eligible advertisement, and the ad is delivered and played as part of the viewing experience. **[Professor/Class]**
+
+#### CSAI — Client-Side Ad Insertion
+- The viewer's app, player or device manages the switch between the programme and the advertisement.
+- The player requests an ad when it reaches an ad opportunity.
+- The ad is delivered separately from the main content stream.
+- The player switches from programme playback to ad playback and then back again.
+- Challenges can include playback transitions, device compatibility and ad-blocking.
+
+**Remember:** CSAI = the client/player is responsible for ad playback and switching.
+
+#### SSAI — Server-Side Ad Insertion
+- The advertisement is stitched into the streaming media on the server side before it reaches the viewer.
+- The server identifies an ad break and selects suitable ad content.
+- The ad media is assembled into the programme stream.
+- The viewer receives a more continuous stream that can create a TV-like experience.
+- Measurement, tracking and creative compatibility still require careful implementation.
+
+**Remember:** SSAI = the ad and programme segments are assembled server-side.
+
+#### CSAI vs SSAI — comparison
+
+| Parameter | CSAI | SSAI |
+|---|---|---|
+| Where insertion/playback is handled | Client/player/device | Server-side stream assembly |
+| Delivery | Ad is delivered separately from the main content stream | Ad is stitched into the stream |
+| Viewing experience | Player switches between content and ad | Can feel more continuous |
+| Challenges | Device variability, playback transitions and ad-blocking | Server complexity, ad tracking and creative compatibility |
+| Measurement | Requires client-side tracking/validation | Also requires tracking/validation; implementation differs |
+
+Neither approach is automatically best for every platform or use case. Do not say SSAI eliminates all ad-blocking or measurement problems. **[Professor/Class]**
+
+### 7.5 Ad breaks, ad pods and ad slots
+
+- **Ad break:** the designated point or window in a programme where advertisements can play.
+- **Ad pod:** the collection of ads scheduled within that break.
+- **Ad slot:** an individual opportunity for one advertisement within the break.
+- **Ad duration:** the length of an individual creative or the advertising time allocated, depending on context.
+- **Pod duration:** total combined duration of the ads in a pod.
+- **Ad sequencing:** the order in which ads are arranged.
+
+A platform may have more than one ad break in a programme. Podding rules may manage total duration, category separation and competitive exclusions. **[Professor/Class]**
+
+### 7.6 OTT advertising delivery ecosystem
+
+A simplified ad-delivery sequence:
+1. An advertiser/brand wants to promote a product or service.
+2. A media agency may plan the campaign.
+3. The advertiser or agency books suitable ad inventory on an OTT platform.
+4. The ad decisioning/ad server selects an eligible advertisement based on campaign rules and available information.
+5. The ad is delivered and inserted into the streaming experience using the platform's supported delivery approach, such as CSAI or SSAI.
+6. Delivery and campaign-performance signals are recorded and reported.
+
+**Key industry terms:**
+
+| Term | Meaning |
+|---|---|
+| **Ad server** | Technology that manages and serves advertisements. |
+| **DSP — Demand-Side Platform** | Platform used by buyers to purchase advertising inventory. |
+| **SSP — Supply-Side Platform** | Platform used by publishers to offer advertising inventory. |
+| **Ad inventory** | Available advertising opportunities that a platform can sell or allocate. |
+| **Ad fill rate** | Percentage of available ad opportunities that are filled with ads. |
+| **VAST — Video Ad Serving Template** | A standard for communicating video-ad information. |
+| **VMAP — Video Multiple Ad Playlist** | A standard for defining or describing ad breaks in video content. |
+
+**Important distinction:** VAST and VMAP are ad-delivery standards, not advertising formats. VAST carries ad creative/delivery information; VMAP describes ad breaks. **[Professor/Class]**
+
+### 7.7 Targeting and personalisation
+
+Two people watching the same programme may receive different advertisements because the platform's ad decision can use permitted audience and context signals. The available signals depend on the platform, permissions and campaign setup.
+
+Common targeting approaches:
+- **Demographic targeting:** broad audience groups such as age bands; use only where lawfully available.
+- **Geographic targeting:** country, state, city or region.
+- **Behavioural targeting:** permitted signals about interests or previous interactions/viewing behaviour.
+- **Contextual targeting:** based on the content being watched, such as genre, language or theme.
+- **Device targeting:** connected TV, mobile, tablet or another supported device.
+- **Language targeting:** language preference or language of the content.
+
+**Contextual vs behavioural targeting:**
+- Contextual asks: *What is the viewer watching right now?* Example: an ad for sports shoes around sports content.
+- Behavioural asks: *What permitted interest or interaction signals are available?* Example: a campaign for a category the viewer previously explored.
+
+Contextual targeting can work without building a personal viewer profile. **[Professor/Class]**
+
+### 7.8 Privacy, consent and responsible targeting
+
+Audience relevance should not come at the cost of user trust. The lecture material highlights these principles:
+- Use only data the platform is permitted to collect and process.
+- Respect consent, user choices and applicable privacy laws.
+- Apply **data minimisation**: use only the data needed for the stated purpose.
+- Avoid sensitive or discriminatory targeting practices.
+- Be transparent about measurement, partners and data use.
+
+The PPT identifies India's Digital Personal Data Protection framework as relevant to responsible data practices. This is a course-level reminder; apply the current law and platform policies rather than assuming every data use is permitted. **[Professor/Class]**
+
+### 7.9 OTT advertising vs traditional TV advertising
+
+| Parameter | Traditional TV advertising | OTT advertising |
+|---|---|---|
+| Distribution | Primarily linear, scheduled programming | Internet-delivered on-demand and live streaming |
+| Targeting | Often broad, programme- or market-based | Can support more granular targeting, where available and permitted |
+| Ad delivery | Scheduled/fixed ad breaks | Dynamic ad insertion may be possible |
+| Measurement | TV ratings and audience estimates | Digital delivery and engagement signals |
+| Personalisation | More limited individual personalisation | Potential for personalised ads |
+| Common measurement language | Traditional ratings metrics | Impressions, completion and engagement metrics |
+
+Both can deliver mass reach. OTT adds digital delivery and targeting capabilities; it does not automatically guarantee better reach, results or measurement in every campaign. **[Professor/Class]**
+
+### 7.10 OTT, CTV and streaming — know the difference
+
+- **OTT:** the content distribution/delivery model — content is delivered over the internet outside traditional managed broadcast/cable distribution.
+- **CTV — Connected TV:** a television set or supported device connected to the internet and used to stream content. CTV is a device category, not a synonym for OTT.
+
+A phone can consume OTT content, but it is not a connected television. OTT content can be watched on a CTV device. **[Professor/Class]**
+
+### 7.11 Campaign measurement and advertising KPIs
+
+| KPI | What it measures |
+|---|---|
+| **Impressions** | Number of ad deliveries/serves reported. |
+| **Reach** | Number of unique viewers reached, according to the platform's definition. |
+| **Frequency** | Average number of exposures per reached viewer; conceptually impressions ÷ reach when definitions and bases align. |
+| **VTR — View-Through Rate** | View-through measure as defined for the campaign/platform. Check the platform's exact definition. |
+| **Completion rate** | Percentage of eligible ad plays/views watched to completion, according to the platform's denominator. |
+| **CTR — Click-Through Rate** | Clicks relative to impressions, commonly calculated as clicks ÷ impressions × 100. |
+| **CPM — Cost Per Mille** | Cost per thousand impressions. |
+| **CPCV — Cost Per Completed View** | Cost for each completed video view. |
+
+Metrics must be interpreted using the platform's definitions. Do not compare two platforms as if their reported metrics necessarily use identical counting rules. View-through/conversion measurement can associate an outcome with an ad exposure without a click; attribution alone does not prove that the ad caused the outcome. **[Professor/Class for KPI list; AI Study Support for formula clarifications]**
+
+### 7.12 Classroom campaign-planning exercise
+
+The course notes include a classroom activity for a new smartphone brand launching in India with a **₹50 lakh budget** and a target audience of **18–35-year-olds**. The campaign plan should answer:
+1. Which OTT platform would you choose, and why?
+2. Which advertising formats would you use?
+3. Would you choose pre-roll, mid-roll, pause ads or branded content? Explain the choice.
+4. How would you target the audience?
+5. Which campaign metrics would you track?
+
+A useful planning sequence is:
+
+**Objective → Audience → Platform/content context → Format/placement → Targeting → Budget → Measurement**
+
+The skincare campaign exercise in the class notes also asks students to connect format roles and placement to the intended audience. The full numerical allocation of its hypothetical **US$1 million** budget was not preserved; do not invent percentages or budget splits.
+
+Formats and roles discussed in that exercise:
+- **Brand-recall video:** build recognition and memory.
+- **Educational/product video:** explain product use and benefits.
+- **Short reminder ad (e.g. six seconds):** reinforce the message quickly.
+- **Creator marketing:** creator-produced content or creator audience; keep creator costs/reporting distinct from platform ad inventory.
+
+Placement considerations include beauty/lifestyle content, relevant regional-language content, and broader entertainment or sports where they support the reach objective. Separate media spend from production and creator costs; explain each allocation and ensure the budget adds up. **[Professor/Class]**
+
+### 7.13 Classroom discussion prompts
+
+Prepare to discuss:
+- Why might two viewers watching the same programme see different advertisements?
+- Why might a brand prefer OTT advertising over television advertising?
+- What is the difference between CSAI and SSAI?
+- Why are pause-screen advertisements an interesting format?
+- Can OTT advertising be more effective than social media advertising? What would effectiveness mean for the campaign objective?
+- What challenges can arise when advertising on a subscription-based platform?
+
+For the final two questions, build an answer around the campaign objective, audience, context, available inventory, user experience, cost and measurement. Do not assume one channel is always more effective. **[Professor/Class question; AI Study Support for answer framework]**
 
 ### Class observation activity
 Identify 4–5 brands advertising on OTT and record:
@@ -260,27 +484,6 @@ Identify 4–5 brands advertising on OTT and record:
 3. Content watched.
 4. Type of ad.
 5. Ad placement.
-
-### Skincare campaign planning exercise
-The lecture notes describe a hypothetical **US$1 million** skincare campaign. The full numerical allocation was not preserved; do not memorise invented percentages or budget splits.
-
-Formats and roles discussed:
-- **Brand-recall video:** build recognition and memory.
-- **Educational/product video:** explain product use and benefits.
-- **Short reminder ad (e.g. six seconds):** reinforce the message quickly.
-- **Creator marketing:** creator-produced content or creator audience; keep creator costs/reporting distinct from platform ad inventory.
-
-Placement considerations:
-- Beauty/lifestyle content.
-- Regional-language content where relevant.
-- Broad entertainment or sports where it supports the reach objective.
-- Explain why the placement fits the intended audience.
-
-Budget discipline:
-- Separate media spend from production and creator costs.
-- State the objective and reason for every allocation.
-- Ensure line items add up to the usable budget.
-- Evaluate with suitable measures such as reach, frequency, completion/view-through and business outcomes, depending on platform reporting.
 
 ## 8. Syllabus gaps — AI study support
 
@@ -303,8 +506,8 @@ Classify platforms by their primary service/content experience; do not assume ev
 ### OTT aggregators [Syllabus gap + AI Study Support]
 An **OTT aggregator** brings content/services from multiple providers together through one discovery, access, subscription or distribution interface. It can make content easier to find and simplify access for users, while providers may gain distribution/partnership opportunities. The course guide names Viaccess-Orca, Comviva, Tata Sky Binge and telco partners; the available lectures do not explain their individual functions. Do not attribute specific features to these named companies without supporting material.
 
-### Devices and ad formats [Syllabus gap + AI Study Support]
-OTT viewing can happen on connected TVs/smart TVs, streaming devices, set-top boxes, smartphones, tablets and computers. The class notes explicitly cover pre-roll, mid-roll and end-roll. Other formats and platform-specific capabilities are not documented in the available class notes.
+### Devices [Syllabus gap + AI Study Support]
+OTT viewing can happen on connected TVs/smart TVs, streaming devices, set-top boxes, smartphones, tablets and computers. The advertising formats, ad insertion, targeting and KPI topics are covered in Section 7 from the newly available Lecture 5 PPT and course notes. Platform-specific capabilities still vary; do not assume every platform offers every format or targeting option.
 
 ### OTT advertising strategy and buying [Syllabus gap + AI Study Support]
 A basic planning sequence:
@@ -350,9 +553,15 @@ The study edition names “CTV Ad Vision”, CTV-to-mobile and CTV-to-CTV campai
 9. CLV/LTV and churn: definition, causes and profitability impact.
 10. Content formats, genres, fiction/non-fiction and content age.
 11. Content acquisition routes and rights: exclusive/non-exclusive, language, geography and format rights.
-12. OTT advertising stakeholders and pre-roll, mid-roll, end-roll.
-13. Ad-funded/brand-backed content and brand integrations.
-14. Skincare campaign exercise: objectives, format roles, placement fit and budget discipline.
+12. OTT advertising stakeholders and advertiser vs publisher needs.
+13. Advertising formats: video, display, interactive, branded content and sponsorship.
+14. Pre-roll, mid-roll, post-roll, bumper ads, ad pods, ad breaks, ad slots, duration and sequencing.
+15. CSAI vs SSAI and the ad insertion process.
+16. Ad-delivery ecosystem: ad server, DSP, SSP, inventory, fill rate, VAST and VMAP.
+17. Targeting: demographic, geographic, behavioural, contextual, device and language; contextual vs behavioural.
+18. Privacy, consent, data minimisation and responsible targeting.
+19. OTT vs TV advertising; OTT vs CTV; campaign KPIs including impressions, reach, frequency, VTR, completion rate, CTR, CPM and CPCV.
+20. Smartphone campaign activity and skincare campaign exercise: objectives, format roles, placement fit and budget discipline.
 
 ## Priority 2 — Prepare for application
 - Decide whether a free highly engaged user or paid low-engagement user is more valuable; justify by business model.
@@ -360,28 +569,35 @@ The study edition names “CTV Ad Vision”, CTV-to-mobile and CTV-to-CTV campai
 - Diagnose churn and recommend retention actions.
 - Recommend pricing for different audience segments.
 - Choose whether to produce, acquire, license, commission or co-produce content.
-- Plan an OTT campaign for a brand, explaining audience, content context, placement, budget and measurement.
+- Plan an OTT campaign for a brand, explaining objective, audience, platform/content context, format, targeting, budget and KPIs.
+- Compare CSAI and SSAI; explain the ad-delivery ecosystem and VAST vs VMAP.
+- Recommend targeting for a campaign while respecting privacy, consent and data minimisation.
 - Explain the trade-off between ad revenue and user experience.
+- Discuss when OTT advertising may or may not be more effective than TV or social media advertising.
 
 ## Priority 3 — Cover syllabus gaps using the AI Study Support section
 - OTT vs live streaming.
 - Major OTT platform categories.
 - Aggregators.
-- Devices and OTT ad formats.
-- OTT campaign strategy and buying.
-- Impressions, reach, frequency, CTR, completion and engagement.
+- OTT campaign strategy and buying details beyond the classroom campaign-planning framework.
+- Platform-specific ad buying tools, inventory access and capabilities (not specified in the available class material).
+- CTV-to-mobile/CTV-to-CTV and Adjust.
 - CTV, CTV-to-mobile/CTV-to-CTV and Adjust.
 
 ## Definitions to recall directly
-OTT · DTH · Cable TV · Linear · Non-linear · TRP · TVOD · AVOD · FVOD · SVOD · FAST · Hybrid model · CDN · CLV/LTV · Active user · Churn · Pre-roll · Mid-roll · End-roll · Exclusive rights · Non-exclusive rights · Format rights · CTV · Impressions · Reach · Frequency · CTR.
+OTT · DTH · Cable TV · Linear · Non-linear · TRP · TVOD · AVOD · FVOD · SVOD · FAST · Hybrid model · CDN · CLV/LTV · Active user · Churn · Pre-roll · Mid-roll · Post-roll · Bumper ad · Ad pod · Ad break · Ad slot · Ad sequencing · CSAI · SSAI · Ad server · DSP · SSP · Ad inventory · Ad fill rate · VAST · VMAP · Demographic targeting · Geographic targeting · Behavioural targeting · Contextual targeting · Device targeting · Language targeting · CTV · Impressions · Reach · Frequency · VTR · Completion rate · CTR · CPM · CPCV · Exclusive rights · Non-exclusive rights · Format rights.
 
 ## Quick revision chains
 - **Delivery:** Content → Cloud → CDN → Internet → Device.
 - **User journey:** Acquisition → Install → User → Active User → Engagement → Subscription/Revenue → Retention.
 - **Business economics:** Technology + Content + Marketing + Operations.
 - **Content classification:** Format → Genre → Fiction/Non-fiction → Content Age.
-- **Ad placements:** Pre-roll → Mid-roll → End-roll.
-- **Campaign planning:** Objective → Audience → Platform/content → Format/placement → Budget → Measurement.
+- **Ad formats:** Video / Display / Interactive / Branded content & Sponsorship.
+- **Ad insertion:** Ad opportunity → Ad decision → Creative selection → CSAI or SSAI insertion → Measurement.
+- **Ad ecosystem:** Advertiser/Agency → Inventory booking → Ad server/ad decisioning → Insertion → Reporting.
+- **Targeting:** Demographic / Geographic / Behavioural / Contextual / Device / Language.
+- **Campaign planning:** Objective → Audience → Platform/content → Format/placement → Targeting → Budget → Measurement.
+- **Ad KPIs:** Impressions / Reach / Frequency / VTR / Completion / CTR / CPM / CPCV.
 
 ---
 
