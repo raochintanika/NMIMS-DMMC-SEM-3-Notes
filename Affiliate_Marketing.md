@@ -192,12 +192,21 @@ Amazon Associates, eBay Partner Network, Rakuten Advertising, PartnerStack, CJ A
 - Affiliate earns based on customer clicks through the affiliate link, if that is the agreed programme model.
 - Class observation: beauty, fashion and other high-end products may use click-based models. Preserve this as the class observation, not a universal industry rule.
 
-### CPA and CPL terminology [Course-guide objective / terminology note]
-The course guide also names CPA and CPL:
-- **CPA (Cost Per Action/Acquisition):** a cost/commission tied to a specified action or acquisition; the exact qualifying action depends on the programme.
-- **CPL (Cost Per Lead):** cost/commission for a qualifying lead.
+### Commission terminology in the exam-preparation PDF [Professor/Class]
 
-The source material uses PPS/PPL/PPC in the lecture and CPA/CPL in the guide. Do not silently treat all terms as identical: explain the specific qualifying event and follow the terminology used in the question.
+The PDF specifically emphasises:
+1. **CPS (Cost Per Sale):** commission is earned when an eligible purchase takes place.
+2. **CPL (Cost Per Lead):** commission is earned when a lead meets the programme's qualifying criteria.
+3. **CPA (Cost Per Action/Acquisition):** commission is earned when a specified action takes place; the exact action depends on programme terms.
+
+The lecture notes also use:
+- **PPS (Pay Per Sale):** payment for a completed qualifying sale.
+- **PPL (Pay Per Lead):** payment for a qualifying lead.
+- **PPC (Pay Per Click):** payment for a qualifying click, only when the programme explicitly offers it.
+
+**Easy recall:** Sale = CPS/PPS | Lead = CPL/PPL | Specified action = CPA | Click = PPC.
+
+Use the terminology in the exam question and always state the exact qualifying action. A click does not automatically earn commission.
 
 ### Tracking links and codes [Professor/Class]
 Each affiliate receives a unique link or code so the merchant can identify the source of a click, lead or sale. Different tracking links may be used for different campaigns, channels or agreed actions.
@@ -237,14 +246,19 @@ The activity slide says to choose one of “five programme models” but does no
 
 ## 8. Tools and benchmarks
 
-### Tools named in the course guide [Gap]
-- Ahrefs.
-- Rank Math.
-- Google Search Console.
-- Google Analytics.
-- Thirsty Affiliates.
+### Affiliate marketing tools [Professor/Class — exam-preparation PDF]
 
-The available Affiliate Marketing notes do not explain these tools in an affiliate-specific workflow. Other subject notes may cover some of them in SEO/analytics contexts, but do not assume the professor taught their affiliate-specific use.
+| Tool | Simple purpose |
+|---|---|
+| **Ahrefs** | Researches keywords, search demand and competitors to find content opportunities. |
+| **Rank Math** | Helps optimise website content and on-page SEO. |
+| **Google Search Console** | Shows Google search queries, impressions, clicks and click-through rates. |
+| **Google Analytics** | Analyses website behaviour, traffic sources and configured conversion events. |
+| **ThirstyAffiliates** | Helps organise and manage affiliate links. |
+
+**Easy recall:** Ahrefs = demand | Rank Math = SEO quality | Search Console = search visibility | Analytics = visitor behaviour | ThirstyAffiliates = link management.
+
+Use tool data to make decisions, not just to create reports.
 
 ### Benchmarks [Syllabus gap]
 The course guide includes affiliate marketing benchmarks and finding benchmark data. The available Affiliate Marketing class notes do not provide benchmark figures or a benchmark methodology. **No numeric industry benchmark has been invented for this study pack.**
@@ -273,7 +287,181 @@ Affiliate marketing depends on trust. Affiliates should:
 
 **Legal/platform caution:** The notes flag disclosure as important but do not provide a complete legal rule or current platform-specific requirements. Verify applicable rules and programme policies before relying on exact legal wording. **[Verify]**
 
-## 10. Group activity: earn the first ₹10,000 in 60 days
+## 10. Choosing affiliate platforms: Amazon, Etsy and eBay
+
+### Differences and content opportunities [Professor/Class — exam-preparation PDF]
+
+| Programme | Product opportunity | Suitable content example |
+|---|---|---|
+| **Amazon Associates** | Broad product catalogue and everyday products | Product comparisons, buying guides and recommendations |
+| **Etsy Affiliates** | Handmade goods, personalised gifts, crafts and distinctive products | Gift guides, craft inspiration and personalised-product roundups |
+| **eBay Partner Network** | Specialist listings, collectibles and some pre-owned or discontinued items | Collectible guides and hard-to-find product roundups |
+
+**How to choose:** Match the programme to audience buying intent, available products, content relevance, commission structure and eligibility.
+
+**Remember:** Amazon = broad catalogue | Etsy = handmade/personalised | eBay = specialist, collectible or pre-owned finds.
+
+## 11. Choosing the right affiliate partner
+
+### Dot & Key skincare case [Professor/Class — exam-preparation PDF]
+
+A skincare brand wants to increase online sales and is considering:
+
+1. **Lifestyle creator with a large audience but limited skincare knowledge:** useful for broad awareness and discovery, but limited expertise may weaken credibility for ingredient-related claims.
+2. **Skincare blogger who publishes detailed ingredient comparisons:** supports research and consideration; can explain ingredients and product differences if claims are accurate.
+3. **Coupon website whose visitors mainly seek discounts:** may reach high-intent, price-sensitive shoppers, but may capture customers who already intended to buy.
+
+**Recommended approach: a small, measured pilot**
+- Creator for relevant discovery.
+- Blogger for consideration and product education.
+- Coupon partner for a controlled conversion test.
+
+Use trackable links. Compare approved sales, conversion rate, customer acquisition cost, average order value and other relevant metrics. Check whether coupon referrals create genuinely additional sales.
+
+**Exam framework:** Audience intent → Credibility → Customer journey → Commission economics → Risks → Measurement.
+
+## 12. High traffic but low commission
+
+### Why it happens [Professor/Class — exam-preparation PDF]
+
+A website can attract many visitors but earn little affiliate commission.
+
+**A. Low conversion**
+- Uncompetitive prices.
+- Weak product information.
+- Limited product availability.
+- Poor checkout experience.
+
+**B. Tracking and eligibility problems**
+- Incorrect affiliate links.
+- Programme exclusions.
+- Cancellations or unapproved transactions.
+- Tracking or attribution problems.
+
+**C. Weak economics**
+- Low commission rates.
+- Low average order value.
+- Low revenue even when sales occur.
+
+**D. Content and traffic problems**
+- Low-intent visitors who are researching but not ready to buy.
+- Content that does not answer buying questions.
+- Poor product relevance.
+- Weak calls to action or badly placed links.
+
+### Data-led optimisation plan
+1. **Ahrefs:** find relevant, high-intent keywords and competitor content gaps.
+2. **Google Search Console:** identify pages with impressions but weak click-through rates.
+3. **Google Analytics:** measure landing-page engagement, affiliate-link clicks and downstream conversions where configured.
+4. **ThirstyAffiliates:** audit link organisation and destinations.
+5. Test product selection, article structure and calls to action. Reconcile clicks, orders and approved commissions with programme reporting.
+
+**Example:** If a page receives 1,000 visits but only 10 affiliate clicks, first improve link relevance and placement rather than automatically buying more traffic.
+
+**Remember:** High traffic ≠ high revenue. The path is relevant traffic → affiliate clicks → approved conversions → commission.
+
+## 13. Incremental value vs attributed sales
+
+### The difference [Professor/Class — exam-preparation PDF]
+- **Attributed sale:** a sale that the tracking system credits to an affiliate after a tracked interaction.
+- **Incremental sale:** a sale that happened because of the affiliate activity and would otherwise not have happened.
+
+**Important:** A platform recording a sale after an affiliate interaction does not prove that the affiliate caused the sale.
+
+### Example
+A customer already intends to buy a T-shirt. Just before checkout, they visit a coupon website and use a discount code. The coupon site may receive last-click credit even though it may not have created the original demand.
+
+### How a brand can assess genuine incremental value
+1. Define objectives: new-customer acquisition, incremental revenue or conversion support.
+2. Segment affiliates: creators, content publishers, review sites and coupon partners.
+3. Measure quality: approved sales, new-customer share, average order value, cancellations, returns, commission cost and contribution margin.
+4. Establish a baseline using historical results or a suitable comparison group.
+5. Test incrementality using holdout groups, controlled tests or phased partner activation where practical.
+6. Set safeguards: coupon eligibility, self-referral restrictions, disclosure, attribution rules and commission reversals for invalid or returned orders.
+
+**Exam conclusion:** Judge affiliates on evidence of incremental contribution, not last-click attribution alone. Do not automatically remove coupon affiliates; test the value they actually add.
+
+## 14. 90-day affiliate marketing launch plan
+
+### Beginner scenario [Professor/Class — exam-preparation PDF]
+
+A student wants to start an affiliate business around affordable home-fitness products. They have a limited budget, a small social following and no website.
+
+**Main principle:** Build a focused audience and useful content proposition before spending heavily on traffic.
+
+| Period | Focus | Key actions |
+|---|---|---|
+| **Days 1–30** | Choose and validate | Select a niche and audience; research purchase questions; check programme eligibility, commission rules and permitted channels; publish useful comparisons or buying guides. |
+| **Days 31–60** | Build distribution | Publish short videos and search-led content; add relevant affiliate links and clear disclosures; measure impressions, clicks and engagement. |
+| **Days 61–90** | Evaluate and refine | Identify content generating qualified clicks; check conversions and approved commissions; improve weak content and CTAs; scale only when the economics support it. |
+
+### Why should a beginner be careful with paid ads?
+Paid traffic can consume a limited budget before the affiliate model is validated. First understand:
+- Programme restrictions.
+- Unit economics.
+- Likely conversion performance.
+
+**Remember:** Validate the niche → create useful content → build relevant traffic → measure → optimise → scale carefully.
+
+## 15. Choosing the right affiliate programme: calculation
+
+### Example from the exam-preparation PDF [Professor/Class]
+
+Both programmes receive **1,000 eligible affiliate clicks**. Assume every counted conversion becomes an approved sale, with no returns or cancellations.
+
+| Detail | Programme A | Programme B |
+|---|---:|---:|
+| Average order value | ₹2,000 | ₹1,000 |
+| Commission rate | 4% | 10% |
+| Conversion rate | 3% | 2% |
+| Commission per sale | ₹80 | ₹100 |
+| Expected sales | 30 | 20 |
+| Expected commission | **₹2,400** | **₹2,000** |
+
+**Programme A**
+- Commission per sale = ₹2,000 × 4% = ₹80.
+- Expected sales = 1,000 × 3% = 30.
+- Expected commission = 30 × ₹80 = **₹2,400**.
+
+**Programme B**
+- Commission per sale = ₹1,000 × 10% = ₹100.
+- Expected sales = 1,000 × 2% = 20.
+- Expected commission = 20 × ₹100 = **₹2,000**.
+
+**Conclusion:** Programme A generates ₹400 more expected commission under these assumptions, even though Programme B has the higher commission rate.
+
+Before choosing, also check audience–product fit, approved sales after returns, attribution window, exclusions, permitted traffic sources, programme stability, product availability and content/traffic costs.
+
+**Important:** This compares expected commission, not profit. Profit requires costs to be considered.
+
+**Calculation formula**
+- Commission per sale = Order value × Commission rate.
+- Expected sales = Eligible clicks × Conversion rate.
+- Expected commission = Expected sales × Commission per sale.
+
+## 16. AI-generated affiliate content and consumer trust
+
+### Risks [Professor/Class — exam-preparation PDF]
+1. **Accuracy:** prices, stock, specifications and product features may be outdated or fabricated.
+2. **Consumer harm:** inaccurate recommendations can lead to unsuitable purchases or misleading expectations.
+3. **Disclosure:** readers may not realise the publisher earns commission.
+4. **Trust:** content designed only to generate clicks can reduce reader confidence.
+5. **Search visibility:** large volumes of low-value or unoriginal content may struggle to perform. Using AI is not itself proof of poor quality; usefulness, originality and accuracy matter.
+6. **Commercial fragility:** search traffic and commissions can change; relying on one traffic source or merchant is risky.
+
+### Quality-control system
+1. Use AI for assistance, not as the final authority on product facts.
+2. Verify prices, specifications and availability against reliable, current sources.
+3. Distinguish first-hand testing from research-based comparisons.
+4. Place affiliate disclosures near relevant recommendations.
+5. Check links, product relevance and programme compliance before publishing.
+6. Use human review for high-impact claims and sensitive categories.
+7. Audit published content for broken links and outdated information.
+8. Track qualified clicks, approved commissions, conversions, complaints and content quality; update or remove weak content.
+
+**Exam conclusion:** AI should improve productivity, not replace fact-checking, human judgement, transparency or responsibility.
+
+## 17. Group activity: earn the first ₹10,000 in 60 days
 
 ### Activity brief [Professor/Class]
 Scenario: a new publisher has limited resources and no established affiliate revenue. The goal is to design a realistic route to the first **₹10,000 in affiliate commission over 60 days**.
@@ -334,7 +522,7 @@ These are illustrative assumptions, not a confirmed programme rate or guaranteed
 
 Always state the assumed order value, rate, conversion count and any exclusions.
 
-## 11. Class activity: three products and three videos
+## 18. Class activity: three products and three videos
 
 The update notes describe an activity to:
 - Select three relevant products in a coherent niche.
@@ -354,7 +542,7 @@ The chosen niche was curly-hair care, with Amazon Associates set up. Products:
 
 The product set is coherent because it covers detangling, cleansing/conditioning and styling/definition. Avoid unsupported product-performance claims. Check current product availability, details and programme terms before publishing.
 
-## 12. Content, publishing and measurement [Synthesis]
+## 19. Content, publishing and measurement [Synthesis]
 Choose channels according to audience behaviour and content fit:
 - Short-form video can demonstrate a product or routine.
 - Blog content can support search-oriented comparisons, reviews and tutorials.
@@ -375,98 +563,90 @@ Track clicks, CTR where a valid impression denominator exists, qualifying conver
 
 # PART 2 — PROFESSOR / CLASS PRIORITY
 
-**Exam pattern recorded in the available exam-preparation material:** 4 short-note questions × 5 marks and 3 application-oriented questions × 10 marks. Prepare both direct recall and applied answers. This is the recorded pattern in the prior exam-preparation source, not a guarantee that the paper cannot vary.
+**Exam pattern recorded in the exam-preparation PDF:** 4 short-note questions × 5 marks and 3 application-oriented questions × 10 marks. Prepare both direct recall and applied answers. The paper may vary.
 
 ## Priority 1 — Must know confidently
-1. Definition of affiliate marketing: performance-based partnership and qualifying action.
-2. Parties: merchant, affiliate, consumer and optional affiliate network.
-3. Who pays the commission: merchant/advertiser.
-4. Process: programme → unique link/code → promotion → qualifying action → tracking → commission.
-5. Commission models: PPS, PPL and PPC; what action triggers each.
-6. Unique tracking links/codes and cookie duration.
-7. Engagement and audience relevance vs follower count.
-8. Affiliate channels: reviews, blogs, influencers/social, coupons/deals, email, vlogs/unboxing and live streaming.
-9. Advantages and challenges.
-10. Credibility, honest claims and disclosure.
-11. Affiliate networks/platform examples: Amazon Associates, Flipkart, Meesho, Shopify, EarnKaro and CashKaro.
-12. ₹10,000 in 60 days activity: audience, offer, programme model, channel, three content pieces, qualifying action and realistic assumptions.
-13. Commission calculation from the group presentation: ₹800 order × 8% = ₹64 commission; 157 orders ≈ ₹10,048.
+1. Definition of affiliate marketing and why it is performance-based.
+2. Parties: merchant, affiliate, consumer and optional affiliate network; who pays commission.
+3. Process: programme → unique link/code → promotion → qualifying action → tracking/attribution → commission.
+4. Commission models: **CPS, CPL and CPA**; also recognise PPS, PPL and PPC from lecture notes.
+5. Unique tracking links/codes, cookie duration, tracking and attribution.
+6. Unattached, related and involved affiliates.
+7. Types of affiliate programmes: search, influencer, review, coupon and email.
+8. Affiliate networks and their role in tracking, attribution and commission payments.
+9. Advantages and challenges, including challenges for beginners.
+10. Affiliate channels, audience relevance, engagement and follower count.
+11. Amazon Associates vs Etsy Affiliates vs eBay Partner Network.
+12. Affiliate tools: Ahrefs, Rank Math, Google Search Console, Google Analytics and ThirstyAffiliates.
+13. Credibility, truthful claims, affiliate disclosure and consumer trust.
+14. High traffic but low commission: causes and optimisation.
+15. Incremental value vs attributed sales.
+16. 90-day beginner launch plan.
+17. Choosing the right affiliate programme and calculating expected commission.
+18. AI-generated affiliate content: risks and quality control.
+19. ₹10,000 in 60 days activity and its commission calculation.
 
-## Priority 2 — Strong application preparation
-- Select an affiliate niche and justify audience–product fit.
-- Compare a large low-engagement influencer with a small high-engagement creator.
-- Choose between PPS, PPL and PPC for a given product/service and justify the qualifying action.
-- Design a content path from discovery to click to qualifying conversion.
-- Build a realistic 60-day plan for a new affiliate publisher.
-- Calculate the number of qualifying conversions needed for a commission target.
-- Identify why an affiliate programme may fail: weak fit, low trust, poor tracking, unsuitable channel, weak CTA or changed programme terms.
-- Explain how disclosure and honest claims protect audience trust.
+## Priority 2 — Application frameworks to practise
+- **Choosing an affiliate partner:** audience intent → credibility → customer journey → commission economics → risks → measurement.
+- **Diagnosing low commission:** traffic intent → content/product fit → affiliate clicks → conversion → tracking/eligibility → commission economics.
+- **Testing incremental value:** define objective → segment partners → establish baseline/control → measure quality → test → decide.
+- **Beginner launch plan:** audience/niche → programme → content → traffic → measurement → risks → optimise.
+- **Choosing a programme:** calculate commission per sale → expected conversions → expected commission → assess costs and programme conditions.
+- **AI content quality control:** verify facts → disclose → check links/compliance → human review → audit → measure.
 
-## Priority 3 — Syllabus areas with gaps
-Use the labelled AI Study Support definitions in Part 1 for:
-- Unattached, related and involved affiliate marketing.
-- Course-guide networks not covered in class.
-- Search affiliates.
-- Affiliate tools and their possible role.
-- Affiliate benchmarks and benchmark research.
+## Priority 3 — Definitions to memorise
+Affiliate marketing · Merchant/advertiser · Affiliate/publisher · Consumer · Affiliate network · Qualifying action · CPS · CPL · CPA · PPS · PPL · PPC · Unique affiliate link · Cookie duration · Attribution · Incremental sale · Conversion rate · Affiliate disclosure · Unattached · Related · Involved.
 
-Do not present these explanations as professor wording unless you later find the original class source.
+## Quick revision flows
+**Affiliate process:** Merchant creates programme → Affiliate gets unique link/code → Publishes useful content → Consumer takes qualifying action → Tracking/attribution → Commission paid.
 
-## Definitions to memorise
-Affiliate marketing · Merchant/advertiser · Affiliate/publisher · Consumer · Affiliate network · Qualifying action · PPS · PPL · PPC · CPA · CPL · Unique affiliate link · Cookie duration · Conversion · Affiliate disclosure · Unattached · Related · Involved.
+**Content path:** Audience need → Useful content → Trust → CTA → Tracked action → Commission.
 
-## Quick revision flow
-**Merchant creates programme → Affiliate gets unique link/code → Publishes useful content → Consumer takes qualifying action → Tracking/attribution → Commission paid**
+**Partner selection:** Audience intent → Credibility → Customer journey → Economics → Risks → Measurement.
 
-**Content path:** Audience need → Useful content → Trust → CTA → Tracked action → Commission
+**Optimisation:** Find the problem → Use data/tools → Improve content, links or offer → Measure approved conversions and commission.
 
-**Activity structure:** Audience → Programme model → Product/offer → Channel → Three content pieces → Qualifying action → 60-day plan → Measurement
+**Beginner launch:** Choose niche → Validate demand → Publish useful content → Build distribution → Measure → Refine → Scale carefully.
 
 ---
 
 # PART 3 — 20 PRACTICE QUESTIONS
 
-Attempt these without looking up the notes. The questions are grouped to practise direct definitions, short notes, long answers and critical-thinking scenarios.
+Attempt these without looking at the notes. They cover definitions, short notes, calculations and the application cases in the exam-preparation PDF.
 
 ## A. Direct definitions and concept checks — 5
-1. Define affiliate marketing. Why is it described as a performance-based marketing partnership?
-2. Who are the main parties involved in affiliate marketing? State the role of each.
-3. What is the difference between Pay Per Sale (PPS), Pay Per Lead (PPL) and Pay Per Click (PPC)?
-4. What is cookie duration in affiliate marketing, and why is it important?
-5. Define an affiliate network and explain who pays the affiliate commission.
+1. Define affiliate marketing. Why is it described as a performance-based business model?
+2. Who are the main parties involved in affiliate marketing? Explain their roles and who pays the commission.
+3. Differentiate between CPS, CPL and CPA. Briefly explain PPS, PPL and PPC.
+4. What is cookie duration? Explain how tracking and attribution help determine affiliate commission.
+5. Differentiate between unattached, related and involved affiliates. Give one example of each.
 
 ## B. Short-answer questions — 5
-6. Explain the process of affiliate marketing from programme creation to commission payment.
-7. Write a short note on the advantages and challenges of affiliate marketing.
-8. Why can engagement and audience relevance be more important than an affiliate's follower count? Use the class example.
-9. Explain any five affiliate marketing channels discussed in class.
-10. Write a short note on credibility, honest claims and affiliate disclosure.
+6. Explain the role of affiliate networks in tracking, attribution and commission payments.
+7. Compare Amazon Associates, Etsy Affiliates and eBay Partner Network in terms of product opportunities and suitable content.
+8. Explain the purpose of Ahrefs, Rank Math, Google Search Console, Google Analytics and ThirstyAffiliates in affiliate marketing.
+9. Why can audience relevance and engagement be more important than follower count when choosing an affiliate partner?
+10. Explain the challenges a beginner may face when trying to build sustainable affiliate income.
 
 ## C. Long-answer questions — 5
-11. Explain affiliate marketing in detail, including its definition, parties, process, tracking mechanism, advantages and challenges.
-12. Discuss the different commission models used in affiliate marketing. Explain PPS, PPL and PPC with suitable examples and identify the qualifying action in each.
-13. Explain how an affiliate publisher can build a content-based affiliate strategy. Discuss niche selection, audience needs, platform choice, content formats, tracking and conversion.
-14. Discuss the role of affiliate networks and platforms in connecting merchants and affiliates. Use the class examples and distinguish networks from the social platforms where content is published.
-15. Explain the “first ₹10,000 in 60 days” class activity. Describe the steps, planning considerations, content strategy, qualifying action and how commission assumptions should be calculated.
+11. Explain how a brand should choose the right affiliate partner or combination of partners. Use the Dot & Key skincare case and discuss audience intent, credibility, customer journey, commission economics and risk.
+12. A comparison website receives high traffic but earns very little commission. Explain the possible causes and develop a data-led optimisation plan using relevant affiliate tools.
+13. Explain the difference between incremental value and attributed sales. How can a brand test whether affiliates generate genuinely additional sales?
+14. Develop a realistic 90-day affiliate marketing launch plan for a beginner with a limited budget. Cover audience, programme, content, traffic, measurement and risks.
+15. Explain the risks of AI-generated affiliate content and propose a practical quality-control system that protects accuracy, consumer trust and commercial performance.
 
-## D. Scenario-based and critical-thinking questions — 5
-16. **Influencer selection:** A merchant can partner with Creator A, who has 500,000 followers but low engagement, or Creator B, who has 35,000 followers and a highly engaged audience interested in the product category. Which creator would you recommend? Explain the factors you would assess beyond follower count.
-
-17. **Choosing a commission model:** A company wants more product sales, while another business wants qualified enquiries for a service. Recommend a suitable affiliate commission model for each. Explain the qualifying action and how tracking should work.
-
-18. **Build a 60-day plan:** You are a new publisher with limited resources and no affiliate income. You want to work towards ₹10,000 in commission over 60 days. Define your audience, audience need, product category, programme model, publishing channel, three content pieces, CTA, qualifying action and measurement plan. Clearly label all assumptions; do not promise guaranteed earnings.
-
-19. **Commission calculation:** An affiliate promotes a product with an average order value of ₹800 and an assumed commission rate of 8%. Calculate commission per qualifying order and the minimum number of qualifying orders needed to reach ₹10,000. Then explain why actual payout may differ from the estimate.
-
-20. **Trust and performance problem:** An affiliate creator is generating many clicks but few purchases. The creator has been using exaggerated product claims and has not clearly disclosed the affiliate relationship. Diagnose the problem and recommend improvements to audience–product fit, content usefulness, trust, disclosure, CTA, tracking and performance measurement.
-
----
+## D. Scenario-based and calculation questions — 5
+16. **Choosing a programme:** Programme A has an average order value of ₹2,000, a 4% commission rate and a 3% conversion rate. Programme B has an average order value of ₹1,000, a 10% commission rate and a 2% conversion rate. Both receive 1,000 eligible clicks. Calculate expected commission and recommend one, stating assumptions and additional evidence needed.
+17. **Incrementality:** A coupon website receives last-click credit for many purchases, but the brand suspects customers would have bought anyway. Explain how the brand should assess whether the coupon partner adds incremental value.
+18. **Affiliate partner selection:** A skincare brand can work with a large lifestyle creator with limited skincare knowledge, a skincare blogger who writes ingredient comparisons, and a coupon website. Recommend a partner mix and justify it.
+19. **High traffic, low commission:** A website receives 1,000 visits but only 10 affiliate clicks. Diagnose the likely problem and recommend what to investigate before spending more on traffic.
+20. **₹10,000 target:** Design a realistic 60-day plan for a new affiliate publisher aiming to earn ₹10,000 in commission. If average order value is ₹800 and commission is 8%, calculate commission per approved sale and minimum approved sales required. State why the target is not guaranteed.
 
 ## Answer-writing reminders
 - **Definition:** give the meaning first, then the key feature and a simple example.
 - **5-mark short note:** definition → 3–5 relevant points → example or implication.
-- **10-mark application answer:** identify the objective/problem → select the relevant affiliate concept → explain the process → justify the choice → show how success will be tracked.
+- **10-mark application answer:** identify the objective/problem → select the relevant affiliate concept → explain the process → justify the recommendation → show how success will be measured.
 - For calculations, show the formula, values, working, final answer and assumptions.
-- Keep class examples separate from AI Study Support. Do not invent the professor's unnamed “five programme models” or missing content tips.
+- Use the cases and examples in the exam-preparation PDF. Do not treat illustrative commission rates or outcomes as guaranteed.
 
 <script src="assets/top-button.js"></script>
