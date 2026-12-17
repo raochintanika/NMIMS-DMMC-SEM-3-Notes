@@ -446,6 +446,178 @@ The buyer's class checklist includes:
 
 The study edition places full UTM conventions and analytics interpretation primarily in Web Analytics. Keep the subject boundary clear: Media Planning & Buying owns campaign setup, Google Ads, keywords, bidding, GDN targeting, budget and media calculations; Web Analytics owns GA4 reports, dimensions/metrics, audiences/segments, path exploration, UTMs as analytics conventions and attribution analysis.
 
+
+## 20. UTM Tracking: Basics and Best Practices [Class]
+
+**UTM tracking** means adding small tracking labels to a URL so analytics tools can identify where website traffic came from and which campaign brought it.
+
+### Main UTM parameters
+- `utm_source`: where the traffic came from, e.g. Instagram, Google, LinkedIn.
+- `utm_medium`: the type of traffic, e.g. paid_social, email, cpc.
+- `utm_campaign`: the campaign name, e.g. summer_sale.
+- `utm_content`: identifies a specific creative, link or version.
+- `utm_term`: commonly used to identify paid-search keywords.
+
+### Example
+Original URL:
+`https://example.com/product`
+
+Tracked URL:
+`https://example.com/product?utm_source=instagram&utm_medium=paid_social&utm_campaign=summer_sale&utm_content=video_a`
+
+### Basic workflow
+1. Open Google's Campaign URL Builder.
+2. Enter the destination URL.
+3. Add source, medium and campaign name.
+4. Add content/term when useful.
+5. Generate the URL and use it in the campaign.
+6. Check the resulting traffic in the analytics platform.
+
+### UTM best practices
+- Use consistent naming conventions.
+- Keep everything lowercase to avoid duplicate values.
+- Do not use spaces; use underscores or hyphens.
+- Use clear, descriptive campaign names.
+- Do not put personal or confidential information in a URL.
+- Tag campaigns consistently and avoid tagging internal website links.
+- Test the URL before publishing.
+
+**Remember:** Source = where from | Medium = traffic type | Campaign = campaign name | Content = creative/version | Term = keyword.
+
+## 21. Meta Ads Manager: Dashboard and Campaign Estimates [Class]
+
+Meta Ads Manager is the platform used to create, manage, monitor and optimise advertising campaigns across eligible Meta placements such as Facebook and Instagram.
+
+### Main campaign structure
+1. **Campaign level:** choose the objective and manage campaign-level settings.
+2. **Ad set level:** define audience, placements, budget, schedule and optimisation/delivery settings.
+3. **Ad level:** upload creative, write copy, add destination and CTA.
+
+**Memory trick:** Campaign = objective | Ad set = audience, budget and placements | Ad = creative and message.
+
+### Useful dashboard features
+- Campaign/ad set/ad performance view.
+- Date-range selection.
+- Columns and breakdowns to inspect metrics.
+- Audience and placement settings.
+- Budget and schedule controls.
+- Creative preview and editing.
+- Delivery and performance indicators.
+- Reporting/export options.
+
+Exact interface labels and available controls may change.
+
+### Estimating a campaign
+A planner may enter the campaign objective, audience/location, placements, dates, budget and creative setup. The platform may provide estimated reach, impressions or results, depending on the campaign and available data.
+
+**Important:** Estimates are forecasts, not guarantees. Actual delivery depends on auction competition, audience size, creative quality, bid strategy, budget and campaign performance.
+
+### Basic planning calculations
+- Estimated impressions = (Budget ÷ CPM) × 1,000.
+- Estimated clicks = Impressions × CTR.
+- Estimated conversions = Clicks × Conversion rate.
+- Estimated cost per result = Budget ÷ Results.
+
+Use historical performance or clearly stated assumptions when the platform does not provide an estimate. Do not present forecast numbers as confirmed outcomes.
+
+## 22. The Media Ant: How It Helps Media Planning [Class]
+
+**The Media Ant** is a media-planning and media-buying information platform that helps advertisers explore media options and indicative advertising rates across media owners and formats.
+
+### How it helps a media planner
+- Explore available media platforms and advertising opportunities.
+- Compare media options and indicative rates.
+- Prepare an initial media plan and budget estimate.
+- Discover relevant publishers, channels and formats.
+- Support planning before contacting media owners or sales teams.
+
+**Important:** Treat listed rates as estimates or starting points where applicable. Confirm final inventory, availability, audience details and negotiated rates directly with the media owner.
+
+**Remember:** The Media Ant = helps discover media options and estimate media costs.
+
+## 23. Conversion Rate Optimisation: E-commerce vs Lead-Based Websites [Class]
+
+CRO means improving the percentage of visitors who complete the desired action, such as purchasing a product or submitting an enquiry.
+
+**Conversion rate formula:**
+
+Conversion Rate = (Conversions ÷ Relevant visitors/clicks) × 100
+
+Always state the denominator used. For example, an e-commerce site may calculate purchase conversion rate from sessions, while a campaign report may calculate conversion rate from clicks.
+
+### A. E-commerce website optimisation
+The main conversion is usually a completed purchase.
+
+Best practices:
+1. Make product price, offers and delivery information clear.
+2. Use high-quality product images and videos, including product-in-use visuals.
+3. Write clear product descriptions, benefits and specifications.
+4. Display reviews and ratings to build trust.
+5. Use a prominent and easy-to-find Add to Cart/Buy Now CTA.
+6. Make the CTA easy to access on mobile, such as a sticky CTA where appropriate.
+7. Simplify checkout and reduce unnecessary steps.
+8. Offer convenient and trusted payment options.
+9. Show shipping, returns and FAQs clearly.
+10. Recommend relevant similar or complementary products without distracting from checkout.
+
+**Goal:** Reduce purchase hesitation and make buying easy.
+
+### B. Lead-based website optimisation
+The main conversion is usually a form submission, call, chat or enquiry.
+
+Best practices:
+1. Use a clear headline explaining the offer.
+2. Explain the value/benefit of submitting an enquiry.
+3. Keep the form short and request only necessary information.
+4. Use a clear CTA such as “Book a Consultation” or “Request a Call”.
+5. Show USPs, course/service details and relevant proof.
+6. Add awards, reviews, testimonials or case studies where genuine.
+7. Provide FAQs to answer common objections.
+8. Offer alternative contact options such as chat or phone.
+9. Make the page fast, mobile-friendly and easy to navigate.
+10. Confirm successful submission and explain the next step.
+
+**Goal:** Build confidence and make it easy for an interested visitor to enquire.
+
+### Key difference
+
+| E-commerce website | Lead-based website |
+|---|---|
+| Desired action: purchase | Desired action: enquiry/lead |
+| Product page and shopping experience | Service/course page and enquiry experience |
+| Add to Cart / Buy Now | Submit Form / Call / Book |
+| Reviews, price, delivery, payment and returns | Benefits, proof, short form, FAQs and contact options |
+| Measure purchases and purchase conversion rate | Measure qualified leads and lead conversion rate |
+
+## 24. Landing Pages: Definition and Best Practices [Class]
+
+**A landing page is a specific web page a person reaches after clicking an advertisement, email or other promotional link. It is designed to encourage one main action.**
+
+Examples:
+- Product advertisement → product/offer landing page.
+- Course advertisement → course enquiry landing page.
+- Webinar advertisement → registration page.
+
+### How it works
+Ad or promotional link → Landing page → Visitor understands the offer → Takes the desired action → Conversion is recorded.
+
+### Best practices
+1. **Message match:** the headline and offer should match the ad that brought the visitor.
+2. **Clear headline:** explain what is being offered.
+3. **One primary goal:** avoid too many competing CTAs.
+4. **Strong CTA:** make the next step obvious.
+5. **Simple form:** ask only for information needed at that stage.
+6. **Benefits and USPs:** explain why the visitor should act.
+7. **Trust signals:** genuine reviews, testimonials, awards, security and clear policies.
+8. **Relevant visuals:** show the product, service or outcome.
+9. **Fast loading and mobile-friendly design:** reduce friction.
+10. **FAQs and objection handling:** answer likely questions.
+11. **Easy contact:** provide chat, phone or another relevant route.
+12. **Testing:** test headlines, CTA, form length and layout one variable at a time.
+
+**Remember:** Relevant message + clear value + trust + easy action = stronger landing-page conversion potential.
+
+
 ## 19. Quick Revision Sheet
 
 - **Media planning:** decide where, when and how ads appear.
@@ -468,6 +640,12 @@ The study edition places full UTM conventions and analytics interpretation prima
 - **Keyword match:** Broad / Phrase / Exact; use negative keywords to exclude irrelevant searches.
 - **GDN targeting:** Affinity / In-market / Topics / Placements.
 - **Core metrics:** CPM, CPC, CPV, CPL, CTR, CVR, CPA, CAC, CLV, ROAS, ROI.
+- **UTMs:** Source / Medium / Campaign / Content / Term; consistent lowercase naming, no spaces.
+- **Meta Ads structure:** Campaign = objective; Ad set = audience/budget/placements; Ad = creative/message.
+- **The Media Ant:** discover media options and estimate/compare media costs; confirm final rates with media owners.
+- **E-commerce CRO:** product information, images, price, reviews, CTA, checkout, payment, delivery and returns.
+- **Lead-site CRO:** clear value, short form, CTA, proof, FAQs and contact options.
+- **Landing page:** page reached after clicking a campaign link, designed for one main action.
 - **Golden rule:** Plan → Launch → Measure → Learn → Optimise → Reallocate.
 
 ---
@@ -477,6 +655,29 @@ The study edition places full UTM conventions and analytics interpretation prima
 **Important qualification:** The available source set does not contain a separate formal professor-issued “important questions” list. The priorities below are derived from topics with substantial coverage, repeated emphasis, worked examples, frameworks and class activities. They are not guaranteed exam predictions.
 
 ## Highest-priority topics
+
+### Professor's handwritten important-topic checklist
+
+Use this as the final coverage check. The wording below follows the handwritten revision list; “Tools to plan better” is excluded because it was marked **not study**.
+
+1. Parts of media strategy: objectives, audience, media mix and budget allocation.
+2. Personas and persona-based case study.
+3. Budget allocation case study: decide total budget and justify the split.
+4. Media frameworks: know the frameworks; focus on the class AFRCA/AFReCA journey and how to design a consumer journey around its stages. Check acronym order against the professor's slide; learn the full stages: Awareness → Findability → Reputation → Conversion → Advocacy.
+5. All important formulas.
+6. Frequency and frequency cap.
+7. CTR and conversion rate.
+8. Media planning vs media buying.
+9. UTM tracking basics and best practices.
+10. Self-serve vs non-self-serve media platforms.
+11. The Media Ant and its use in media planning.
+12. Bulk buying and how it is used.
+13. Meta Ads Manager features/dashboard, Keyword Planner and Google Ads core product basics, including the class discussion of automation/AI.
+14. Tools to plan better — **not study**, per handwritten instruction.
+15. Unit 9 CRO: conversion rate and its metrics.
+16. E-commerce website vs lead-based website optimisation.
+17. Landing-page definition, function and best practices.
+
 
 1. **Media planning fundamentals and media strategy**
    - Definition of media planning.
@@ -539,7 +740,26 @@ The study edition places full UTM conventions and analytics interpretation prima
     - GDN: Affinity, In-market, Topics and Placements.
     - Treat “bid × Quality Score” as a simplified classroom model, not the full current auction formula.
 
-12. **Metrics and calculations**
+12. **UTM tracking**
+    - Source, medium, campaign, content and term.
+    - Campaign URL Builder workflow and naming best practices.
+
+13. **Meta Ads Manager**
+    - Campaign / Ad Set / Ad structure.
+    - Dashboard, audience, placements, budget, schedule and performance estimates.
+    - Forecasts are not guaranteed results.
+
+14. **The Media Ant**
+    - Discover media options, compare indicative rates and support initial media planning.
+    - Confirm final rates and availability with media owners.
+
+15. **Landing pages and website CRO**
+    - Landing-page definition, purpose and best practices.
+    - E-commerce vs lead-based site optimisation.
+    - Conversion rate and relevant denominator.
+    - Key tactics: speed, CTA, form, trust, product details, checkout, FAQs and chat.
+
+16. **Metrics and calculations**
     - CPM, CPC, CPV, CPL, CTR, CVR, CPA, CAC, CLV, ROAS and ROI.
     - Practise substituting values and showing working.
     - Know the difference between revenue, profit, ROAS and ROI.
@@ -564,7 +784,7 @@ The study edition places full UTM conventions and analytics interpretation prima
 
 ---
 
-# PART 3 — 20 PRACTICE QUESTIONS
+# PART 3 — 25 PRACTICE QUESTIONS
 
 **Instructions:** Attempt these without looking at the master notes first. Questions are intentionally mixed across definitions, short answers, long answers, calculations and application. The scenario questions require you to propose your own strategy, assumptions, budget logic and KPIs. **Answers are not included.**
 
@@ -606,11 +826,21 @@ The study edition places full UTM conventions and analytics interpretation prima
 
 ---
 
+21. **UTM tracking:** Build a tracked URL for an Instagram paid campaign promoting a product launch. Identify source, medium, campaign and content, then state four naming best practices.
+22. **Meta Ads Manager:** Explain the Campaign, Ad Set and Ad levels. A client gives you a fixed monthly budget; explain which settings you would define before estimating reach and impressions.
+23. **Media Ant:** Explain how a planner can use The Media Ant during initial planning and why listed rates should be confirmed with media owners.
+24. **Website CRO comparison:** A brand has an online store and a separate service-enquiry website. Recommend five CRO improvements for each and explain how their conversion goals differ.
+25. **Landing page:** Define a landing page and design the key sections of one for a course-enquiry campaign. Explain how message match, CTA, form length, trust signals and page speed affect conversion.
+
 ## End-of-pack study method
-1. Read Part 1 once for the full picture.
-2. Memorise the formulas, frameworks and key distinctions.
-3. Review Part 2 and mark weak topics.
-4. Attempt Part 3 without notes.
-5. For every scenario, state assumptions, explain your reasoning, select relevant KPIs and justify your recommendations.
+### Two-hour maximum study plan
+- **0–25 min:** Media strategy, audience/personas, media mix, AFRCA journey and campaign phases.
+- **25–45 min:** Formulas and calculations — reach, impressions, frequency, frequency cap, CPM, CPC, CPV, CPL, CTR, conversion rate, CPA, CAC, CLV, ROAS and ROI.
+- **45–60 min:** Planning vs buying, self-serve/non-self-serve, bulk/reservation, programmatic and The Media Ant.
+- **60–80 min:** Google Ads types, Meta Ads Manager structure, Keyword Planner, match types, negative keywords, Quality Score, bidding and GDN targeting.
+- **80–105 min:** CRO, e-commerce vs lead-site optimisation, landing pages, UTM tracking and best practices.
+- **105–120 min:** Read Part 2 checklist and attempt 3–4 application questions from Part 3.
+
+Do not try to read every example or all 25 questions in two hours. Prioritise recall of definitions, frameworks, formulas and the ability to apply them to a case. If a calculation is asked, show formula → substitution → answer → interpretation.
 
 <script src="assets/top-button.js"></script>
