@@ -28,6 +28,7 @@ Digital marketing is measurable: brands can track visits, clicks, engagement, le
 **Attention is the new shelf space:** in a physical store brands compete for shelf space; online they compete for customer attention.
 
 ## 1.2 E-commerce ecosystem
+
 | Type | Meaning | Examples |
 |---|---|---|
 | Horizontal marketplace | Broad range of products and sellers | Amazon, Flipkart, Myntra |
@@ -251,6 +252,7 @@ Growth can come from more relevant visitors, higher conversion, higher order val
 **RPV — Revenue per Visitor = Revenue ÷ Visitors = Conversion Rate × AOV.**
 
 ## 5.3 Six useful CRO metrics
+
 | Metric | Meaning/formula |
 |---|---|
 | Conversion Rate (CR) | Conversions ÷ visitors or sessions × 100 |
@@ -308,6 +310,7 @@ Examples: skincare quiz for email signup; course brochure/counselling enquiry fo
 Forms should request only necessary information and explain what the person will receive. Follow up with relevant, permission-based messages.
 
 ## 5.9 CRO tools from the lecture
+
 | Tool | Main purpose | Typical use |
 |---|---|---|
 | **Sumo** | Capture leads and grow email lists | Popups, welcome mats, smart bars and forms |
